@@ -4,7 +4,7 @@ People
 
 Places
 
-Institutions
+[Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
 
 [Pop Culture](https://github.com/kaseido/4thInternational/wiki/Pop-Culture)
 
