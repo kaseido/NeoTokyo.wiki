@@ -14,7 +14,7 @@ Welcome to the 4thInternational wiki!
 
 [Aliens](https://github.com/kaseido/4thInternational/wiki/Aliens)
 
-Corps
+[Corps](https://github.com/kaseido/4thInternational/wiki/Corps)
 
 [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
 
