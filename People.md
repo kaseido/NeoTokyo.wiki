@@ -2,7 +2,7 @@
 
 ## Player Characters
 
-### Carbide
+### [Carbide](https://github.com/kaseido/4thInternational/wiki/Carbide)
 
 ### Paragon
 
