@@ -10,7 +10,7 @@
 
 ## [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
 
-## Lavigne Arcology
+## [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
 
 ## The Sprawl
 
