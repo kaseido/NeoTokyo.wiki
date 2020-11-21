@@ -4,7 +4,7 @@
 
 ## [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)
 
-## Odaiba
+## [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba)
 
 ## [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
