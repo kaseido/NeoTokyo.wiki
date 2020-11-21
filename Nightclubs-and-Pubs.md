@@ -2,12 +2,12 @@
 
 ## The Unicorn and Serpent 
 
-Pub in Old Dome, the “local” for a lot of the Old Thirties. 
+Pub in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome), the “local” for a lot of the Old Thirties. 
 
 ## The Crimson
 
-BDSM club/rocker venue. Friction’s a regular, with a lot of contacts there. 
+BDSM club/rocker venue. [Friction](https://github.com/kaseido/4thInternational/wiki/Friction)’s a regular, with a lot of contacts there. 
  
 ## The Asylum
 
-a regular for Night, Chance, and Friction. One of Night’s meetup spots. 
+a regular for [Night](https://github.com/kaseido/4thInternational/wiki/Night), [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect), and [Friction](https://github.com/kaseido/4thInternational/wiki/Friction). One of Night’s meetup spots. 
