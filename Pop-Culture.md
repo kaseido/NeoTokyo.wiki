@@ -1,43 +1,58 @@
 # Pop Culture
 
 ## Bands
-[Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
+### [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
 
-[Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
+### [Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
 
-The Merry Stripes
+### The Merry Stripes
 
-Cannibal Essence
+### Cannibal Essence
 
-Asylum of Sin			regulars at Crimson
+### Asylum of Sin
+			
+regulars at Crimson
 
-Format of Progress		Fashwave
+### Format of Progress	
+	
+Fashwave
 
-Solid Aurora
+### Solid Aurora
 
-Ironbound			Rollers 
+### Ironbound	
+		
+Rollers 
 
-Comedy of Slaughter		Rollers
+### Comedy of Slaughter		
+Rollers
 
-Inception of Jade
+### Inception of Jade
 
-Caged Droids			fetish chrome jobs, regulars at Crimson
+### Caged Droids	
+		
+fetish chrome jobs, regulars at Crimson
 
-Elaborate Shame
+### Elaborate Shame
 
-Flux Artillery			[Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
+### Flux Artillery			
 
-Monsters of Malice
+[Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
 
-Mighty Echo
+### Monsters of Malice
 
-Honey Trance
+### Mighty Echo
 
-Lunar Shakedown
+### Honey Trance
 
-Sisterhood of Infinity		Dark Enlightenment, all male
+### Lunar Shakedown
 
-The Rococo Basilisks: 		Singularitarian art-rock full-body-mods, war on Netwatch
+### Sisterhood of Infinity
+
+Dark Enlightenment, all male
+
+### The Rococo Basilisks	
+
+Singularitarian art-rock full-body-mods, war on Netwatch
 
 ## Tracks
 Sphinx, Nostalgia, Euphoric Rogues, Mind Glitter, Turmoil, Dynamite Royale, Idle Crows, Oblivion, Deceit, Ritual of Comfort, Nuclear Storm, Fragment of Heaven, Enemies of Boogie, Explosive Glamour, Parade of Solitude, Temple of Torment, Typical Nation, Fire Tonight, Pride of Refusal, Basement Creatures, Cane Rack, Dance of Perfection, Magnets, Exchange of Fire, Hard Broadcast, Decoy
