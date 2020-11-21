@@ -9,4 +9,4 @@ Fashies
 * > [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
 * > [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists)
 * > [Crown-In-Exile](https://github.com/kaseido/4thInternational/wiki/Crown-In-Exile)
-* > Traditional Workers Party
+* > [Traditional Workers Party](https://github.com/kaseido/4thInternational/wiki/Traditional-Workers-Party)
