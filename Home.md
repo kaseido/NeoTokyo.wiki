@@ -12,7 +12,7 @@ Welcome to the 4thInternational wiki!
 
 [Allies](https://github.com/kaseido/4thInternational/wiki/Allies)
 
-Aliens
+[Aliens](https://github.com/kaseido/4thInternational/wiki/Aliens)
 
 [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
 
