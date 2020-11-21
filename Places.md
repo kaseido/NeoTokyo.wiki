@@ -8,7 +8,7 @@
 
 ## [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
-## Myatna-Nyseth Drift Arcology
+## [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
 
 ## Lavigne Arcology
 
