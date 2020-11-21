@@ -2,7 +2,7 @@
 
 A gothier BlackPink. 
 
-Fixer/Manager: Terminal Bunny (BunBun)
+Fixer/Manager: [Terminal Bunny](https://github.com/kaseido/4thInternational/wiki/Terminal-Bunny) (BunBun)
 
 Tanager	
 
