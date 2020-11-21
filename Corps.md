@@ -6,7 +6,7 @@ a major designer of cognitive enhancements, based in [Koto City](https://github.
 
 ## Exanic Engineering 
 
-An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology). Employers of Chance's parents. 
+An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology). Employers of [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents. 
 
 ## Lavigne Aerospace Group
 
