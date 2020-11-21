@@ -8,7 +8,7 @@ Institutions
 
 Pop Culture
 
-Enemies
+[Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies)
 
 Allies
 
