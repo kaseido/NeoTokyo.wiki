@@ -8,5 +8,5 @@ Fashies
 * > [Republic of Gilead](https://github.com/kaseido/4thInternational/wiki/Republic-of-Gilead)
 * > [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
 * > [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists)
-* > Crown-In-Exile
+* > [Crown-In-Exile](https://github.com/kaseido/4thInternational/wiki/Crown-In-Exile)
 * > Traditional Workers Party
