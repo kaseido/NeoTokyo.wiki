@@ -8,7 +8,7 @@ Accompanying her parents on a corp trip to [Lavigne](https://github.com/kaseido/
 
 Age 26, enough older than Night and [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) to matter a bit socially. Adores Night, and would definitely take that into a relationship, but Night’s apparently ace. 
 
-The [4I](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar)s political theoretician – and actually one of the leading anarcho-socialist theoreticians in known space. 
+The [4I](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar)'s political theoretician – and actually one of the leading anarcho-socialist theoreticians in known space. 
 
 Will never admit to her distance PhD from the London School of Economics, on top of two Masters degrees from [Shimizu University](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar), in Corporate Management and Accelerationist Studies (as part of her Know Your Enemy program). LSE Press published her dissertation, and she puts in work on her second book when she can. 
 
