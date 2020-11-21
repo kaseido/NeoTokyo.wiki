@@ -23,3 +23,5 @@ Media, 4I
 Netrunner/Rocker, Connection, 4I
 
 ## Minor NPCs
+
+### [Terminal Bunny](https://github.com/kaseido/4thInternational/wiki/Terminal-Bunny)
