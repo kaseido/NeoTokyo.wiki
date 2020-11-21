@@ -12,10 +12,14 @@
 
 ### [Night](https://github.com/kaseido/4thInternational/wiki/Night)
 
-NPC, Fixer, Your Charlie, 4I
+Fixer, Your Charlie, 4I
 
 ### Chance Aspect
 
+Media, 4I
+
 ### [Friction](https://github.com/kaseido/4thInternational/wiki/Friction)
 
-NPC, Netrunner/Rocker, Connection, 4I
+Netrunner/Rocker, Connection, 4I
+
+## Minor NPCs
