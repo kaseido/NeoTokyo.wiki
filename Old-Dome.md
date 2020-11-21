@@ -1,0 +1,23 @@
+# Old Dome
+
+built for 1 million, current population 0.6 million: lots of room for squats 
+
+dome torn down 175 years ago
+
+first city on NeoTokyo
+
+generally poor as shit, outside the Spire 
+
+40 square miles of surface area (population density 25,000/sq mi) (vs Manhattan 22.8 sq mi for 1.632 million people)
+
+40 stories, so maybe 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome
+
+Old Dome has generally highly effective services, funded by taxes on the myriad sovereign entities that have a presence in the city. It’s akin to an immense starship, with an excellent Ops/Engineering team. If there’s a fire, or a breakdown in life support, there’ll be a team on that stat. If your plumbing’s backed up and it doesn’t affect the infrastructure, better know somebody with tools, choomer. 
+
+## Old Dome Spire 
+
+Built when the Dome came down: 200 stories, through the center of the original structure, and the tallest building on the planet. All luxury corp living/working, completely sealed off from the arcology. THE prestige address for old money, despite it being relatively old and surrounded by a slum-hive. Spire Security keeps the corporate peace. Corps still provide their own bodyguarding and facility security, but SS has on-site seniority that, push coming to shove, corp higher-ups will accept, even if SS has had to back its claim with extreme prejudice. Obviously, a big part of SS’s job is keeping the riffraff from the Dome out. 
+
+## the Metro 
+
+Turbolift-style system in the arcology (10-seater capsules), and extends into the Spire and out through Koto City and Odaibo (past border checkpoints). It’s reasonably clean and safe, as it’s a network that connects the corps to each other, and respected neutral ground used by everybody who can’t routinely afford secure private transportation – e.g., the middle class and down. Stations range from immaculate and heavily patrolled to warzones. 
