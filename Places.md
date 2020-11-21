@@ -12,6 +12,6 @@
 
 ## [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
 
-## The Sprawl
+## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
 ## Nigtclubs and Pubs
