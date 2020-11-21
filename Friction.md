@@ -2,7 +2,7 @@
 
 ![](https://i.pinimg.com/564x/9c/fe/72/9cfe7277d945c0e5b5702d099efeee41.jpg)
 
-Friction is an actual grad-student computer scientist at Shimizu University. She’s been netrunning for corps since her early teens (she’s now 22). She practices intense data hygiene: there’s nothing tracing her to the Party, aside from her friendship with a couple Party kids (Night and Chance). 
+Friction is an actual grad-student computer scientist at [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university). She’s been netrunning for corps since her early teens (she’s now 22). She practices intense data hygiene: there’s nothing tracing her to the Party, aside from her friendship with a couple Party kids (Night and Chance). 
 
 Netrunning brings in the NeoBucks, but she thinks she can do more for the Party as high-viz, high-fashion. She’s just starting to break into that world, but the longterm plan is she’ll be the public face of popularizing the Party. 
 
