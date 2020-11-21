@@ -14,7 +14,7 @@
 
 Fixer, Your Charlie, 4I
 
-### Chance Aspect
+### [Chance Aspect](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)
 
 Media, 4I
 
