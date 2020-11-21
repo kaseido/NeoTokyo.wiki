@@ -2,6 +2,12 @@
 
 ## Player Characters
 
+### Carbide
+
+### Paragon
+
+### Starscream
+
 ## Major NPCS
 
 ### [Night](https://github.com/kaseido/4thInternational/wiki/Night)
