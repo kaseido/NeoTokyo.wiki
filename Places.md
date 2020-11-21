@@ -1,6 +1,6 @@
 # Places
 
-## Old Dome
+## [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome)
 
 ## Koto City
 
