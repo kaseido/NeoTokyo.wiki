@@ -6,7 +6,7 @@
 
 ## Odaiba
 
-## Shimizu Mega-City Pyramid
+## [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
 ## Myatna-Nyseth Drift Arcology
 
