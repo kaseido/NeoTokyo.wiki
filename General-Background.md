@@ -25,7 +25,7 @@ Digital export – of music, holonovelas, entertainment of all sorts – is comm
 
 There’s a decaying maglev train network covering much of the planet: it’s run as a do-gooder non-profit, which generates about as much capital for maintenance as you’d expect. It’s entirely safe, just sadly a century or more past its prime. 
 
-### Tech
+## Tech
 
 Pretty much anything in the Cyberpunk RED manual works, with the addition of legitimate stun-phasers and expensive black market Federation and Klingon military gear, much of it ancient surplus. 
 
