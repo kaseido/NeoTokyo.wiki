@@ -2,7 +2,7 @@ Welcome to the 4thInternational wiki!
 
 People
 
-Places
+[Places](https://github.com/kaseido/4thInternational/wiki/Places)
 
 [Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
 
