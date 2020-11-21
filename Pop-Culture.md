@@ -11,7 +11,7 @@
 
 ### Asylum of Sin
 			
-regulars at Crimson
+regulars at [Crimson](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-crimson)
 
 ### Format of Progress	
 	
