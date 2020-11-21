@@ -6,4 +6,4 @@
 
 ## [The Fourth Interstellar](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar)
 
-## Netwatch
+## [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch)
