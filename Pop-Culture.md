@@ -2,23 +2,41 @@
 
 ## Bands
 Happy Aura
+
 The Merry Stripes
+
 Cannibal Essence
+
 Asylum of Sin			regulars at Crimson
+
 Format of Progress		Fashwave
+
 Solid Aurora
+
 Ironbound			Rollers 
+
 Comedy of Slaughter		Rollers
+
 Inception of Jade
+
 Caged Droids			fetish chrome jobs, regulars at Crimson
+
 Elaborate Shame
+
 Flux Artillery			[Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
+
 Monsters of Malice
+
 Mighty Echo
+
 Honey Trance
+
 Lunar Shakedown
+
 Sisterhood of Infinity		Dark Enlightenment, all male
+
 The Rococo Basilisks: 		Singularitarian art-rock full-body-mods, war on Netwatch
+
 Paradise Blossoms 		(a gothier BlackPink): allies via Friction
 
 ## Tracks
