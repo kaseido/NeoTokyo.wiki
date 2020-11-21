@@ -1,6 +1,6 @@
 Welcome to the 4thInternational wiki!
 
-People
+[People](https://github.com/kaseido/4thInternational/wiki/People)
 
 [Places](https://github.com/kaseido/4thInternational/wiki/Places)
 
