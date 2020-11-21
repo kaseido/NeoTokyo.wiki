@@ -30,7 +30,7 @@ Fashwave
 
 ### Caged Droids	
 		
-fetish chrome jobs, regulars at Crimson
+fetish chrome jobs, regulars at [Crimson](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-crimson)
 
 ### Elaborate Shame
 
