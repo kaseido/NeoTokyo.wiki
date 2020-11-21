@@ -1,4 +1,4 @@
-# Night
+# Night (Evelyn Catlow)
 
 Sheltered, relatively straitlaced (for Neo Tokyo) upbringing. Parents mid-level strategic planning execs for Amano Cybernetics GmbH, a major designer of cognitive enhancements, based in Koto City. Her uncle Evan (Firebrand) whom she’s semi-named after is a lifelong 4I guy, and she grew up listening to his stories of the revolts of the 2330s. Got her values from him, though her brains and strategic thinking are definitely from her folks. 
 
