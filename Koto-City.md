@@ -1,6 +1,6 @@
 # Koto City
 
-A super dense skyscraper development filling the rest of the peninsula and spilling out into Neo Harbor, surrounding [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome), and completlely overshadowing it, aside from T[The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire). 
+A super dense skyscraper development filling the rest of the peninsula and spilling out into Neo Harbor, surrounding [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome), and completlely overshadowing it, aside from [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire). 
 
 Extensive network of [the Metro](https://github.com/kaseido/4thInternational/wiki/Old-Dome#the-metro)
 
