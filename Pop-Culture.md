@@ -12,7 +12,7 @@ Comedy of Slaughter		Rollers
 Inception of Jade
 Caged Droids			fetish chrome jobs, regulars at Crimson
 Elaborate Shame
-Flux Artillery			Modekommand 
+Flux Artillery			[Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
 Monsters of Malice
 Mighty Echo
 Honey Trance
@@ -28,5 +28,5 @@ Sphinx, Nostalgia, Euphoric Rogues, Mind Glitter, Turmoil, Dynamite Royale, Idle
 
 The 4I Thirties tend to classic space-prole: worn jumpsuits and heavy boots. 
 
-The Modekommand is Japanese-style Nazi fetish, with a subset of vampire
+The [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand) is Japanese-style Nazi fetish, with a subset of vampire
 
