@@ -22,4 +22,4 @@ Shore leave on a planet full of heavily armed Humans, and the Federation doesn�
 
 ## Gorn
 
-The Gorn fucking love NeoTokyo. Nobody’s sure why. Tour buses are a common sight in the glitzier parts of Koto City, and there’s whole beaches reserved for them, off tourist hotels.
+The Gorn fucking love NeoTokyo. Nobody’s sure why. Tour buses are a common sight in the glitzier parts of [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City), and there’s whole beaches reserved for them, off tourist hotels.
