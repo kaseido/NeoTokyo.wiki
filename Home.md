@@ -16,4 +16,4 @@ Aliens
 
 [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
 
-General Background
+[General Background](https://github.com/kaseido/4thInternational/wiki/General-Background)
