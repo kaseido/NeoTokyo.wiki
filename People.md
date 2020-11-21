@@ -4,7 +4,7 @@
 
 ### [Carbide](https://github.com/kaseido/4thInternational/wiki/Carbide)
 
-### Paragon
+### [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 ### Starscream
 
