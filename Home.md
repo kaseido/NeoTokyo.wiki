@@ -1,4 +1,4 @@
-Welcome to the 4thInternational wiki!
+Welcome to the 4th International wiki!
 
 [People](https://github.com/kaseido/4thInternational/wiki/People)
 
