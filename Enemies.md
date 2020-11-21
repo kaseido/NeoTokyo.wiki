@@ -6,7 +6,7 @@ Fashies
 * > [Identity](https://github.com/kaseido/4thInternational/wiki/Identity)
 * > [Purity/Leviticans](https://github.com/kaseido/4thInternational/wiki/Purity-Leviticans)
 * > Republic of Gilead
-* > Modekommand
+* > [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
 * > Accelerationists
 * > Crown-In-Exile
 * > Traditional Workers Party
