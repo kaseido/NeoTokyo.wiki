@@ -4,7 +4,7 @@ Everybody needs a sov, and a sov passport. If you don’t have one paid-up when 
 
 Some sovs are territorial, and you need a visa to enter/exit. Most, like the corp sovs, are distributed, but you’ll want to keep up on who your sov is fighting with this afternoon: your Agent gives you realtime bulletins. 
 
-### DA: Dome Administration. 
+### DA: Dome Administration
 
 By default, Domers are DA Sov. Brown is the lowest level of citizen: that gets you the right to breathe the air, drink the water, crap in the toilets. 
 
