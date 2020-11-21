@@ -4,4 +4,4 @@
 
 ## [Sovs](https://github.com/kaseido/4thInternational/wiki/Sovs)
 
-## Universities
+## [Universities](https://github.com/kaseido/4thInternational/wiki/Universities)
