@@ -1,0 +1,7 @@
+# Friction (Matsui Nishi)
+
+Friction is an actual grad-student computer scientist at Shimizu University. She’s been netrunning for corps since her early teens (she’s now 22). She practices intense data hygiene: there’s nothing tracing her to the Party, aside from her friendship with a couple Party kids (Night and Chance). 
+
+Netrunning brings in the NeoBucks, but she thinks she can do more for the Party as high-viz, high-fashion. She’s just starting to break into that world, but the longterm plan is she’ll be the public face of popularizing the Party. 
+
+Doesn’t care much about politics, but really believes in truth, beauty, and justice. She’d make a lovely and well-adjusted member of a Federation core world. Here, she’s determined to liberate everyone, not get her personal ticket out. 
