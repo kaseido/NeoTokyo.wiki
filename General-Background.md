@@ -25,7 +25,8 @@ Digital export – of music, holonovelas, entertainment of all sorts – is comm
 
 There’s a decaying maglev train network covering much of the planet: it’s run as a do-gooder non-profit, which generates about as much capital for maintenance as you’d expect. It’s entirely safe, just sadly a century or more past its prime. 
 
-Tech
+### Tech
+
 Pretty much anything in the Cyberpunk RED manual works, with the addition of legitimate stun-phasers and expensive black market Federation and Klingon military gear, much of it ancient surplus. 
 
 **Replicator** tech is available. This will have some effect on prices: open-source designs for food, clothing, and simple objects can be obtained more cheaply than in the manual, but otherwise prices still apply, as you’re mostly paying for the IP, more than manufacturing and shipping, anyway.
