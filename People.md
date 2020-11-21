@@ -6,7 +6,7 @@
 
 ### [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
-### Starscream
+### [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream)
 
 ## Major NPCS
 
