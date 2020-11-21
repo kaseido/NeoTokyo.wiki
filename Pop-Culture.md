@@ -3,6 +3,8 @@
 ## Bands
 [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
 
+[Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
+
 The Merry Stripes
 
 Cannibal Essence
@@ -36,8 +38,6 @@ Lunar Shakedown
 Sisterhood of Infinity		Dark Enlightenment, all male
 
 The Rococo Basilisks: 		Singularitarian art-rock full-body-mods, war on Netwatch
-
-Paradise Blossoms
 
 ## Tracks
 Sphinx, Nostalgia, Euphoric Rogues, Mind Glitter, Turmoil, Dynamite Royale, Idle Crows, Oblivion, Deceit, Ritual of Comfort, Nuclear Storm, Fragment of Heaven, Enemies of Boogie, Explosive Glamour, Parade of Solitude, Temple of Torment, Typical Nation, Fire Tonight, Pride of Refusal, Basement Creatures, Cane Rack, Dance of Perfection, Magnets, Exchange of Fire, Hard Broadcast, Decoy
