@@ -2,7 +2,7 @@
 
 ## [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome)
 
-## Koto City
+## [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)
 
 ## Odaiba
 
