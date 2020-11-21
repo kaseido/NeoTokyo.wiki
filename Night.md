@@ -2,7 +2,7 @@
 
 ![](https://i.pinimg.com/564x/71/e2/88/71e288d1a778098364f85cec62918783.jpg)
 
-Sheltered, relatively straitlaced (for Neo Tokyo) upbringing. Parents mid-level strategic planning execs for [Amano Cybernetics GmbH](https://github.com/kaseido/4thInternational/wiki/Corps#amano-cybernetics-gmbh), a major designer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Her uncle Evan (Firebrand) whom she’s semi-named after is a lifelong 4I guy, and she grew up listening to his stories of the revolts of the 2330s. Got her values from him, though her brains and strategic thinking are definitely from her folks. 
+Sheltered, relatively straitlaced (for Neo Tokyo) upbringing. Parents mid-level strategic planning execs for [Amano Cybernetics GmbH](https://github.com/kaseido/4thInternational/wiki/Corps#amano-cybernetics-gmbh), in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Her uncle Evan (Firebrand) whom she’s semi-named after is a lifelong 4I guy, and she grew up listening to his stories of the revolts of the 2330s. Got her values from him, though her brains and strategic thinking are definitely from her folks. 
 
 Age 23. Dropped out of [Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university) after three years, for undisclosed reasons. Has known [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect) through the Party since she was 14. Met [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) two years ago. Goes dancing with Chance and Friction whenever possible. Ace. Knows Chance crushes on her massively, is cool with it. They’re completely close, talking constantly, every day. 
 
