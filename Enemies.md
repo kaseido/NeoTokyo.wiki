@@ -1,7 +1,7 @@
 Personal
 
 Fashies
->*  Rollers
+* > Rollers
 * > Whitebreads
 * > Identity
 * > Purity/Leviticans
