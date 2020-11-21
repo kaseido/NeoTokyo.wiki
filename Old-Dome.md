@@ -22,4 +22,4 @@ Built when the Dome came down: 200 stories, through the center of the original s
 
 ## the Metro 
 
-Turbolift-style system in the arcology (10-seater capsules), and extends into the Spire and out through Koto City and Odaibo (past border checkpoints). It’s reasonably clean and safe, as it’s a network that connects the corps to each other, and respected neutral ground used by everybody who can’t routinely afford secure private transportation – e.g., the middle class and down. Stations range from immaculate and heavily patrolled to warzones. 
+Turbolift-style system in the arcology (10-seater capsules), and extends into the Spire and out through [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City) and [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) (past border checkpoints). It’s reasonably clean and safe, as it’s a network that connects the corps to each other, and respected neutral ground used by everybody who can’t routinely afford secure private transportation – e.g., the middle class and down. Stations range from immaculate and heavily patrolled to warzones. 
