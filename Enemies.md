@@ -3,7 +3,7 @@ Personal
 Fashies
 * > [Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
 * > [Whitebreads](https://github.com/kaseido/4thInternational/wiki/Whitebreads)
-* > Identity
+* > [Identity](https://github.com/kaseido/4thInternational/wiki/Identity)
 * > Purity/Leviticans
 * > Republic of Gilead
 * > Modekommand
