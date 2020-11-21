@@ -14,4 +14,4 @@ Welcome to the 4thInternational wiki!
 
 Aliens
 
-Meta
+[Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
