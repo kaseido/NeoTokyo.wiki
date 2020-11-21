@@ -12,6 +12,8 @@ generally poor as shit, outside the Spire
 
 40 stories, so maybe 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome
 
+Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school).
+
 Old Dome has generally highly effective services, funded by taxes on the myriad sovereign entities that have a presence in the city. It’s akin to an immense starship, with an excellent Ops/Engineering team. If there’s a fire, or a breakdown in life support, there’ll be a team on that stat. If your plumbing’s backed up and it doesn’t affect the infrastructure, better know somebody with tools, choomer. 
 
 ## Old Dome Spire 
@@ -21,5 +23,3 @@ Built when the Dome came down: 200 stories, through the center of the original s
 ## the Metro 
 
 Turbolift-style system in the arcology (10-seater capsules), and extends into the Spire and out through Koto City and Odaibo (past border checkpoints). It’s reasonably clean and safe, as it’s a network that connects the corps to each other, and respected neutral ground used by everybody who can’t routinely afford secure private transportation – e.g., the middle class and down. Stations range from immaculate and heavily patrolled to warzones. 
-
-Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school).
