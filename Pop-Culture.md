@@ -59,7 +59,7 @@ Sphinx, Nostalgia, Euphoric Rogues, Mind Glitter, Turmoil, Dynamite Royale, Idle
 
 ## Fashion
 
-The 4I Thirties tend to classic space-prole: worn jumpsuits and heavy boots. 
+The [Old Thirties](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar#the-old-thirties) tend to classic space-prole: worn jumpsuits and heavy boots. 
 
 The [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand) is Japanese-style Nazi fetish, with a subset of vampire
 
