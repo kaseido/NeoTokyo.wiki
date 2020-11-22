@@ -6,7 +6,7 @@ there are ultra-high-end nightclubs run by Orions, and some at resorts catering 
 
 ## Vulcans
 
-quite a few in Netwatch, who’ve been here for generations. Of course they’re spying for the Federation. 
+quite a few in [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch), who’ve been here for generations. Of course they’re spying for the Federation. 
 
 ## Trill and Denobulans
 
