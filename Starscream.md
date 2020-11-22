@@ -1,4 +1,4 @@
-# Starscream
+# Starscream (Oshin Kazue)
 
 ## Connections
 
