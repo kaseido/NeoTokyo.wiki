@@ -8,4 +8,8 @@ Later [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream)
 
 ## Moongleam Fawn
 
+Pitched as the baby sister of the group, tooth-rottingly sweet public persona. Behind the scenes, absolutely felt passed over for the lead, was not quiet about it. Would definitely have been a suspect in the assassination attempt had not her entire head splattered and then seared itself onto the ceiling of the limo.
+
 ## Cinnamon Twirl
+
+the drummer and corporate-assigned ‘tough girl’ of the group. Her costuming was usually ‘sexy boosterganger who is also maybe a vampire?’ Certainly her cheerful (and very precise) pounding of drums looked violent and sold the image properly. In fact, ‘Twirly‘ was a rather sweet girl, not especially bright, who liked baking and puppies and probably WAS the group baby sister. Until she exploded.
