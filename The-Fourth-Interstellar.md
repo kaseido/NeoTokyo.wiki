@@ -30,6 +30,6 @@ A core group of Night, Friction, and Chance, determined to revitalize the Party.
 
 Chance and her team of young minions are all over the political Netboards and the quality of their stuff is excellent: clearly they’ve got people who’re galactic-level masters of political theory and history. Argue with them, and you’re likely to find your Agent stuffed with open-source versions of 20th Century glosses on 18th Century Russian agrarian anarchist manifestoes, annotated to explain their relevance to the current sociotechnical milieu. Participate at your own risk. 
 
-Friction has high hopes for a huge social media campaign, and revitalizing the music and fashion scenes as a site of revolutionary energy, but that's a ways down the line yet. 
+[Friction](https://github.com/kaseido/4thInternational/wiki/Friction) has high hopes for a huge social media campaign, and revitalizing the music and fashion scenes as a site of revolutionary energy, but that's a ways down the line yet. 
 
 Night... well, that's where you come in. 
