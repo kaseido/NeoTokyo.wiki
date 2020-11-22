@@ -1,5 +1,5 @@
 # Paragon
 
-![](https://www.flickr.com/photos/163927619@N03/50632597108/in/dateposted/)
+![](https://github.com/kaseido/4thInternational/blob/main/paragon2.jpg)
 
 ## Contacts
