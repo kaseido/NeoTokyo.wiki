@@ -24,12 +24,12 @@ There hasn't been a General Secretary since the Thirtes.
 
 Veterans of the "Emancipation," the successful Corp war against oversight. Thirty years ago they were street punks and activists who went up against incredibly powerful enemies, and lost gloriously. No few of them are still trading on their cred from the bad old days, or are reluctant to acknowledge the world has moved on. Whether "The Old Thirties" as the younger generation dismissively calls them are seasoned street veterans with decades of experience or belligerent and verbose middle-aged pub-drunks still trading on their heroic lost youth is in the eye of the beholder. 
 
-## Propaganda
+## Night's Cell
 
-The 4I is all over the political Netboards (Primarily Chance and her team of young minions), and the quality of their stuff is excellent: clearly they’ve got people who’re galactic-level masters of political theory and history. Argue with them, and you’re likely to find your Agent stuffed with open-source versions of 20th Century glosses on 18th Century Russian agrarian anarchist manifestoes, annotated to explain their relevance to the current sociotechnical milieu. Participate at your own risk. 
+A core group of Night, Friction, and Chance, determined to revitalize the Party. They're going to need cash, connections, credibility. 
+
+Chance and her team of young minions are all over the political Netboards and the quality of their stuff is excellent: clearly they’ve got people who’re galactic-level masters of political theory and history. Argue with them, and you’re likely to find your Agent stuffed with open-source versions of 20th Century glosses on 18th Century Russian agrarian anarchist manifestoes, annotated to explain their relevance to the current sociotechnical milieu. Participate at your own risk. 
 
 Friction has high hopes for a huge social media campaign, and revitalizing the music and fashion scenes as a site of revolutionary energy, but that's a ways down the line yet. 
 
-## Night's Cell
-
-A core team of Night, Friction, and Chance, they're determined to revitalize the Party. They're going to need cash, connections, credibility. Time to get to work. 
+Night... well, that's where you come in. 
