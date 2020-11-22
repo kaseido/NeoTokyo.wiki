@@ -12,4 +12,21 @@ The [4I](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstella
 
 Will never admit to her distance PhD from the London School of Economics, on top of two Masters degrees from [Shimizu University](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar), in Corporate Management and Accelerationist Studies (as part of her Know Your Enemy program). LSE Press published her dissertation, and she puts in work on her second book when she can. 
 
-Yes, her father’s name is Cryptic, her sister’s Tragic, younger brother Severe – he’s a Whitebread aerospace engineer working for Lavigne. She figures she got off easy.
+## Connections
+
+### Cryptic Aspect
+
+Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
+
+### MaryLou Aspect
+
+Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
+
+### Tragic Aspect
+
+Youger sister
+
+### Severe Aspect
+
+a [Whitebread](https://github.com/kaseido/4thInternational/wiki/Whitebreads) aerospace engineer working for [Lavigne Aerospace Group](https://github.com/kaseido/4thInternational/wiki/Corps#lavigne-aerospace-group).
+
