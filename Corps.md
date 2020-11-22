@@ -10,4 +10,4 @@ An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth 
 
 ## Lavigne Aerospace Group
 
-Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology).
+Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology). Parent company of Exanic Engineering. 
