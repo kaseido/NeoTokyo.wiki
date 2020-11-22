@@ -16,15 +16,13 @@ Three years ago (2362), in the aftermath of a corp coup resulting in a widesprea
 
 ## Structure
 
-There's a twelve-person Secretariat elected by the consitutent parties. [Night](https://github.com/kaseido/4thInternational/wiki/Night) is a member. 
+There's a twelve-person Secretariat elected by the consitutent parties. [Night](https://github.com/kaseido/4thInternational/wiki/Night) and [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect) are the only younger members. 
 
 There hasn't been a General Secretary since the Thirtes. 
 
 ## The Old Thirties
 
-Veterans of the "Emancipation," the successful Corp war against oversight. Thirty years ago they were street punks and activists who went up against incredibly powerful enemies, and lost gloriously. No few of them are still trading on their cred from the bad old days, or are reluctant to acknowledge the world has moved on. "The Old Thirties" as the younger generation dismissively calls them, hold 10 of the 12 seats on the Secretariat (aside from the pain in the ass [Night](https://github.com/kaseido/4thInternational/wiki/Night) and the highly regarded [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)), and consistently squelch efforts to change with the times. 
-
-Whether they're seasoned street veterans with decades of experience or belligerent and verbose middle-aged pub-drunks still trading on their heroic lost youth is in the eye of the beholder. 
+Veterans of the "Emancipation," the successful Corp war against oversight. Thirty years ago they were street punks and activists who went up against incredibly powerful enemies, and lost gloriously. No few of them are still trading on their cred from the bad old days, or are reluctant to acknowledge the world has moved on. Whether "The Old Thirties" as the younger generation dismissively calls them are seasoned street veterans with decades of experience or belligerent and verbose middle-aged pub-drunks still trading on their heroic lost youth is in the eye of the beholder. 
 
 ## Propaganda
 
