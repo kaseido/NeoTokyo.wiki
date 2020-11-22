@@ -1,5 +1,7 @@
 # Chance Aspect
 
+![](https://i.pinimg.com/236x/e4/ae/d0/e4aed00be6c5d6fc67d40b81811cccae.jpg)
+
 Chance is barely scraping out a living as a blogger, but that’s okay. Even when she’s got a lease somewhere, she’s usually sleeping on the floor of a 4I hangout, or on [Night's](https://github.com/kaseido/4thInternational/wiki/Night) sofa. Mostly Night’s sofa. Well, nearly entirely.
 
 Grew up on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology), where her parents still work as aerospace engineers. MNDA is a tech enclave, without the extremes of wealth and poverty that are the NeoTokyo norm. Her parents, like most MNDAnes, are corpier-than-thou and a bit fashy, of the “those people should just get off their drugs and their media and get a job” sort. 
