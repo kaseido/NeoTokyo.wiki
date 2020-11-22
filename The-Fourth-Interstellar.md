@@ -39,7 +39,7 @@ You can take that NB25 right off the cost of your Trauma Team subscription. It a
 
 The Revolutionary Soviet of Cyberpeasants and NetWorkers. One of the many little factions making up the Party. 
 
-A core group of Night, Friction, and Chance, determined to revitalize the Party. They're going to need cash, connections, credibility. 
+A core group of Chance, Friction, and Night, determined to revitalize the Party. They're going to need cash, connections, credibility. 
 
 Chance and her team of young minions are all over the political Netboards and the quality of their stuff is excellent: clearly they’ve got people who’re galactic-level masters of political theory and history. Argue with them, and you’re likely to find your Agent stuffed with open-source versions of 20th Century glosses on 18th Century Russian agrarian anarchist manifestoes, annotated to explain their relevance to the current sociotechnical milieu. Participate at your own risk. 
 
