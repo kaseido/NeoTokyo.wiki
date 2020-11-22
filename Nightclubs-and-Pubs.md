@@ -10,4 +10,4 @@ BDSM club/rocker venue in [Old Dome](https://github.com/kaseido/4thInternational
  
 ## The Asylum
 
-In [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome)a regular for [Night](https://github.com/kaseido/4thInternational/wiki/Night), [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect), and [Friction](https://github.com/kaseido/4thInternational/wiki/Friction). One of Night’s meetup spots. 
+In [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). A regular for [Night](https://github.com/kaseido/4thInternational/wiki/Night), [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect), and [Friction](https://github.com/kaseido/4thInternational/wiki/Friction). One of Night’s meetup spots. 
