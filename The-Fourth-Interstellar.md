@@ -30,9 +30,9 @@ The Party's shock troops. Not a lot of them at all, but fearless, and ready to t
 
 ## Onboarding
 
-Party membership is NB20/month. 
+Party membership is NB25/month. 
 
-You can take that 20 right off the cost of your Trauma Team subscription. It also gets you 10% off drinks and cover at a range of clubs and pubs. You also can scream for backup - _if_ you're up against a registered adversary of the Party. Luck of the draw whether your defense shows up in time, and whether it's a half-dozen Red Star Cyborgs or three middle-aged data-pushers with lead pipes. 
+You can take that NB25 right off the cost of your Trauma Team subscription. It also gets you 10% off drinks and cover at a range of clubs and pubs. You also can scream for backup - _if_ you're up against a registered adversary of the Party. Luck of the draw whether your defense shows up in time, and whether it's a half-dozen Red Star Cyborgs or three middle-aged data-pushers with lead pipes. 
 
 
 ## Night's Cell
