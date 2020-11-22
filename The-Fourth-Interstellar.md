@@ -1,5 +1,7 @@
 # The Fourth Interstellar
 
+NeoTokyo breeds factions like dogs breed fleas. Nobody’s heard of most of them. That said, the 4I has been around for ages, maybe as long as NeoTokyo itself. Generally, they’re known as folks you can go to for help if you’ve been targeted by fashies, if you’ve got word of a corp doing something egregious, or for muscle to back up a picket line. 
+
 The 4I is a loose organization of political parties on Human worlds – and particularly stations and commercial vessels – both within and outside the Federation. They have a long history of being anti-fascist, beginning with Trotsky’s break with Stalin over the Nazi-Soviet Pact as the Fourth International, through opposition to the Optimates and other neo-fascist groups of the Third World War. In the hundred years of human starflight prior to the founding of the Federation, they were the main labor movement for off-planet workers, but have fallen into obscurity in the Federation, particularly with the decline of capitalism on United Earth. 
 
 ## History
@@ -18,10 +20,18 @@ There's a twelve-person Secretariat elected by the consitutent parties. [Night](
 
 There hasn't been a General Secretary since the Thirtes. 
 
-## General
+## The Old Thirties
 
-These days, party members fall into three broad categories: belligerent and verbose middle-aged pub-drunks still trading on their heroic lost youth of the 2330s, belligerent and verbose know it all teens on the Net, and belligerent and verbose indie Medias. 
+Veterans of the "Emancipation," the successful Corp war against oversight. Thirty years ago they were street punks and activists who went up against incredibly powerful enemies, and lost gloriously. No few of them are still trading on their cred from the bad old days, or are reluctant to acknowledge the world has moved on. "The Old Thirties" as the younger generation dismissively calls them, hold 10 of the 12 seats on the Secretariat (aside from the pain in the ass [Night](https://github.com/kaseido/4thInternational/wiki/Night) and the highly regarded [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)), and consistently squelch efforts to change with the times. 
 
-The 4I is all over the political Netboards, and the quality of their stuff is excellent: clearly they’ve got people who’re galactic-level masters of political theory and history. Argue with them, and you’re likely to find your Agent stuffed with open-source versions of 20th Century glosses on 18th Century Russian agrarian anarchist manifestoes, annotated to explain their relevance to the current sociotechnical milieu. Participate at your own risk. 
+Whether they're seasoned street veterans with decades of experience or belligerent and verbose middle-aged pub-drunks still trading on their heroic lost youth is in the eye of the beholder. 
 
-NeoTokyo breeds factions like dogs breed fleas. Nobody’s heard of most of them. That said, the 4I has been around for ages, maybe as long as NeoTokyo itself. Generally, they’re known as folks you can go to for help if you’ve been targeted by fashies, if you’ve got word of a corp doing something egregious, or for muscle to back up a picket line. 
+## Propaganda
+
+The 4I is all over the political Netboards (Primarily Chance and her team of young minions), and the quality of their stuff is excellent: clearly they’ve got people who’re galactic-level masters of political theory and history. Argue with them, and you’re likely to find your Agent stuffed with open-source versions of 20th Century glosses on 18th Century Russian agrarian anarchist manifestoes, annotated to explain their relevance to the current sociotechnical milieu. Participate at your own risk. 
+
+Friction has high hopes for a huge social media campaign, and revitalizing the music and fashion scenes as a site of revolutionary energy, but that's a ways down the line yet. 
+
+## Night's Cell
+
+A core team of Night, Friction, and Chance, they're determined to revitalize the Party. They're going to need cash, connections, credibility. Time to get to work. 
