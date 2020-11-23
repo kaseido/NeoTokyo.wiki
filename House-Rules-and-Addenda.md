@@ -10,6 +10,10 @@
 
 Heavy Melee Weapon, plus DV12 save to avoid one-round stun
 
+### Bat'leth
+
+Heavy Melee Weapon, 2H only, otherwise standard
+
 ### Disruptor Pistol
 
 Very Heavy Pistol, plus [effects TBD]
