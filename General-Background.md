@@ -1,5 +1,16 @@
 # General Background
 
+## Calendar
+
+Twelve months of 30 days, divided into five weeks of six days. Since the first generation lived under domes, they didn't care if their calendar didn't sync with the seasons. 
+
+The calendar begins with Rand 1, Year 1: June 20, 2377CE. 
+
+The months are: Rand, Bezos, Grendel, Ghengis, Moskva, Thatcher, Kirin, Von Braun, Tereshkova, Gye-Lyong, Yamato, and Smith, in order. 
+There was a general consensus to name the months after the ships in the first settler fleet, and the rest of the slots were left to a contest. 
+
+We begin on 3 Rand 292, Stardate 44475.1. 
+
 ## Economy
 
 **Prices** are expressed in NeoBucks, which technically are a weighted basket of the twenty most widely used cryptocurrencies. You might be paid in any damn thing: you’ll want to check to ensure the brightly colored shells or soybean futures contracts or vials of designer drugs have a generally recognized (and favorable!) price in NeoBucks. 
