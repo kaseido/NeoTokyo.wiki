@@ -7,7 +7,7 @@
 
 ### DJ Cutoff Frequency
 
-Icewave DJ. Regular at The Asylum
+Icewave DJ. Regular at [The Asylum](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-asylum)
 
 ### The Merry Stripes
 
