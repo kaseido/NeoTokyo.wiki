@@ -1,5 +1,7 @@
 # Meta
 
+## House Rules and Addenda
+
 ## Resources
 
 [Cyberpunk Name Generator: ethnic, corps, screennames](https://donjon.bin.sh/scifi/name/#type=cp;cp=modern_female)
