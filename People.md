@@ -8,6 +8,8 @@
 
 ### [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream)
 
+### [Resa's Character]
+
 ## Major NPCS
 
 ### [Night](https://github.com/kaseido/4thInternational/wiki/Night)
