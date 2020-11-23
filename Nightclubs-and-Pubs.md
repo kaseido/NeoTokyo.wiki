@@ -20,4 +20,4 @@ In [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). A regu
 
 ### Regulars
 
-[DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/Pop-Culture#dj-cutoff-frequency)
+[DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
