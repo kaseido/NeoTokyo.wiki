@@ -2,11 +2,11 @@
 
 ## Wu Media Global
 
-One of the major entertainment conglomerates
+One of the major entertainment conglomerates.
 
 ### CyCom Consolidated Media
 
-The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)
+The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
 
 ## Amano Cybernetics GmbH
 
