@@ -1,5 +1,13 @@
 # Meta
 
+## resources
+
+[Cyberpunk Name Generator: ethnic, corps, screennames](https://donjon.bin.sh/scifi/name/#type=cp;cp=modern_female)
+
+[Cyberpunk Nickname Generator](https://www.fantasynamegenerators.com/cyberpunk-names.php)
+
+[John's Cyberpunk Pinboard](https://www.pinterest.com/darth_academicus/cyberpunk/)
+
 ## Roleplaying Cyberpsychosis
  
 ### Empathy 2
