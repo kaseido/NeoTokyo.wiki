@@ -1,6 +1,6 @@
 # Carbide (Leon Whittaker)
 
-They disappeared, he was raised on the streets, in an area being resettled by Reclaimers. 
+Parents disappeared in the Emancipation, he was raised on the streets.
 
 ## Enemies
 
