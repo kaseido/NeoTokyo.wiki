@@ -7,8 +7,6 @@
 
 ### [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
 
-Icewave DJ. Regular at [The Asylum](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-asylum)
-
 ### The Merry Stripes
 
 ### Cannibal Essence
