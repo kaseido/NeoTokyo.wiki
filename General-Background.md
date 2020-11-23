@@ -4,7 +4,7 @@
 
 Twelve months of 30 days, divided into five weeks of six days. Since the first generation lived under domes, they didn't care if their calendar didn't sync with the seasons. 
 
-The calendar begins with Rand 1, Year 1: June 20, 2377CE. 
+The calendar begins with 1 Rand, Year 1: June 20, 2377CE. 
 
 The months are: Rand, Bezos, Grendel, Ghengis, Moskva, Thatcher, Kirin, Von Braun, Tereshkova, Gye-Lyong, Yamato, and Smith, in order. 
 There was a general consensus to name the months after the ships in the first settler fleet, and the rest of the slots were left to a contest. 
