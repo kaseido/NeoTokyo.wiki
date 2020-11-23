@@ -5,6 +5,10 @@
 
 ### [Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
 
+### DJ Cutoff Frequency
+
+Icewave DJ. Regular at The Asylum
+
 ### The Merry Stripes
 
 ### Cannibal Essence
