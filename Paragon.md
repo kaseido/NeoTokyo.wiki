@@ -2,14 +2,16 @@
 
 ![](https://github.com/kaseido/4thInternational/blob/main/paragon2.jpg)
 
-Born & raised in upper levels of the Spire. Got a nepotistic job as a corp netrunner, was gonna marry an exec. Then she came home and all of her family and dog dead. she ran. 
+Her parents were senior executives at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInternational/wiki/Corps#bai-st-pierre-pharmaceuticals).
+
+Born & raised in upper levels of the Spire. Got a nepotistic job as a corp netrunner, was gonna marry an exec. Then she came home and found all of her family and dog dead. she ran. She discovered she'd been framed for the murder, as the sole survivor. Her ex-fiance believes she's responsible - which was a great career move for him. 
 
 She absolutely refuses to load antipersonnel programs on her deck: she won’t actually become a murderer. 
 Not been on the streets more than a year or two. She’s changed up everyting…. except Dino (and that’s a real big identifying feature).
  
 ## Enemies
 
-One of her enemies was responsible for framing her, and can throw an entire corp at her. 
+One of her enemies (somebody senior at BSPP) was responsible for framing her, and can throw an entire corp at her. 
 
 Another is a childhood enemy – possibly Carbide’s embarrassed corp enemy. 
 
