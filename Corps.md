@@ -1,6 +1,6 @@
 # Corps
 
-##Continental Brands
+## Continental Brands
 
 They own food. Pretty much all the food. And drugs. And most every non-media replicator IP worth owning. 
 
