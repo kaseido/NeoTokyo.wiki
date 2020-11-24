@@ -26,8 +26,8 @@ Netrunner/Rocker, Connection, 4I
 
 ## Minor NPCs
 
-### [Terminal Bunny](https://github.com/kaseido/4thInternational/wiki/Terminal-Bunny)
-
 ### [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
 
 ### [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
+
+### [Terminal Bunny](https://github.com/kaseido/4thInternational/wiki/Terminal-Bunny)
