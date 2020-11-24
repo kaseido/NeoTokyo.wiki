@@ -29,5 +29,3 @@ Netrunner/Rocker, Connection, 4I
 ### [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
 
 ### [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
-
-### [Terminal Bunny](https://github.com/kaseido/4thInternational/wiki/Terminal-Bunny)
