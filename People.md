@@ -8,7 +8,7 @@
 
 ### [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream)
 
-### [Resa's Character]
+### [Virago](https://github.com/kaseido/4thInternational/wiki/Virago)
 
 ## Major NPCS
 
