@@ -1,5 +1,14 @@
 # Corps
 
+##Continental Brands
+
+They own food. Pretty much all the food. And drugs. And most every non-media replicator IP worth owning. 
+
+## Bai-St Pierre Pharmaceuticals 
+
+The major pharmaceutical subsidiary. 
+Employers of 
+
 ## Wu Media Global
 
 One of the major entertainment conglomerates.
