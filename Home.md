@@ -6,6 +6,8 @@ Welcome to the 4th International wiki!
 
 [Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
 
+[Corps](https://github.com/kaseido/4thInternational/wiki/Corps)
+
 [Pop Culture](https://github.com/kaseido/4thInternational/wiki/Pop-Culture)
 
 [Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies)
@@ -13,8 +15,6 @@ Welcome to the 4th International wiki!
 [Allies](https://github.com/kaseido/4thInternational/wiki/Allies)
 
 [Aliens](https://github.com/kaseido/4thInternational/wiki/Aliens)
-
-[Corps](https://github.com/kaseido/4thInternational/wiki/Corps)
 
 [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
 
