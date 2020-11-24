@@ -7,7 +7,10 @@ They own food. Pretty much all the food. And drugs. And most every non-media rep
 ## Bai-St Pierre Pharmaceuticals 
 
 The major pharmaceutical subsidiary. 
-Employers of 
+
+Family scion Harb Bai is an overgrown frat boy, but not without promise. He heads the Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). Inherited the best collection of 20th Century superhero comics in known space. 
+
+Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)'s parents until their unfortunate but entirely necessary termination. 
 
 ## Wu Media Global
 
