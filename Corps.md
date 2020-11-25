@@ -16,6 +16,10 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 One of the major entertainment conglomerates.
 
+### Bykova World Services
+
+A major player in the service industry. Concierges, catering, high-end maid services (the Sekushīna Meido! division). 
+
 ### CyCom Consolidated Media
 
 The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
