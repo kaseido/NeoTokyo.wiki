@@ -1,8 +1,8 @@
 # Corps
 
-## Continental Brands
+## Amano Cybernetics GmbH
 
-They own food. Pretty much all the food. And drugs. And most every non-media replicator IP worth owning. 
+a major designer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents. 
 
 ## Bai-St Pierre Pharmaceuticals 
 
@@ -12,17 +12,9 @@ Family scion Harb Bai is an overgrown frat boy, but not without promise. He head
 
 Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)'s parents until their unfortunate but entirely necessary termination. 
 
-## Wu Media Global
+## Continental Brands
 
-One of the major entertainment conglomerates.
-
-### CyCom Consolidated Media
-
-The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
-
-## Amano Cybernetics GmbH
-
-a major designer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents. 
+They own food. Pretty much all the food. And drugs. And most every non-media replicator IP worth owning. 
 
 ## Lavigne Aerospace Group
 
@@ -31,6 +23,16 @@ Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternatio
 ### Exanic Engineering 
 
 An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology). Employers of [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents. 
+
+
+## Wu Media Global
+
+One of the major entertainment conglomerates.
+
+### CyCom Consolidated Media
+
+The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
+
 
 ## Zephyr Wildner Services Unlimited
 
