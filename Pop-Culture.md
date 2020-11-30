@@ -3,7 +3,7 @@
 ## Bands
 ### [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
 
-### Monsters of Malice
+### [Monsters of Malice](https://github.com/kaseido/4thInternational/wiki/Monsters-of-Malice)
 
 ### [Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
 
