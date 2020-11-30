@@ -24,6 +24,8 @@ Media, 4I
 
 Netrunner/Rocker, Connection, 4I
 
+## [Personal Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies#personal)
+
 ## Minor NPCs
 
 ### [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
