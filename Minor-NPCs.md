@@ -4,8 +4,8 @@
 
 ## Minerva Hartjen, MD, Phd
 
-In 2366, sugeon and biomedical researcher at [CranioSys Integrated Services](https://github.com/kaseido/4thInternational/wiki/Corps#craniosys-integrated-services)
+In 2366, sugeon and biomedical researcher (age 44) at [CranioSys Integrated Services](https://github.com/kaseido/4thInternational/wiki/Corps#craniosys-integrated-services)
 
 ## Isolde Foxwell
 
-In 2366, an up and coming young exec at [TFS Specialized Defense](https://github.com/kaseido/4thInternational/wiki/Corps#tfs-specialized-defense)
+In 2366, an up and coming young exec (age 28) at [TFS Specialized Defense](https://github.com/kaseido/4thInternational/wiki/Corps#tfs-specialized-defense)
