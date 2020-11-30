@@ -3,6 +3,8 @@
 ## Bands
 ### [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
 
+### The Pandemonium
+
 ### [Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
 
 ### [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
