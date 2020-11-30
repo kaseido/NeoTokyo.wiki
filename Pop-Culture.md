@@ -3,7 +3,7 @@
 ## Bands
 ### [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
 
-### The Pandemonium
+### Monsters of Malice
 
 ### [Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
 
@@ -41,8 +41,6 @@ fetish chrome jobs, regulars at [Crimson](https://github.com/kaseido/4thInternat
 ### Flux Artillery			
 
 [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
-
-### Monsters of Malice
 
 ### Mighty Echo
 
