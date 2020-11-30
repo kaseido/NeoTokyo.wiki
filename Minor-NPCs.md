@@ -1,5 +1,3 @@
-# Minor NPCs
-
 ## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
 
 ## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
