@@ -2,7 +2,7 @@
 
 ## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
 
-## Harb Bai
+## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
 
 ## Minerva Hartjen, MD, Phd
 
