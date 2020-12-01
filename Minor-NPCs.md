@@ -2,6 +2,8 @@
 
 ## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
 
+## Harb Bai
+
 ## Minerva Hartjen, MD, Phd
 
 In 2366, sugeon and biomedical researcher (age 44) at [CranioSys Integrated Services](https://github.com/kaseido/4thInternational/wiki/Corps#craniosys-integrated-services)
