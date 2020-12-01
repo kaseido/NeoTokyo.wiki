@@ -4,7 +4,7 @@ Fronted by [Lady Chaos](https://github.com/kaseido/4thInternational/wiki/Lady-Ch
 
 Bizz’gal: manager/netrunner/fx specialist
 
-Dirzinazz: bass
+Drizinazz: bass
 
 Vagomith: drums
 
