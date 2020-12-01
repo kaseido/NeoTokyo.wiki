@@ -2,6 +2,12 @@
 
 ## House Rules and Addenda
 
+1. Anything priced up to Expensive (NB500) you can just buy readily in Old Dome
+
+2. Anything above that level, you can also buy readily - if you can get into The Spire, avoid security, pass shop clerk plausibility test, and get back out, or once Night has hit Level 5, arrange through her at some chance of failure and/or markup over retail, for her arranging to fall off a truck somewhere in The Spire
+
+3. Luck **_can_** be used on death saves
+
 ## Resources
 
 [Cyberpunk Name Generator: ethnic, corps, screennames](https://donjon.bin.sh/scifi/name/#type=cp;cp=modern_female)
