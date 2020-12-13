@@ -4,6 +4,8 @@ Everybody believes the full body damage was a terrible accident, because who wou
 
 Raised in the [CyCom](https://github.com/kaseido/4thInternational/wiki/Corps#cycom-consolidated-media) popstar factory. 
 
+After an apparent accident, required full-body replacement surgery at [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). CyCom owned her contract till her body was paid off, which took fifteen years. She's free at last and on her own. 
+
 Family imprisoned. 
 
 Broken up by the murder of her original body, seeking vengeance. 
