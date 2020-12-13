@@ -20,6 +20,10 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 Cognitive enhancement development and installation
 
+### The Horizon Group
+
+Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
+
 ## Continental Brands
 
 They own food. Pretty much all the food. And most every non-media replicator IP worth owning. 
