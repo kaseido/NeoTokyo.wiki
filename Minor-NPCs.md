@@ -4,6 +4,10 @@
 
 ## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
 
+## Marcus Ashworth
+
+VP of Client Services for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). Blackmailer, sex-slaver - run of the mill corp VP in other words. 
+
 ## Minerva Hartjen, MD, Phd
 
 In 2366, sugeon and biomedical researcher (age 44) at [CranioSys Integrated Services](https://github.com/kaseido/4thInternational/wiki/Corps#craniosys-integrated-services)
