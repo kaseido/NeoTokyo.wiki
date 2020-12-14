@@ -6,4 +6,6 @@ Sheltered, relatively straitlaced (for Neo Tokyo) upbringing. Parents mid-level 
 
 Age 23. Dropped out of [Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university) after three years, for undisclosed reasons. Has known [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect) through [the Party](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar) since she was 14. Met [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) two years ago. Goes dancing with Chance and Friction whenever possible. Ace. Knows Chance crushes on her massively, is cool with it. They’re completely close, talking constantly, every day. 
 
+Her Agent is named Maria, after the socialist revolutionary gynoid from _Metropolis._
+
 She’s not a member of the Party Secretariat, just General Secretary of one of the subsidiary micro-parties. She’s bucking for leadership, though: the older generation dominating the Secretariat is tired, out of touch, mostly hanging out in pubs arguing ancient doctrine and calling for the occasional strike. She means to steal the Party – and the Plan – out from under them. 
