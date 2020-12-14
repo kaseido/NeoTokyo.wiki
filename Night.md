@@ -1,6 +1,6 @@
 # Night (Evelyn Catlow)
 
-![](https://i.pinimg.com/564x/71/e2/88/71e288d1a778098364f85cec62918783.jpg)
+![](https://github.com/kaseido/4thInternational/blob/main/f02d6621804de6492df63b6a553e4747.jpg)
 
 Sheltered, relatively straitlaced (for Neo Tokyo) upbringing. Parents mid-level strategic planning execs for [Amano Cybernetics GmbH](https://github.com/kaseido/4thInternational/wiki/Corps#amano-cybernetics-gmbh), in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Her uncle Evan (Firebrand) whom she’s semi-named after is a lifelong 4I guy, and she grew up listening to his stories of the revolts of the 2330s. Got her values from him, though her brains and strategic thinking are definitely from her folks. 
 
