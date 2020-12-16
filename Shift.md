@@ -8,7 +8,7 @@ Then Ashworth upped the stakes, saying he’d bring their account due unless the
 
 Shift came to 4I, and was thrilled to encounter Starscream, who took the lead on helping them out. A bit of espionage by Paragon revealed he'd recorded video of multiple clients, clearly coerced. She sold the videos to the EVP of Marketing for The Horizon Group, who ordered Ashworth's termination - with extreme prejudice. 
 
-Paragon donated half her take from the sale to the 4I to fund programs for wayward young full body mods, which Night matched. 
+Paragon donated half her take from the sale to the 4I to fund programs for wayward young full body mods, which Night matched. Carbide comped them on removing their icky bits. 
 
 Shift's working closely with both 4I and the team now, and has produced a teaser video for Starscream, with a full documentary in the works. They're also going to be volunteering with whatever 4I sets up to help their people. 
  
