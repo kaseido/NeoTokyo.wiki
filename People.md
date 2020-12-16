@@ -26,6 +26,8 @@ Netrunner/Rocker, Connection, 4I
 
 ### [Shift](https://github.com/kaseido/4thInternational/wiki/Shift)
 
+Holonovela writer/director, volunteer social worker, 4I
+
 ## [Personal Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies#personal)
 
 ## [Minor NPCs](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs)
