@@ -1,10 +1,10 @@
-## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
+## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
 
 ## [Count Wavnstein](https://github.com/kaseido/4thInternational/wiki/Count-Wavnstein)
 
-## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
+## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
 
-## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
+## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
 
 ## Iolanthe Barrett
 
