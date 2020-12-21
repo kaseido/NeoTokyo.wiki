@@ -22,6 +22,10 @@ Sculptor, well-known in corporate circles for intriguing but innocuous executive
 
 Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wiki/Corps#murenano).
 
+## Selene Vanlith
+
+EVP of Marketing for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). A negotiating terror: massively lowballed Paragon and Shift in their settlements over the Ashworth incident. 
+
 ## Marcus Ashworth
 
 Former VP of Client Services for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). Blackmailer, sex-slaver - run of the mill corp VP in other words. Terminated with extreme prejudice due to bad PR over blackmailing clients. 
