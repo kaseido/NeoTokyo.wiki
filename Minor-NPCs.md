@@ -1,5 +1,7 @@
 ## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
 
+## [Count Wavnstein](https://github.com/kaseido/4thInternational/wiki/Count-Wavnstein)
+
 ## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
 
 ## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
