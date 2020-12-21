@@ -24,6 +24,8 @@ Cognitive enhancement development and installation
 
 Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
 
+EVP of Marketing Selene Vanlith is a force to be reckoned with. 
+
 ## Bondarenko Amalgamated Defense Industries (BADI)
 
 Major producer of weapons systems, from corp defense to heavy assault. Does a lot of off-planet business, but not with the Federation. 
