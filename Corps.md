@@ -24,7 +24,7 @@ Cognitive enhancement development and installation
 
 Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
 
-EVP of Marketing [Selene Vanlith](## [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith)) is a force to be reckoned with. 
+EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
 
 ## Bondarenko Amalgamated Defense Industries (BADI)
 
