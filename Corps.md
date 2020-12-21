@@ -24,13 +24,21 @@ Cognitive enhancement development and installation
 
 Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
 
+## Bondarenko Amalgamated Defense Industries (BADI)
+
+Major producer of weapons systems, from corp defense to heavy assault. Does a lot of off-planet business, but not with the Federation. 
+
+### MureNano
+
+Small design firm working on medical nanotech, acquired by BADI and ordered to switch to antipersonnel applications. 
+
 ## Continental Brands
 
 They own food. Pretty much all the food. And most every non-media replicator IP worth owning. 
 
 ## Lavigne Aerospace Group
 
-Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology). Parent company of Exanic Engineering. 
+Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology) 
 
 ### Exanic Engineering 
 
