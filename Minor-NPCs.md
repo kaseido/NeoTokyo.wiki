@@ -6,6 +6,8 @@
 
 ## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
 
+## [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith)
+
 ## Iolanthe Barrett
 
 Netwatch agent.
@@ -21,10 +23,6 @@ Sculptor, well-known in corporate circles for intriguing but innocuous executive
 ## Arik Moneaux
 
 Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wiki/Corps#murenano).
-
-## Selene Vanlith
-
-EVP of Marketing for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). A negotiating terror: massively lowballed Paragon and Shift in their settlements over the Ashworth incident. 
 
 ## Marcus Ashworth
 
