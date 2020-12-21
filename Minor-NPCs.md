@@ -4,6 +4,22 @@
 
 ## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
 
+## Iolanthe Barrett
+
+Netwatch agent.
+
+## Kentaro Mochizuki
+
+Netwatch agent. 
+
+## Lachlan Waring
+
+Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces.
+
+## Arik Moneaux
+
+Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wiki/Corps#murenano).
+
 ## Marcus Ashworth
 
 Former VP of Client Services for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). Blackmailer, sex-slaver - run of the mill corp VP in other words. Terminated with extreme prejudice due to bad PR over blackmailing clients. 
