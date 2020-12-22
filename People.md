@@ -20,7 +20,7 @@ Fixer, Your Charlie, 4I
 
 Media, 4I
 
-### [Friction](https://github.com/kaseido/4thInternational/wiki/Friction)
+### [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))
 
 Netrunner/Rocker, Connection, 4I
 
