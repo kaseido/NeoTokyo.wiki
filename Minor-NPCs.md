@@ -24,6 +24,10 @@ Sculptor, well-known in corporate circles for intriguing but innocuous executive
 
 Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wiki/Corps#murenano).
 
+## Agent Orange
+
+Fixer for the [Napalm Freaks](https://github.com/kaseido/4thInternational/wiki/Allies#the-napalm-freaks). Owes Night NB185,000 worth of favors. 
+
 ## Marcus Ashworth
 
 Former VP of Client Services for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). Blackmailer, sex-slaver - run of the mill corp VP in other words. Terminated with extreme prejudice due to bad PR over blackmailing clients. 
