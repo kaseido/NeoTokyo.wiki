@@ -10,7 +10,9 @@ a major designer of cognitive enhancements, based in [Koto City](https://github.
 
 ### Bai-St Pierre Pharmaceuticals 
 
-The major pharmaceutical subsidiary. The team stole NB150,000 worth of drugs and an armored car worth NB185,000 from them. 
+The major pharmaceutical subsidiary. 
+
+The team stole NB150,000 worth of drugs and an armored car worth NB185,000 from them. 
 
 [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) heads the Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). 
 
