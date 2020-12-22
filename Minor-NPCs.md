@@ -1,6 +1,6 @@
 ## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
 
-## [Count Wavnstein](https://github.com/kaseido/4thInternational/wiki/Count-Wavnstein)
+## [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
 
 ## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
 
