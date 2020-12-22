@@ -8,4 +8,4 @@ Team members:
 
 ### Carlo Di Rossi: Bodyguard
 
-### Peregrine Forgrave: Netrunner
+### [Peregrine Forgrave](https://github.com/kaseido/4thInternational/wiki/Peregrine-Forgrave): Netrunner
