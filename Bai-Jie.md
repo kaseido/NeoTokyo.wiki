@@ -4,7 +4,7 @@
 
 Head of Security for [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInternational/wiki/Corps#bai-st-pierre-pharmaceuticals).
 
-Team members: 
+## Team members: 
 
 ### Carlo Di Rossi: Bodyguard
 
