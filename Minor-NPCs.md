@@ -10,11 +10,11 @@
 
 ## Iolanthe Barrett
 
-Netwatch agent.
+[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent.
 
 ## Kentaro Mochizuki
 
-Netwatch agent. 
+[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. 
 
 ## Lachlan Waring
 
