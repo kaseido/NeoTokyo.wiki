@@ -58,7 +58,11 @@ The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido
 
 ## Zephyr Wildner Services Unlimited
 
-A major player in the service industry. Concierges, catering, high-end maid services (the Sekushīna Meido! division). 
+A major player in the service industry, from personal stylists to mercenary companies. 
+
+### Sekushīna Meido! Division
+
+High-end maid services.
 
 ### TFS Specialized Defense 
 
