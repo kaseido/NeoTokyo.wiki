@@ -1,4 +1,4 @@
-# Count Wavnstein (Fiona Price)
+# Dr. Goodbytes (Fiona Price)
 
 ![](https://github.com/kaseido/4thInternational/blob/main/fiona%20small.jpg)
 
