@@ -10,9 +10,9 @@ a major designer of cognitive enhancements, based in [Koto City](https://github.
 
 ### Bai-St Pierre Pharmaceuticals 
 
-The major pharmaceutical subsidiary. 
+The major pharmaceutical subsidiary. The team stole NB150,000 worth of drugs and an armored car worth NB185,000 from them. 
 
-[Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) is an overgrown frat boy, but not without promise. He heads the Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). Inherited the best collection of 20th Century superhero comics in known space. 
+[Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) is an overgrown frat boy, but not without promise. He heads the Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). Inherited the best collection of 20th Century superhero comics in known space. Lost five comics to theft by his Sekushīna Meido! housecleaners. A huge Starscream stan. 
 
 [Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), an elder cousin of Harb, is head of security. She is not an overgrown frat boy. 
 
