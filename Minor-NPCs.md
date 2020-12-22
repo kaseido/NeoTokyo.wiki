@@ -10,11 +10,11 @@
 
 ## Iolanthe Barrett
 
-[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent.
+[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
 
-## Kentaro Mochizuki
+## Thieu Linvaa
 
-[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. 
+[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Vulcan/human, nonbinary, AI researcher/netrunner.
 
 ## Lachlan Waring
 
