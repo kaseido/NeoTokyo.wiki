@@ -14,6 +14,8 @@ BDSM club/rocker venue in [Old Dome](https://github.com/kaseido/4thInternational
 
 ### Talent
 
+[Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
+
 [Asylum of Sin](https://github.com/kaseido/4thInternational/wiki/Pop-Culture#asylum-of-sin)
 
 [Caged Droids](https://github.com/kaseido/4thInternational/wiki/Pop-Culture#caged-droids)
