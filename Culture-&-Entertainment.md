@@ -22,7 +22,10 @@ BDSM club/rocker venue in [Old Dome](https://github.com/kaseido/4thInternational
 Currently the hot club in [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire) for edgy junior corps. 
 
 # Galleries
-## Arcadia 15, hot contemporary art gallery in Old Dome. Friction is a regular at openings. 
+
+## Arcadia 15
+
+Hot contemporary art gallery in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Friction is a regular at openings. 
 
 
 # Pubs and Diners
