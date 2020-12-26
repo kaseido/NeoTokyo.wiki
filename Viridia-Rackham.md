@@ -5,3 +5,9 @@
 Manager, Old Dome Development, for [Odaiba Securities](https://github.com/kaseido/4thInternational/wiki/Corps#odaiba-securities). 
 
 Age 23. Lives with brother? twin? husband? gender-flipped clone? [Taliesin Rackham](https://github.com/kaseido/4thInternational/wiki/Taliesin-Rackham) in a corp gated community in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). 
+
+## Staff
+
+### Sibyl Drayden, "personal assistant."
+
+### Tsui Ju-Shao, "research associate."
