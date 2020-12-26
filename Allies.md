@@ -6,7 +6,7 @@ Boostergang. Their fixer is Agent Orange, who's worked with Night. The gang owes
 
 ### The Happy Aura Fan Club (Gorn)
 
-They have monthly meetings. And their own Gorn-face Happy Aura licensed emoji. And access to heavy weapons. 
+They have monthly meetings in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). And their own Gorn-face Happy Aura licensed emoji. And access to heavy weapons. 
 
 ## Personal
 
