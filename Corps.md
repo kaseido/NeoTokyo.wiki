@@ -72,4 +72,4 @@ A heavy mercenary company, specializing in hard targets and demolition.
 
 ## Odaiba Securities
 
-A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with `strike`tentacles`/strike` branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
+A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
