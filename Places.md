@@ -14,4 +14,4 @@
 
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
-## [Culture & Entertainment](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs)
+## [Culture & Entertainment](https://github.com/kaseido/4thInternational/wiki/Culture-&-Entertainment)
