@@ -28,6 +28,10 @@ Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wik
 
 Fixer for the [Napalm Freaks](https://github.com/kaseido/4thInternational/wiki/Allies#the-napalm-freaks). Owes Night NB185,000 worth of favors. 
 
+## Ebit
+
+Ferengi loanshark, a mid-level player. Lives on a lower level of The Spire, most of his clients in Old Dome. 
+
 ## Marcus Ashworth
 
 Former VP of Client Services for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). Blackmailer, sex-slaver - run of the mill corp VP in other words. Terminated with extreme prejudice due to bad PR over blackmailing clients. 
