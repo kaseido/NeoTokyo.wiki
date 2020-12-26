@@ -26,14 +26,14 @@ Currently the hot club in [The Spire](https://github.com/kaseido/4thInternationa
 
 ## Arcadia 15
 
-Hot contemporary art gallery in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Friction is a regular at openings. 
+Hot contemporary art gallery in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) is a regular at openings. 
 
 
 # Pubs and Diners
 
 ## The Crimson Diner
 
-Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. Night sometimes rents the back rooms for secure meetings. 
+Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. [Night](https://github.com/kaseido/4thInternational/wiki/Night) sometimes rents the back rooms for secure meetings. 
 
 
 ## The Unicorn and Serpent 
