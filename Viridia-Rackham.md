@@ -10,4 +10,4 @@ Age 23. Lives with brother? twin? husband? gender-flipped clone? [Taliesin Rackh
 
 ### [Sibyl Drayden](https://github.com/kaseido/4thInternational/wiki/Sibyl-Drayden-(%22Windsor%22)), "personal assistant."
 
-### Tsui Ju-Shao, "research associate."
+### [Tsui Ju-Shao](https://github.com/kaseido/4thInternational/wiki/Tsui-Ju-Shao-(%22Qingniao%22)), "research associate."
