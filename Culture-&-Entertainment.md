@@ -1,4 +1,4 @@
-# Nightclubs and Pubs
+# Nightclubs
 
 ## The Asylum
 
@@ -20,6 +20,17 @@ BDSM club/rocker venue in [Old Dome](https://github.com/kaseido/4thInternational
 
 ## The Electrozone
 Currently the hot club in [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire) for edgy junior corps. 
+
+# Galleries
+## Arcadia 15, hot contemporary art gallery in Old Dome. Friction is a regular at openings. 
+
+
+# Pubs and Diners
+
+## The Crimson Diner
+
+Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. Night sometimes rents the back rooms for secure meetings. 
+
 
 ## The Unicorn and Serpent 
 
