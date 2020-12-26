@@ -23,3 +23,7 @@ Mina Sinchaloy, sniper
 ### Church of Loki/Liesmiths
 
 Chaotic Neutral, but fashies are boring 
+
+Lady Sylvanas, Old Dome High Priestess
+
+Jack 5parr0w, Old Dome Fixer
