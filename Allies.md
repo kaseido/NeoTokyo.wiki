@@ -16,6 +16,10 @@ They have monthly meetings in [Koto City](https://github.com/kaseido/4thInternat
 
 Russian antifa strike groups, all female
 
+Tsveta Vecherniy, Old Dome Fixer
+
+Mina Sinchaloy, sniper
+
 ### Church of Loki/Liesmiths
 
 Chaotic Neutral, but fashies are boring 
