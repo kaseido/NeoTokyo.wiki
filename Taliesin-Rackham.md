@@ -5,3 +5,9 @@
 Manager, Real Estate Backed Securities, for [Odaiba Securities](https://github.com/kaseido/4thInternational/wiki/Corps#odaiba-securities).
 
 Age 23. Lives with sister? twin? wife? gender-flipped clone? [Viridia Rackham](https://github.com/kaseido/4thInternational/wiki/Viridia-Rackham) in a corp gated community in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome).
+
+## Staff
+
+### Sibyl Drayden, "personal assistant."
+
+### Tsui Ju-Shao, "research associate."
