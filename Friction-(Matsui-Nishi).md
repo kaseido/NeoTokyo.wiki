@@ -8,5 +8,5 @@ Netrunning brings in the NeoBucks, but she thinks she can do more for the Party 
 
 Doesn’t care much about politics, but really believes in truth, beauty, and justice. She’d make a lovely and well-adjusted member of a Federation core world. Here, she’s determined to liberate everyone, not get her personal ticket out. 
 
-She's a major source of clients for the 4I, since she knows and talks to _everybody_. Close friends with [Night](https://github.com/kaseido/4thInternational/wiki/Night and Chance, and they go dancing togehter frequently (not that Chance can dance). 
+She's a major source of clients for the 4I, since she knows and talks to _everybody_. Close friends with [Night](https://github.com/kaseido/4thInternational/wiki/Night) and Chance, and they go dancing togehter frequently (not that Chance can dance). 
 
