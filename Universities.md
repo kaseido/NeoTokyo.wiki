@@ -2,7 +2,7 @@
 
 ## Shimizu University 
 
-Overall the best university on NeoTokyo, though Ishikawa University begs to differ, often with artillery. 
+Overall the best university on NeoTokyo, though Ishikawa University begs to differ, ocasionally with artillery. 
 
 Located in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
@@ -22,7 +22,7 @@ THE school for the visual arts. Located in [Koto City](https://github.com/kaseid
 
 ## The Pennington School
 
-highly respected programs in media and creative writing, with a substantial offworlder population. Located in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). 
+Highly respected programs in media and creative writing, with a substantial offworlder population. Located in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). 
 
 The original; the Earth campus is a lamestream branch. 
 
