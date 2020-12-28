@@ -16,7 +16,7 @@ Three years ago (2362), in the aftermath of a corp coup resulting in a widesprea
 
 ## Structure
 
-There's a twelve-person Secretariat elected by the consitutent parties. [Night](https://github.com/kaseido/4thInternational/wiki/Night) and [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect) are the only younger members. 
+There's a twelve-person Secretariat elected by the consitutent parties.  [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect) is the only younger member. 
 
 There hasn't been a General Secretary since the Thirtes. 
 
