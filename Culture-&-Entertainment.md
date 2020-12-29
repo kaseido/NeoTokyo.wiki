@@ -28,7 +28,7 @@ Currently the hot club in [The Spire](https://github.com/kaseido/4thInternationa
 
 ## Arcadia 15
 
-Hot contemporary art gallery in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) is a regular at openings. 
+Hot contemporary art gallery in [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) is a regular at openings. 
 
 
 # Pubs and Diners
