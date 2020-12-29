@@ -35,7 +35,7 @@ Hot contemporary art gallery in [The Spire](https://github.com/kaseido/4thIntern
 
 ### Café Hoàn Kiếm
 
-48th Floor of the Spire, lakeside. Try the egg coffee and chocolate truffles, or the brownies made from Vietnamese cocoa.
+48th Floor of [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire), lakeside. Try the egg coffee and chocolate truffles, or the brownies made from Vietnamese cocoa.
 
 No longer has a striking Vulcan/Human nonbinary on staff. 
 
