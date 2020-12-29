@@ -1,4 +1,4 @@
-# Peregrine Forgrave
+# Peregrine Forgrave ("Hayabusa")
 
 ![](https://github.com/kaseido/4thInternational/blob/main/Peregrine%20Forgrave%20Bao%20Netrunner.jpg)
 
