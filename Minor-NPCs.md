@@ -18,11 +18,11 @@
 
 ## Lachlan Waring
 
-Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
+"Deceased." Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
 
 ## Arik Moneaux
 
-Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wiki/Corps#murenano). Married to Lachlan Waring. 
+"Deceased." Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wiki/Corps#murenano). Married to Lachlan Waring. 
 
 ## Agent Orange
 
