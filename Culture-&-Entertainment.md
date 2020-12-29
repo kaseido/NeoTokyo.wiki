@@ -33,6 +33,13 @@ Hot contemporary art gallery in [Old Dome](https://github.com/kaseido/4thInterna
 
 # Pubs and Diners
 
+### Café Hoàn Kiếm
+
+48th Floor of the Spire, lakeside. Try the egg coffee and chocolate truffles, or the brownies made from Vietnamese cocoa.
+
+No longer has a striking Vulcan/Human nonbinary on staff. 
+
+
 ## The Crimson Diner
 
 Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. [Night](https://github.com/kaseido/4thInternational/wiki/Night) sometimes rents the back rooms for secure meetings. 
