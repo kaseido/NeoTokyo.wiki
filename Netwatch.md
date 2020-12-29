@@ -12,4 +12,4 @@ The story of a planetary-scale self-destruct of last resort is probably just an 
 
 ### [Iolanthe Barrett](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs#iolanthe-barrett)
 
-### [Kentaro Mochizuki](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs#kentaro-mochizuki)
+### [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs#thieu-linvaa)
