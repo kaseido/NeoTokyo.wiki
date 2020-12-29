@@ -30,6 +30,10 @@ Specialists in legitmate, non-augmented full-body replacements. Did the work for
 
 EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
 
+## LTC Defense
+
+Specialists in antipersonnel systems. 
+
 ## Bondarenko Amalgamated Defense Industries (BADI)
 
 Major producer of weapons systems, from corp defense to heavy assault. Does a lot of off-planet business, but not with the Federation. 
