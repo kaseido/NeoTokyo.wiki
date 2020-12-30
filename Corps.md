@@ -78,10 +78,10 @@ A heavy mercenary company, specializing in hard targets and demolition.
 
 Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology).
 
+### Loving Hands Insurance
+
+Generally known as "GrabbyHands."
+
 ## Odaiba Securities
 
 A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
-
-## Loving Hands Insurance
-
-Generally known as "GrabbyHands."
