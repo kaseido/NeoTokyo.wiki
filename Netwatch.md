@@ -8,8 +8,18 @@ The [4I](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstella
 
 The story of a planetary-scale self-destruct of last resort is probably just an urban legend. Right? 
 
+## Locations
+
+### [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
+
+Not far from [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university), all the better for keeping tabs on their adversaries at The Land School/Cybernetic Culture Research Unit.
+
 ## Agents
 
 ### [Iolanthe Barrett](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs#iolanthe-barrett)
 
 ### [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs#thieu-linvaa)
+
+### Stridev
+
+AI monitor, based at the Shimizu center. 
