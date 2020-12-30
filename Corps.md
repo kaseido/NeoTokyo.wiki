@@ -30,9 +30,13 @@ Specialists in legitmate, non-augmented full-body replacements. Did the work for
 
 EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
 
+
+
 ## LTC Defense
 
 Specialists in antipersonnel systems. 
+
+
 
 ## Bondarenko Amalgamated Defense Industries (BADI)
 
@@ -42,9 +46,13 @@ Major producer of weapons systems, from corp defense to heavy assault. Does a lo
 
 Small design firm working on medical nanotech, acquired by BADI and ordered to switch to antipersonnel applications. 
 
+
+
 ## Continental Brands
 
 They own food. Pretty much all the food. And most every non-media replicator IP worth owning. 
+
+
 
 ## Lavigne Aerospace Group
 
@@ -54,6 +62,8 @@ Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternatio
 
 An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology). Employers of [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents. 
 
+
+
 ## Wu Media Global
 
 One of the major entertainment conglomerates.
@@ -61,6 +71,8 @@ One of the major entertainment conglomerates.
 ### CyCom Consolidated Media
 
 The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
+
+
 
 ## Zephyr Wildner Services Unlimited
 
@@ -81,6 +93,8 @@ Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Ar
 ### Loving Hands Insurance
 
 Generally known as "GrabbyHands."
+
+
 
 ## Odaiba Securities
 
