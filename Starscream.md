@@ -1,5 +1,7 @@
 # Starscream (Oshin Kazue)
 
+![](https://github.com/kaseido/4thInternational/blob/main/hatsune%20miko.jpg)
+
 Everybody believes the full body damage was a terrible accident, because who would harm a 16 year old popstar?! 
 
 Raised in the [CyCom](https://github.com/kaseido/4thInternational/wiki/Corps#cycom-consolidated-media) popstar factory. 
