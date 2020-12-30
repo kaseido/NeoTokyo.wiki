@@ -12,7 +12,7 @@ generally poor as shit, outside the Spire
 
 40 stories, so maybe 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome
 
-Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school).
+Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school), which bizarrely refuses to relocate to someplace nice, like Koto City. It's some arcane legal thing that's been in dispute for a century. 
 
 Old Dome has generally highly effective services, funded by taxes on the myriad sovereign entities that have a presence in the city. It’s akin to an immense starship, with an excellent Ops/Engineering team. If there’s a fire, or a breakdown in life support, there’ll be a team on that stat. If your plumbing’s backed up and it doesn’t affect the infrastructure, better know somebody with tools, choomer. 
 
