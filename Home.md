@@ -16,6 +16,6 @@ Welcome to the 4th International wiki!
 
 [Aliens](https://github.com/kaseido/4thInternational/wiki/Aliens)
 
-[Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
-
 [General Background](https://github.com/kaseido/4thInternational/wiki/General-Background)
+
+[Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
