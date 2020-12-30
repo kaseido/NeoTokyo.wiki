@@ -1,16 +1,12 @@
 # Old Dome
 
-built for 1 million, current population 0.6 million: lots of room for squats 
+The first city on NeoTokyo, built for 1 million, current population 0.4 million. Recently a hot target for real estate speculation, though primarily inhabited by quasi-legal squatters, including active Reclaimer groups building neighborhoods and communes.
 
-dome torn down 175 years ago
+The actual dome around the arcology building was torn down 175 years ago.
 
-first city on NeoTokyo
+ 40 square miles of surface area (population density 25,000/sq mi) (vs Manhattan 22.8 sq mi for 1.632 million people)
 
-generally poor as shit, outside the Spire 
-
-40 square miles of surface area (population density 25,000/sq mi) (vs Manhattan 22.8 sq mi for 1.632 million people)
-
-40 stories, so maybe 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome
+40 stories, so maybe 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome, with the dome as a backup in the early years of atmospheric terraforming. 
 
 Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school), which bizarrely refuses to relocate to someplace nice, like Koto City. It's some arcane legal thing that's been in dispute for a century. 
 
