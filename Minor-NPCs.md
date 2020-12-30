@@ -12,9 +12,8 @@
 
 [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
 
-## Thieu Linvaa
+## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
-[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Vulcan/human, nonbinary, AI researcher/netrunner.
 
 ## Lachlan Waring
 
