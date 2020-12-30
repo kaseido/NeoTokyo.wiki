@@ -1,1 +1,1 @@
-Episode One: 
+[Episode Zero: Meet & Greet](https://github.com/kaseido/4thInternational/wiki/Episode-Zero:-Meet-and-Greet)
