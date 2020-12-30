@@ -4,6 +4,8 @@
 
 Definitely closely tied to the Federation. Lots of Vulcans have been members for generations. Presumably spies. 
 
+Many agents live in the offworld compound of Odaiba, and transporter to secure work sites near universities and research centers. 
+
 The [4I](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar) considers them neo-colonialist agents of Federation imperialism, but that's sort of a rhetorical reflex. In practical terms, they wind up the fashies, and that's always good for a laugh. 
 
 The story of a planetary-scale self-destruct of last resort is probably just an urban legend. Right? 
