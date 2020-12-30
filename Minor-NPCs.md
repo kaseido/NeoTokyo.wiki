@@ -8,12 +8,11 @@
 
 ## [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith)
 
+## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
+
 ## Iolanthe Barrett
 
 [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
-
-## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
-
 
 ## Lachlan Waring
 
