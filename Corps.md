@@ -81,3 +81,7 @@ Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Ar
 ## Odaiba Securities
 
 A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
+
+## Loving Hands Insurance
+
+Generally known as "GrabbyHands."
