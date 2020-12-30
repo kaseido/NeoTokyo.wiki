@@ -18,7 +18,7 @@ Not far from [Shimizu University](https://github.com/kaseido/4thInternational/wi
 
 ### [Iolanthe Barrett](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs#iolanthe-barrett)
 
-### [Thieu Linvaa](## Iolanthe Barrett  [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.)
+### [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
 ### Stridev
 
