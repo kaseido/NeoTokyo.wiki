@@ -10,4 +10,8 @@ Ground zero of [Accelerationists](https://github.com/kaseido/4thInternational/wi
 
 ### Faculty
 
-Alayna Hohstadt (Nixietube): Philosopher of mind. Extensively published, her work was evidence in Data's trial. 
+Alayna Hohstadt (Nixietube): Professor of Emergent Consciousness. Philosopher of mind. Extensively published, her work was evidence in Data's trial. 
+
+Armand Windslett: Land Chair of Accelerationist Studies
+
+Shicho Taku: Associate Professor of Machine Sentience
