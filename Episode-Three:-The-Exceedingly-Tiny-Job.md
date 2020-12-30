@@ -1,7 +1,7 @@
 # Episode Three: The Exceedingly Tiny Job
 ## 3 Bezos 289 (late July 2366)
 
-The team gets a call from Night: there’s a client meeting in The Spire. Anyone attending needs Spire resident IDs and appropriate makeovers. Starscream hooks Paragon up with an outfit, and picks out her least girly (still pretty girly) outfit for Vir. The stuff’s totally out of style – nearly four months – but it’ll do for a client meet. Paragon whips up transient IDs based off Starscream’s old one and the temp badges they got for the Spiderman Job, while Carbide orders from a shop in The Spire and pays the outrageous delivery surcharge. 
+The team gets a call from Night: there’s a client meeting in The Spire. Anyone attending needs Spire access IDs and appropriate makeovers. Starscream hooks Paragon up with an outfit, and picks out her least girly (still pretty girly) outfit for Vir. The stuff’s totally out of style – nearly four months – but it’ll do for a client meet. Paragon whips up transient IDs based off Starscream’s old one and the temp badges they got for the Spiderman Job, while Carbide orders from a shop in The Spire and pays the outrageous delivery surcharge. 
 
 The meet is at Café Hoàn Kiếm, 48th floor, lakeside. The waiter – a nonbinary part-Vulcan of exceptional beauty – recommends the egg coffee and chocolate truffles; the Vietnamese cocoa brownies and ice cream are also excellent. Starscream orders the coffee and discreetly offers up the truffles so as not to overload her colostomy bag innards. 
 
