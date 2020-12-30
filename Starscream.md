@@ -12,7 +12,7 @@ Family imprisoned.
 
 Broken up by the murder of her original body, seeking vengeance. 
 
-Net artist, mostly works in ephemera. 
+Staging a successful solo comeback, getting a lot of gigs and publicity, espeically after the recent tragic bombing. 
 
 ## Enemies
 
