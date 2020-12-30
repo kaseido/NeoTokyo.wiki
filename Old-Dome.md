@@ -24,7 +24,9 @@ Basically a starship Engineering and Ops department, for a megastructure. Even i
 
 Built when the Dome came down: 200 stories, through the center of the original structure, and the tallest building on the planet. All luxury corp living/working, completely sealed off from the arcology. THE prestige address for old money, despite it being relatively old and surrounded by a slum-hive.
 
-##  **Spire Security** keeps the corporate peace. Corps still provide their own bodyguarding and facility security, but SS has on-site seniority that, push coming to shove, corp higher-ups will accept, even if SS has had to back its claim with extreme prejudice. Obviously, a big part of SS’s job is keeping the riffraff from the Dome out. Will eagerly respond to requests from Dome Ops to come wail on anyone who damages the systems that keep life comfortable in The Spire. 
+## Spire Security
+
+They keep the corporate peace. Corps still provide their own bodyguarding and facility security, but SS has on-site seniority that, push coming to shove, corp higher-ups will accept, even if SS has had to back its claim with extreme prejudice. Obviously, a big part of SS’s job is keeping the riffraff from the Dome out. Will eagerly respond to requests from Dome Ops to come wail on anyone who damages the systems that keep life comfortable in The Spire. 
 
 ## the Metro 
 
