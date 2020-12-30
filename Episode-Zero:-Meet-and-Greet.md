@@ -1,6 +1,6 @@
-Episode Zero: Meet and Greet
-Stardate 44475.1, 3rd of Rand 292
-(June 23, 2367)
+# Episode Zero: Meet and Greet
+## Stardate 44475.1, 3rd of Rand 292
+## (June 23, 2367)
 
 Night has sent out invitations h to meet in The Asylum about a job. DJ Cutoff Frequency is spinning icewave. Night’s at a side booth, sipping a half-pint of lager. Slowly. Carbide arrived early to scope out the club. Paragon did as well, and hacked in, but found nothing of interest beyond good-enough security and standard club books. Virago, new in town was also early, and checked out her first-ever nightclub. Starscream, of course, arranged to be last to arrive. 
 
