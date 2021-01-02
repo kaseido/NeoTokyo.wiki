@@ -14,7 +14,7 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 
 ### Faculty
 
-Alayna Hohstadt (Nixietube): Professor of Emergent Consciousness. Philosopher of mind. Extensively published, her work was evidence in Data's trial. 
+[Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22))
 
 Armand Windslett: Land Chair of Accelerationist Studies
 
