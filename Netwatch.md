@@ -22,6 +22,4 @@ Not far from [Shimizu University](https://github.com/kaseido/4thInternational/wi
 
 ### [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
-### Stridev
-
-AI monitor, based at the Shimizu center. 
+### [Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev)
