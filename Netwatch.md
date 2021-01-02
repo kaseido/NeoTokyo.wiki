@@ -14,7 +14,7 @@ The story of a planetary-scale self-destruct of last resort is probably just an 
 
 ### [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
-Not far from [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university), all the better for keeping tabs on their adversaries at The Land School/Cybernetic Culture Research Unit.
+Presumably somewhere in University Heights, not far from the [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university) campus, all the better for keeping tabs on their adversaries at The Land School/Cybernetic Culture Research Unit.
 
 ## Agents
 
