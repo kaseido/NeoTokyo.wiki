@@ -16,4 +16,4 @@ Home to the Feral Feline Benevolent Association of University Heights.
 
 Kyorakutai is a highly-regarded soba noodle shop in the Heights. 
 
-Residents include [Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev), Alayna Hohstadt (Nixietube). 
+Residents include [Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev), [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)). 
