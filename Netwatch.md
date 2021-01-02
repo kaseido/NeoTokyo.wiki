@@ -26,4 +26,4 @@ Presumably somewhere in University Heights, not far from the [Shimizu University
 
 ### [Kareen Brianon](https://memory-alpha.fandom.com/wiki/Kareen_Brianon)
 
-Anti-android extremist and field agent.
+Anti-android extremist and field agent, newly recruited as of 2366.
