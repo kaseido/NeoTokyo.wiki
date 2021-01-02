@@ -10,6 +10,10 @@ Home to [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Un
 
 ### University Heights
 
-There's no "heights," obviously, but the neigbhorhood on the bay-side of the University campus is really quite nice: think Boulder or Mountain View. Home to the Feral Feline Benevolent Association of University Heights. 
+There's no "heights," obviously, but the neigbhorhood on the bay-side of the University campus is really quite nice: think Boulder or Mountain View. 
+
+Home to the Feral Feline Benevolent Association of University Heights. 
+
+Kyorakutai is a highly-regarded soba noodle shop in the Heights. 
 
 Residents include Stridev, Alayna Hohstadt (Nixietube). 
