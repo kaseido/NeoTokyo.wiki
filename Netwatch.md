@@ -23,3 +23,7 @@ Presumably somewhere in University Heights, not far from the [Shimizu University
 ### [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
 ### [Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev)
+
+### [Kareen Brianon](https://memory-alpha.fandom.com/wiki/Kareen_Brianon)
+
+Anti-android extremist and field agent.
