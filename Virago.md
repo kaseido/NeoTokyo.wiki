@@ -9,3 +9,7 @@ A standard DNA compatibility test with Vir’s proposed husband revealed that Vi
 Since then, Vir’s been enjoying embracing their gender fluidity, trying to learn how EVERYTHING works, reading up on what Betazoids even are, and doing a little medic work for whomever can sort of pay.
 
 Currently Vir is living in a crevice under an emergency evacuation chute in a somewhat safe alley. Vir is 21, but seems much younger due to the lack of experience with the “secular” world outside of Gilead. Vir loves city life already, but is still Mad at Dad. And Gilead. Especially Gilead.
+
+## Connections
+
+### Dr. Hoshi Sakai
