@@ -8,6 +8,10 @@
 
 3. Luck **_can_** be used on death saves
 
+4. During downtime, if you spend the week with your mentor instead of taking a side job, you can buy skill upgrades for -25%. 
+
+5. [Medtech roll rule]
+
 ## Resources
 
 [Cyberpunk Name Generator: ethnic, corps, screennames](https://donjon.bin.sh/scifi/name/#type=cp;cp=modern_female)
