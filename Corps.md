@@ -78,9 +78,9 @@ The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido
 
 A major player in the service industry, from personal stylists to mercenary companies. 
 
-### Sekushīna Meido! Division
+### Sekushīna Meido!
 
-High-end maid services.
+High-end concierge, receptionist, and maid services.
 
 ### TFS Specialized Defense 
 
