@@ -10,6 +10,8 @@ Since then, Vir’s been enjoying embracing their gender fluidity, trying to lea
 
 Currently Vir is living in a crevice under an emergency evacuation chute in a somewhat safe alley. Vir is 21, but seems much younger due to the lack of experience with the “secular” world outside of Gilead. Vir loves city life already, but is still Mad at Dad. And Gilead. Especially Gilead.
 
+Has an [osmotic eel](https://memory-alpha.fandom.com/wiki/Osmotic_eel), but a night market knockoff of a Biotechnica clone. 
+
 ## Connections
 
 ### Dr. Hoshi Sakai
