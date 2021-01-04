@@ -14,6 +14,10 @@ Has an [osmotic eel](https://memory-alpha.fandom.com/wiki/Osmotic_eel), but a ni
 
 ## Connections
 
+### Shan Xue
+
+Sister, escaped Gilead 777 with Virago. They separated on arrival in Old Dome. 
+
 ### [Dr.  Hoshi Sakai](https://github.com/kaseido/4thInternational/wiki/Dr.-Hoshi-Sakai)
 
 ### [Sapphire Harmony Healing](https://github.com/kaseido/4thInternational/wiki/Sapphire-Harmony-Healing)
