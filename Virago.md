@@ -14,4 +14,6 @@ Has an [osmotic eel](https://memory-alpha.fandom.com/wiki/Osmotic_eel), but a ni
 
 ## Connections
 
-### Dr. Hoshi Sakai
+### [Dr.  Hoshi Sakai](https://github.com/kaseido/4thInternational/wiki/Dr.-Hoshi-Sakai)
+
+### [Sapphire Harmony Healing](https://github.com/kaseido/4thInternational/wiki/Sapphire-Harmony-Healing)
