@@ -2,7 +2,7 @@
 
 ![](https://github.com/kaseido/4thInternational/blob/main/hatsune%20miko.jpg)
 
-Everybody believes the full body damage was a terrible accident, because who would harm a 16 year old popstar?! 
+Everybody believes the explosion resulting in the deaths of her fellow [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura) band members and her full body destruction was a terrible accident, because who would harm a 16 year old popstar?! 
 
 Raised in the [CyCom](https://github.com/kaseido/4thInternational/wiki/Corps#cycom-consolidated-media) popstar factory. 
 
@@ -12,7 +12,7 @@ Family imprisoned.
 
 Broken up by the murder of her original body, seeking vengeance. 
 
-Staging a successful solo comeback, getting a lot of gigs and publicity, espeically after the recent tragic bombing. 
+Staging a successful solo comeback, getting a lot of gigs and publicity, espeically after the recent tragic bombing of her whisper show in Koto City. 
 
 ## Enemies
 
