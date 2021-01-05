@@ -29,4 +29,6 @@ Mid-level strategic planning execs for [Amano Cybernetics GmbH](https://github.c
 
 An undergrad at [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university) in data analytics. 
 
-### Her uncle (father's brother) [Evan ("Firebrand")](https://github.com/kaseido/4thInternational/wiki/Evan-Catlow-(%22Firebrand%22))) whom she’s semi-named after is a lifelong 4I guy, and she grew up listening to his stories of the revolts of the 2330s. Got her values from him, though her brains and strategic thinking are definitely from her folks. He works as an Old Dome Reclaimer, rehabbing communities and managing their infrastructure.
+### Her uncle (father's brother) [Evan ("Firebrand")](https://github.com/kaseido/4thInternational/wiki/Evan-Catlow-(%22Firebrand%22))) 
+
+She’s semi-named after him. He's a lifelong 4I guy, and she grew up listening to his stories of the revolts of the 2330s. Got her values from him, though her brains and strategic thinking are definitely from her folks. He works as an Old Dome Reclaimer, rehabbing communities and managing their infrastructure.
