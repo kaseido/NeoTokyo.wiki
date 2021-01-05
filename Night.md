@@ -6,7 +6,7 @@ Age 23. Ace.
 
 Her Agent is named Maria, after the socialist revolutionary gynoid from _Metropolis._
 
-She’s not a member of the Party Secretariat, just General Secretary of one of the subsidiary micro-parties. She’s bucking for leadership, though: the older generation dominating the Secretariat is tired, out of touch, mostly hanging out in pubs arguing ancient doctrine and calling for the occasional strike. She means to steal the Party – and the Plan – out from under them. 
+She’s not a member of the Party Secretariat, just General Secretary of [ReSCaN](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar#rescan-nights-faction), one of the subsidiary micro-parties. She’s bucking for leadership, though: the older generation dominating the Secretariat is tired, out of touch, mostly hanging out in pubs arguing ancient doctrine and calling for the occasional strike. She means to steal the Party – and the Plan – out from under them. 
 
 Dropped out of [Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university) after three years, for undisclosed reasons. 
 
