@@ -2,7 +2,7 @@
 
 ![](https://github.com/kaseido/4thInternational/blob/main/f02d6621804de6492df63b6a553e4747.jpg)
 
-Age 23.
+Age 23. Ace. 
 
 Her Agent is named Maria, after the socialist revolutionary gynoid from _Metropolis._
 
@@ -12,15 +12,21 @@ Dropped out of [Ishikawa University](https://github.com/kaseido/4thInternational
 
 ## Friends and Colleagues
 
-### Has known [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect) through [the Party](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar) since she was 14. 
+### [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)
+Has known Chance through [the Party](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar) since she was 14. Knows Chance crushes on her massively, is cool with it. They’re completely close, talking constantly, every day. Chance sleeps on her sofa, despite Chance having moved them into a two-bedroom. At least Chance uses the bedroom as a workspace, and is eating nutritious stuff from their upgraded replicator subscription. 
 
-### Met [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) two years ago. Goes dancing with Chance and Friction whenever possible. Ace. Knows Chance crushes on her massively, is cool with it. They’re completely close, talking constantly, every day. 
+### [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) 
+Met Friction two years ago. Goes dancing with Chance and Friction whenever possible. 
 
 
 ## Family
 
-### Parents (Chiara and Harlan) are mid-level strategic planning execs for [Amano Cybernetics GmbH](https://github.com/kaseido/4thInternational/wiki/Corps#amano-cybernetics-gmbh), in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
+### Parents (Chiara and Harlan) 
 
-### Younger sister Camden is an undergrad at [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university) in data analytics. 
+Mid-level strategic planning execs for [Amano Cybernetics GmbH](https://github.com/kaseido/4thInternational/wiki/Corps#amano-cybernetics-gmbh), in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
+
+### Younger Sister Camden
+
+An undergrad at [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university) in data analytics. 
 
 ### Her uncle (father's brother) [Evan ("Firebrand")](https://github.com/kaseido/4thInternational/wiki/Evan-Catlow-(%22Firebrand%22))) whom she’s semi-named after is a lifelong 4I guy, and she grew up listening to his stories of the revolts of the 2330s. Got her values from him, though her brains and strategic thinking are definitely from her folks. He works as an Old Dome Reclaimer, rehabbing communities and managing their infrastructure.
