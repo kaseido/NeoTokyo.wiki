@@ -97,6 +97,8 @@ Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Ar
 
 A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
 
+Employees: [Viridia Rackham](https://github.com/kaseido/4thInternational/wiki/Viridia-Rackham), [Taliesin Rackham](https://github.com/kaseido/4thInternational/wiki/Taliesin-Rackham), [Sibyl Drayden](https://github.com/kaseido/4thInternational/wiki/Sibyl-Drayden-(%22Windsor%22)), [Tsui Ju-Shao](https://github.com/kaseido/4thInternational/wiki/Tsui-Ju-Shao-(%22Qingniao%22)).
+
 ### Loving Hands Insurance
 
 Generally known as "GrabbyHands."
