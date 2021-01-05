@@ -21,7 +21,7 @@ Met Friction two years ago. Goes dancing with Chance and Friction whenever possi
 
 ## Family
 
-### Parents (Chiara and Harlan) 
+### Parents Chiara and Harlan
 
 Mid-level strategic planning execs for [Amano Cybernetics GmbH](https://github.com/kaseido/4thInternational/wiki/Corps#amano-cybernetics-gmbh), in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
 
