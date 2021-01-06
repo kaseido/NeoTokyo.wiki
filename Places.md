@@ -15,3 +15,13 @@
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
 ## [Culture & Entertainment](https://github.com/kaseido/4thInternational/wiki/Culture-&-Entertainment)
+
+## Hotels
+
+### [Hotel New Otani](https://www.forbestravelguide.com/hotels/tokyo-japan/hotel-new-otani-tokyo-executive-house-zen)
+
+In The Spire
+
+### [Takanawa Hanakohro](https://www.forbestravelguide.com/hotels/tokyo-japan/takanawa-hanakohro)
+
+In The Spire
