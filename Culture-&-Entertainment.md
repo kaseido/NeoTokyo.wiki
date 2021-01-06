@@ -31,9 +31,9 @@ Currently the hot club in [The Spire](https://github.com/kaseido/4thInternationa
 Hot contemporary art gallery in [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) is a regular at openings. 
 
 
-# Pubs and Diners
+# Food & Drink
 
-### Café Hoàn Kiếm
+## Café Hoàn Kiếm
 
 48th Floor of [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire), lakeside. Try the egg coffee and chocolate truffles, or the brownies made from Vietnamese cocoa.
 
@@ -49,3 +49,7 @@ Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wi
 
 Pub in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome), the “local” for a lot of the Old Thirties. 
 
+
+## [Tatiana's](https://www.tatianasrestaurant.com/)
+
+Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher levels of Old Dome. 
