@@ -12,7 +12,7 @@ The actual dome around the arcology building was torn down 175 years ago.
 
 ### [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school)
 
-Bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)). It's some arcane legal thing that's been in dispute for a century. 
+Bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). It's some arcane legal thing that's been in dispute for a century. 
 
 ## The Spire 
 
