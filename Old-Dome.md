@@ -8,7 +8,11 @@ The actual dome around the arcology building was torn down 175 years ago.
 
 40 stories, so maybe 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome, with the dome as a backup in the early years of atmospheric terraforming. 
 
-Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school), which bizarrely refuses to relocate to someplace nice, like [Koto City]([Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)). It's some arcane legal thing that's been in dispute for a century. 
+## Notable Locations
+
+### [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school)
+
+Bizarrely refuses to relocate to someplace nice, like [Koto City]([Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)). It's some arcane legal thing that's been in dispute for a century. 
 
 ## The Spire 
 
