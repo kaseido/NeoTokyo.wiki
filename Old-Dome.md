@@ -30,7 +30,11 @@ They keep the corporate peace. Corps still provide their own bodyguarding and fa
 
 ## the Metro 
 
-Turbolift-style system in the arcology (10-seater capsules), and extending into The Spire and out through [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City) and [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) (past border checkpoints). It’s reasonably clean and safe, as it’s a network that connects the corps to each other, and respected neutral ground used by everybody who can’t routinely afford secure private transportation – e.g., the middle class and down. Stations range from immaculate and heavily patrolled to warzones. 
+Turbolift-style system in the arcology (10-seater capsules), and extending into The Spire and out through [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City) and [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) (past border checkpoints). It’s reasonably clean and safe, as it’s a network that connects the corps to each other, and respected neutral ground used by everybody who can’t routinely afford secure private transportation – e.g., the middle class and down. The main way to cross between Old Dome and The Spire: access requires a valid Spire ID, either resident or transient. 
+
+Many of the stations in Old Dome are shut down and off-limits, monitored by Dome Ops. Metro capsules are windowless: as a passenger, you can't see the abandoned stations. 
+
+Active stations range from immaculate and heavily patrolled to warzones. 
 
 ## Real Estate
 
