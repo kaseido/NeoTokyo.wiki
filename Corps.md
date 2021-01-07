@@ -16,11 +16,14 @@ The major pharmaceutical subsidiary.
 
 The team stole NB150,000 worth of drugs and an armored car worth NB185,000 from them. 
 
+Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)'s parents until their unfortunate but entirely necessary termination. 
+
+Employees:
 [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) heads the Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). 
 
 [Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), an elder cousin of Harb, is head of security. 
 
-Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)'s parents until their unfortunate but entirely necessary termination. 
+Amber Castiglione, Manager, Sourcing
 
 ### CranioSys Integrated Services
 
