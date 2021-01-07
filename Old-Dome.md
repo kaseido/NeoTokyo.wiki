@@ -1,6 +1,6 @@
 # Old Dome
 
-The first city on NeoTokyo, built for 1 million, current population 0.4 million. Recently a hot target for real estate speculation, though primarily inhabited by quasi-legal squatters, including active Reclaimer groups building neighborhoods and communes.
+The first city on NeoTokyo, built for 1 million, current population 0.4 million. 
 
 The actual dome around the arcology building was torn down 175 years ago.
 
