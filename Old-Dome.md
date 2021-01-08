@@ -2,7 +2,7 @@
 
 The first city on NeoTokyo, built for 1 million, current population 0.4 million. 
 
-The actual dome around the arcology building was torn down 175 years ago.
+The actual dome around the arcology building was torn down 175 years ago, as construction began on The Spire. 
 
 40 square miles of surface area (population density 25,000/sq mi) (vs Manhattan 22.8 sq mi for 1.632 million people)
 
