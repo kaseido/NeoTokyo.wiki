@@ -4,7 +4,9 @@
 
 Twelve months of 30 days, divided into five weeks of six days. Since the first generations lived under domes, and thus weren't influenced by agricultural seasons, they didn't care if their calendar didn't sync with the solar year. 
 
-The calendar begins with the date of planetfall: 1 Rand, Year 1: June 20, 2077CE, 14 years after [Zephram Cochrane](https://memory-alpha.fandom.com/wiki/Zefram_Cochrane)'s [first warp flight](https://memory-alpha.fandom.com/wiki/First_Contact_Day). 
+Days of the week are Fire (ka-youbi), Water (sui-youbi), Wood (moku-youbi), Earth (do-youbi), Money (kin-youbi), Sun (nichi-youbi). Weeks are numbered. So, the second week ends on Sun 2, the following day being Fire 3. 
+
+The calendar begins with the date of planetfall: 1 Rand, Year 1 (Fire 1): June 20, 2077CE, 14 years after [Zephram Cochrane](https://memory-alpha.fandom.com/wiki/Zefram_Cochrane)'s [first warp flight](https://memory-alpha.fandom.com/wiki/First_Contact_Day). 
 
 The months are: Rand, Bezos, Minsky, Ghengis, Moskva, Thatcher, Kirin, Von Braun, Tereshkova, Gye-Lyong, Yamato, and Smith, in order. 
 There was a general consensus to name the months after the ships in the first settler fleet, and the rest of the slots were left to a contest. Netwatch has long been quietly supporting a movement to get Minsky renamed Cochrane.  
