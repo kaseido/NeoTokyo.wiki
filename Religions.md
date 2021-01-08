@@ -15,5 +15,5 @@ Jack 5parr0w, Old Dome "Breaker"
 
 or, the Temple of Guan Yin. Guan Yin is the Chinese pronunciation of Kwannon, or Avalokitesvara Bodhisattva, the bodhisattva of mercy and compassion. Worshippers at Guanyin Miao tend to be of East Asian or Southeast Asian heritage, and are adherents of Pure Land Buddhism, who believe in rebirth in the Pure Lands of the West, a spiritual realm that is refuge to those who call out to Avalokitesvara. Guan Yin has long been worshipped by sailors who request protection from the sea, and Guan Yin Miao is therefore a popular spot for sea Nomads who wish some spiritual comfort.
 
-Temples in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)and the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology).
+Temples in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City) and the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology).
 
