@@ -113,3 +113,17 @@ Generally known as "GrabbyHands."
 ### SuisseMinsheng
 
 Founding-era retail bank, big in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome) and the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid).
+
+## Nook, Inc.
+
+Real estate developers of "The Islands," communities for anthropomorphic-animal synths. 
+
+Financial subsidiary Nookingtons. 
+
+Employees:
+
+CEO Tom Nook
+
+VPs Timmy and Tommy Nook, Isabelle
+
+The Happy Home Academy: including its Heavy Weapons Unit
