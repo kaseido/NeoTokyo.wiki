@@ -30,7 +30,7 @@ Sealed off, for gut-watering terrors.
 
 ### Level 8
 
-Squats, largely abandoned. Too close to Level 7 for a lot of people. 
+Squats, largely abandoned. Too close to Level 7 for a lot of people. Rampant rumors of disappearances, which oddly aren't shared on Level 6.
 
 ### Level 9
 
