@@ -17,7 +17,7 @@ THE school for the visual arts. Located in [Koto City](https://github.com/kaseid
 
 ## The Pennington School
 
-Highly respected programs in media and creative writing, with a substantial offworlder population. Located in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). 
+Highly respected programs in media and creative writing, with a substantial offworlder population. Located in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). It's some arcane legal thing that's been in dispute for a century. 
 
 The original; the Earth campus is a lamestream branch. 
 
