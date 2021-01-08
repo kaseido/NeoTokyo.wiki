@@ -8,8 +8,13 @@ They get along really well with the devotees of Coyote and Legba, and kind of sh
 
 They were their own [Sov](https://github.com/kaseido/4thInternational/wiki/Sovs) for a while, till people figured out that putting people who worship a chaos god in charge of paperwork was A Bad Idea. 
 
-
 Jack 5parr0w, Old Dome "Breaker"
+
+## Garages of Excellence
+
+Open rehearsal/performance spaces for rockers, sponsored by the Fellowship of Wyld Stallyns. Donate some food for the constant open kitchen, and you can jam as much as you want. 
+
+Party On, Dudes.  *air-guitar blessing upon you*
 
 ## Guanyin Miao
 
