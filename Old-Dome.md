@@ -18,7 +18,7 @@ Infrastructure, shipping, warehousing
 
 ### Level 3
 
-Residential for workers on Levels 1 and 2. Primarily Dome Ops and Spire Security, with a fair bit of corporate warehouse and driver workers. Safe, clean. Nobody messes with Dome Ops. More like Queens NY circa 1950 than anything else on NeoTokyo.
+Residential for workers on Levels 1 and 2. Primarily Dome Ops, with a fair bit of corporate warehouse and driver workers. Safe, clean. Nobody messes with Dome Ops. More like Queens NY circa 1950 than anything else on NeoTokyo.
 
 ### Levels 4-6
 
