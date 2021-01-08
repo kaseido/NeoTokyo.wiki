@@ -6,7 +6,7 @@ Located in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInterna
 
 ## The Land School/Cybernetic Culture Research Unit
 
-Ground zero of [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). Chance held her nose and got a Masters in Accelerationist Studies from them. [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))is currently in the Masters program in Synthetic Computing ("we can't say AI, but AI"). 
+Ground zero of [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). Chance held her nose and got a Masters in Accelerationist Studies from them. [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi)) is currently in the Masters program in Synthetic Computing ("we can't say AI, but AI"). 
 
 Students in the Cybertech Masters program are required to design, build, and install a cybersuite in a cat, and then monitor them in an urban environment for at least a week. 
 
