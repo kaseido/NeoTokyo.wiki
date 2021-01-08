@@ -21,11 +21,3 @@ Russian antifa strike groups, all female
 Tsveta Vecherniy, Old Dome Fixer
 
 Mina Sinchaloy, sniper
-
-### Church of Loki/Liesmiths
-
-Chaotic Neutral, but fashies are boring. Much smarter and more performative than boostergangs, and something like a legit religion. They were their own Sov for a while, till people figured out that putting people who worship a chaos god in charge of paperwork was A Bad Idea. 
-
-Lady Sylvanas, Old Dome High Priestess
-
-Jack 5parr0w, Old Dome Fixer
