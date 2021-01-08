@@ -28,7 +28,7 @@ Fixer for the [Napalm Freaks](https://github.com/kaseido/4thInternational/wiki/A
 
 ## Ebit
 
-Ferengi loanshark, a mid-level player. Lives on a lower level of The Spire, most of his clients in Old Dome. 
+Ferengi loanshark, a mid-level player. Lives on a lower level of The Spire, most of his clients in Old Dome. Offices on Old Dome Level 10. 
 
 ## Marcus Ashworth
 
@@ -41,3 +41,11 @@ In 2366, sugeon and biomedical researcher (age 44) at [CranioSys Integrated Serv
 ## Isolde Foxwell
 
 In 2366, an up and coming young exec (age 28) at [TFS Specialized Defense](https://github.com/kaseido/4thInternational/wiki/Corps#tfs-specialized-defense)
+
+## Tom Nook
+
+CEO of Nook, Inc. and Nookingtons, it's financial affiliate. A plush anthro raccoon. Nervous. 
+
+## Isabelle
+
+VP of Resident Services for Nook, Inc. A plush anthro shih tzu. Client. 
