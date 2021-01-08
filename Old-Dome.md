@@ -38,7 +38,7 @@ Focus of gentrifiers and Reclaimers. The Nook, Inc. Islands are here.
 
 ### Level 10
 
-Residential for day-workers in The Spire. Gentrified, not entirely safe: the tiny bits of prosperity are all too visible to Domers with nothing, and the targets a bit too soft. Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school) which bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). It's some arcane legal thing that's been in dispute for a century. 
+Residential for day-workers in The Spire. Gentrified, not entirely safe: the tiny bits of prosperity are all too visible to Domers with nothing, and the targets a bit too soft. Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school). 
 
 ## The Spire 
 
