@@ -16,6 +16,6 @@ Welcome to the 4th International wiki!
 
 ## [General Background](https://github.com/kaseido/4thInternational/wiki/General-Background)
 
-# [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
+## [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
 
-[# Episode Recaps](https://github.com/kaseido/4thInternational/wiki/Episode-Recaps)
+## [Episode Recaps](https://github.com/kaseido/4thInternational/wiki/Episode-Recaps)
