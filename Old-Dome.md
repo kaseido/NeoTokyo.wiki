@@ -6,17 +6,43 @@ The actual dome around the arcology building was torn down 175 years ago.
 
 40 square miles of surface area (population density 25,000/sq mi) (vs Manhattan 22.8 sq mi for 1.632 million people)
 
-40 stories, so maybe 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome, with the dome as a backup in the early years of atmospheric terraforming. 
+About 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome, with the dome as a backup in the early years of atmospheric terraforming. 
 
-## Notable Locations
+## Structure
 
-### [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school)
+Ten levels, each with about six stories of useable space.
 
-Bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). It's some arcane legal thing that's been in dispute for a century. 
+### Levels 1 and 2
+
+Infrastructure, shipping, warehousing
+
+### Level 3
+
+Residential for workers on Levels 1 and 2. Primarily Dome Ops and Spire Security, with a fair bit of corporate warehouse and driver workers. Safe, clean. Nobody messes with Dome Ops. More like Queens NY circa 1950 than anything else on NeoTokyo.
+
+### Levels 4-6
+
+Squats, lots of abandoned territory. 
+
+### Level 7
+
+Sealed off, for gut-watering terrors. 
+
+### Level 8
+
+Squats, largely abandoned. Too close to Level 7 for a lot of people. 
+
+### Level 9
+
+Focus of gentrifiers and Reclaimers. The Nook, Inc. Islands are here. 
+
+### Level 10
+
+Residential for day-workers in The Spire. Gentrified, not entirely safe: the tiny bits of prosperity are all too visible to Domers with nothing, and the targets a bit too soft. Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school) which bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). It's some arcane legal thing that's been in dispute for a century. 
 
 ## The Spire 
 
-Built when the Dome came down: 200 stories, through the center of the original structure, and the tallest building on the planet. All luxury corp living/working, completely sealed off from the arcology. THE prestige address for old money, despite it being relatively old and surrounded by a slum-hive.
+Built when the Dome came down: 200 stories, through the center of the original structure, and the tallest building on the planet. All luxury corp living/working, completely sealed off from the arcology. THE prestige address for old money, despite it being relatively old and surrounded by a slum-hive. The parts that cut through Old Dome are sealed, aside from Metro passages. 
 
 ## Dome Ops
 
