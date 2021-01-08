@@ -18,11 +18,11 @@ Fixer, Your Charlie, 4I
 
 ### [Chance Aspect](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)
 
-Media, 4I
+Political theorist, 4I
 
 ### [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))
 
-Netrunner/Rocker, Connection, 4I
+Fashion model, client recruiter, AI researcher, 4I
 
 ### [Shift](https://github.com/kaseido/4thInternational/wiki/Shift)
 
