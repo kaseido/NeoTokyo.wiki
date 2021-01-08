@@ -1,5 +1,3 @@
-Welcome to the 4th International wiki!
-
 [Places](https://github.com/kaseido/4thInternational/wiki/Places)
 
 [Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
