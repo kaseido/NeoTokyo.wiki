@@ -24,4 +24,4 @@ Home to the Feral Feline Benevolent Association of University Heights.
 
 [Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev)
 
-[Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)). 
+[Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22))
