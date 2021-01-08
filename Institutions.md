@@ -8,4 +8,4 @@
 
 ## [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch)
 
-## Religions
+## [Religions](https://github.com/kaseido/4thInternational/wiki/Religions)
