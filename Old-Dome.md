@@ -64,12 +64,6 @@ Active stations range from immaculate and heavily patrolled to warzones.
 
 ## Real Estate
 
-Again, 60% of Old Dome is abandoned, and has been for over a century, since Koto City and The Spire reached critical mass. 
-
-The upper levels now are _relatively_ nice working class housing, for day laborers in The Spire (service workers of every sort) and the businesses that cater to them. 
-
-The rest varies from gang-ridden squats to abandoned nightmare fuel. 
-
 Generally squats are seen as a feature, not a bug: their precariousness means that there's always somebody in the food chain slurping down any cash poor folks can scrounge: gangs charging protection fees, squat landlords, Dome Ops workers taking bribes to keep the power on, drug dealers, loan sharks, the whole ecosystem reliant on those who're basically krill for everybody else. 
 
 There's some pushback, primarily Reclaimers. Problem is, sufficiently successful Reclaimers attract attention from the corps, and insufficiently successful ones get pulled back into the underclass. It's a delicate and unstable niche. 
