@@ -6,14 +6,22 @@ Population 1 million, strictly controlled. On the mainland side of Neo Bay, acro
 
 Home to [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university) and a secret (not that there's any other kind) [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) facility. 
 
-## Neighborhoods
+## Neighborhoods and Locales
 
 ### University Heights
 
 There's no "heights," obviously, but the neigbhorhood on the bay-side of the University campus is really quite nice: think Boulder or Mountain View. 
 
+### [Sri Pillaiyar Temple](https://github.com/kaseido/4thInternational/wiki/Religions-Temples#sri-pillaiyar-temple)
+
+### Kyorakutai
+
+A highly-regarded soba noodle shop in the Heights. 
+
+## Residents
+
 Home to the Feral Feline Benevolent Association of University Heights. 
 
-Kyorakutai is a highly-regarded soba noodle shop in the Heights. 
+[Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev)
 
-Residents include [Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev), [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)). 
+[Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)). 
