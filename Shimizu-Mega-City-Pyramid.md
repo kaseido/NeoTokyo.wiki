@@ -12,7 +12,7 @@ Home to [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Un
 
 There's no "heights," obviously, but the neigbhorhood on the bay-side of the University campus is really quite nice: think Boulder or Mountain View. 
 
-### [Sri Pillaiyar Temple](https://github.com/kaseido/4thInternational/wiki/Religions-Temples#sri-pillaiyar-temple)
+### [Sri Pillaiyar Temple](https://github.com/kaseido/4thInternational/wiki/Religions-and-Temples#sri-pillaiyar-temple)
 
 ### Kyorakutai
 
