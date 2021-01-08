@@ -2,7 +2,7 @@
 
 ## Calendar
 
-Twelve months of 30 days, divided into five weeks of six days. Since the first generation lived under domes, they didn't care if their calendar didn't sync with the seasons. 
+Twelve months of 30 days, divided into five weeks of six days. Since the first generations lived under domes, they didn't care if their calendar didn't sync with the planetary seasons. 
 
 The calendar begins with the date of planetfall: 1 Rand, Year 1: June 20, 2077CE, 14 years after [Zephram Cochrane](https://memory-alpha.fandom.com/wiki/Zefram_Cochrane)'s [first warp flight](https://memory-alpha.fandom.com/wiki/First_Contact_Day). 
 
