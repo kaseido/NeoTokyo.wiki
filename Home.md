@@ -1,3 +1,5 @@
+[People](https://github.com/kaseido/4thInternational/wiki/People)
+
 [Places](https://github.com/kaseido/4thInternational/wiki/Places)
 
 [Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
