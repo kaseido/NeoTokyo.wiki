@@ -9,3 +9,5 @@ She's definitely abandoned her plans for a career in corporate AI design: it's f
 Doesn’t care much about politics (though Chance is steadily radicalizing her), but really believes in truth, beauty, and justice. She’d make a lovely and well-adjusted member of a Federation core world. Here, she’s determined to liberate everyone, not get her personal ticket out. 
 
 She's a major source of clients for the 4I, since she knows and talks to _everybody_. Close friends with [Night](https://github.com/kaseido/4thInternational/wiki/Night) and Chance, and they go dancing togehter frequently (not that Chance can dance). 
+
+Lives in student housing on the Shimizu U. campus, rents a nearby storage unit for her wardrobe and basic fashion tech: nail gel printer, light tattoo modifier, etc. 
