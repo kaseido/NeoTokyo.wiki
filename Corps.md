@@ -4,6 +4,8 @@
 
 The major corporate owner of hospitals, cybernetics firms, pharmaceutical firms. 
 
+They're missing a bee. 
+
 ### Amano Cybernetics GmbH
 
 a major designer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
