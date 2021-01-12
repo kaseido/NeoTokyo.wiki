@@ -12,10 +12,6 @@
 
 ## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
-## Iolanthe Barrett
-
-[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
-
 ## [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax)
 
 ## Lachlan Waring
@@ -37,6 +33,10 @@ Ferengi loanshark, a mid-level player. Lives on a lower level of The Spire, most
 ## Marcus Ashworth
 
 Deceased. Former VP of Client Services for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). Blackmailer, sex-slaver - run of the mill corp VP in other words. Terminated with extreme prejudice due to bad PR over blackmailing clients. 
+
+## Iolanthe Barrett
+
+[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
 
 ## Minerva Hartjen, MD, Phd
 
