@@ -50,9 +50,9 @@ Basically a starship Engineering and Ops department, for a megastructure, funded
 
 Dome Ops generates power from the arcology's fusion reactor - enough to power the place at 115% of full capacity. Occupation now is 40% of capacity, and mostly survival-level, so there's power to spare. They don't actually care about squatters - but unofficially, Dome Ops workers supplement their paychecks with bribes from squat-landlords to not cut off their unlicensed power. Officially, they'll only act to stop major unlicensed power draws: large cryo-clinics, industrial replicators, anything with an actually-significiant power drain. 
 
-## Spire Security
+## Dome Security
 
-They keep the corporate peace. Corps still provide their own bodyguarding and facility security, but SS has on-site seniority that, push coming to shove, corp higher-ups will accept, even if SS has had to back its claim with extreme prejudice. Obviously, a big part of SS’s job is keeping the riffraff from the Dome out. Will eagerly respond to requests from Dome Ops to come wail on anyone who damages the systems that keep life comfortable in The Spire. 
+They protect the infrastructure - at all costs. They also act as a neutral police force in The Spire. Corps still provide their own bodyguarding and facility security, but DS has on-site seniority that, push coming to shove, corp higher-ups will accept, even if DS has had to back its claim with extreme prejudice. A big part of DS’s job is keeping the riffraff from the Dome out of The Spire: they're border guards in The Metro. 
 
 ## the Metro 
 
