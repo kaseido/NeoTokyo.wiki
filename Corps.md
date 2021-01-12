@@ -60,6 +60,10 @@ Small design firm working on medical nanotech, acquired by BADI and ordered to s
 
 They own food. Pretty much all the food. And most every non-media replicator IP worth owning. 
 
+### Veridian Dynamics
+
+Ag-supply: pollinator drones, seeds with terminator genes, single-season pesticides: everything to crush the indie farmer and keep corp farms trapped in the system. 
+
 
 
 ## Lavigne Aerospace Group
