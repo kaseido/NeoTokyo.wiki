@@ -87,7 +87,9 @@ One of the major entertainment conglomerates.
 
 The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
 
+### Tsakai Design
 
+Want your fashion licensed for replicators? You go through them. Don't worry, you'll probably still see a few NB in royalties even if you're not a major player. You could probably even count on covering your kibble budget. 
 
 ## Zephyr Wildner Services Unlimited
 
