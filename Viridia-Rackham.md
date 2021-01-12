@@ -6,7 +6,7 @@ Manager, Old Dome Development, for [Odaiba Securities](https://github.com/kaseid
 
 Age 23. Lives with brother? twin? husband? gender-flipped clone? [Taliesin Rackham](https://github.com/kaseido/4thInternational/wiki/Taliesin-Rackham) in a corp gated community in The Spire.
 
-Appeared about a year ago when she started work at Odaiba. There's a two-year gap, and before that she was apparently Mikayla Lomax, Old Dome orphan - who in turn appeared mysteriously around age 12. 
+Appeared about a year ago when she started work at Odaiba. There's a two-year gap, and before that she was apparently Mikayla Lomax, Old Dome orphan - who in turn appeared mysteriously around age 12. Possibly connected to [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax).
 
 ## Staff
 
