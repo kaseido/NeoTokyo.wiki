@@ -12,4 +12,4 @@ She's a major source of clients for the 4I, since she knows and talks to _everyb
 
 Lives in student housing on the Shimizu U. campus, rents a nearby storage unit for her wardrobe and basic fashion tech: nail gel printer, light tattoo modifier, etc. 
 
-Parents and two elder brothers killed in a corporate hit when she was six, grew up in a foster co-op in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Mother was a geneticist for [Wholesome Nature, Inc. ](https://github.com/kaseido/4thInternational/wiki/Corps#wholesome-nature-inc, father was a data analyst for the company. 
+Parents and two elder brothers killed in a corporate hit when she was six, grew up in a foster co-op in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Mother was a geneticist for [Wholesome Nature, Inc. ](https://github.com/kaseido/4thInternational/wiki/Corps#wholesome-nature-inc), father was a data analyst for the company. 
