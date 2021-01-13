@@ -18,6 +18,10 @@ There's no "heights," obviously, but the neigbhorhood on the bay-side of the Uni
 
 A highly-regarded soba noodle shop in the Heights. 
 
+### [The Smoking Gnu](https://github.com/kaseido/4thInternational/wiki/Culture-&-Entertainment#the-smoking-gnu)
+
+Anarchist hangout/makerspace just outside University Heights
+
 ## Residents
 
 Home to the Feral Feline Benevolent Association of University Heights. 
