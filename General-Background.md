@@ -13,6 +13,26 @@ There was a general consensus to name the months after the ships in the first se
 
 We begin on 3 Rand 289, Stardate 43476.4 - June 23, 2366.
 
+## History
+
+### Origins
+
+The world of XXXX was settled by a fleet of Cochrane-drive ships from Earth in 2077 CE, 24 years after the end of World War III. The ships were launched from orbit just as much of Asia descended into the Post-Atomic Horror. Colonists were largely the wealthy and powerful families who'd survived, even prospered, during the war. 
+
+It has been conclusively disproven by NeoTokyo historians that any family members or senior executives of Arasaka, widely blamed for inciting the war, were aboard the settler fleet - or indeed survived the war and subsequent purges. 
+
+Four ships made landfall: Moskva, Kirin, Gye-Long, and Yamato. The Von Braun and Tereshkova were lost en rote, the former with all hands, the second able to evacuate before being scuttled. 
+
+## Planetary System
+
+The system cataloged as 4057 Wei Xiu contains four planets, only one Class M, and an asteroid belt. 
+
+The primary is an F2 V yellow-white main sequence star with a mass 1.36 that of Sol and a luminosity 4.25 times that of Sol. 
+
+There are three rocky inner planets, the third with three small moons. 
+
+NeoTokyo is 4057 Wei Xiu IV, orbiting at 1.92 AU. Its year is 1.9 times that of Earth (in part why the NeoTokyo calendar doesn't sync with the planetary year). It has two oceans covering 24% of the planetary surface. 13% of the surface is under perpetual ice caps. Gravity is slightly higher than Earth's. Average insolation is much higher than Earth's: filtering sunglasses or artificial eyes are strongly recommended for those spending significant time outdoors, another reason why the first settlers lived in arcologies. 
+
 ## Economy
 
 **Prices** are expressed in NeoBucks, which technically are a weighted basket of the twenty most widely used cryptocurrencies. You might be paid in any damn thing: you’ll want to check to ensure the brightly colored shells or soybean futures contracts or vials of designer drugs have a generally recognized (and favorable!) price in NeoBucks. 
