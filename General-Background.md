@@ -17,7 +17,7 @@ We begin on 3 Rand 289, Stardate 43476.4 - June 23, 2366.
 
 ### Origins
 
-The world of XXXX was settled by a fleet of Cochrane-drive ships from Earth in 2077 CE, 24 years after the end of World War III. The ships were launched from orbit just as much of Asia descended into the Post-Atomic Horror. Colonists were largely the wealthy and powerful families who'd survived, even prospered, during the war. 
+The world of 4057 Wei Xiu IV was settled by a fleet of Cochrane-drive ships from Earth in 2077 CE, 24 years after the end of World War III, after a seven-year flight. The ships were launched from orbit just as much of Asia descended into the Post-Atomic Horror. Colonists were largely the wealthy and powerful families who'd survived, even prospered, during the war. 
 
 It has been conclusively disproven by NeoTokyo historians that any family members or senior executives of Arasaka, widely blamed for inciting the war, were aboard the settler fleet - or indeed survived the war and subsequent purges. 
 
