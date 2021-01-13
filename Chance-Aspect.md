@@ -26,7 +26,7 @@ Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4
 
 ### Tragic Aspect
 
-Youger sister
+Youger sister, undergrad at the [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))shows off her stuff occasionally. 
 
 ### Severe Aspect
 
