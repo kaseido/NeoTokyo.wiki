@@ -53,3 +53,17 @@ Pub in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome), th
 ## [Tatiana's](https://www.tatianasrestaurant.com/)
 
 Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher levels of Old Dome. 
+
+# Makerspaces/Treehouses
+
+## The Smoking Gnu
+
+Anarchist/conspiracy theorist hangout just outside University Heights in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid).
+
+### Regulars
+
+Andrian Valetski
+
+Zelda Sanghvi
+
+Tessa Lavigne
