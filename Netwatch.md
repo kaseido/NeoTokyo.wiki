@@ -18,6 +18,10 @@ Presumably somewhere in University Heights, not far from the [Shimizu University
 
 ## Agents
 
+### The Director
+
+Do NOT mention her brother. 
+
 ### [Iolanthe Barrett](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs#iolanthe-barrett)
 
 ### [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
