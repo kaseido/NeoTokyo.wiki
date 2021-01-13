@@ -30,7 +30,7 @@ Ganesha is an elephant-headed Hindu deity, worshipped as a remover of obstacles.
 
 Ganesha’s favorite offerings are small, sweet dough balls called laddus, made of gram flour, fat, and sugar. Temple vendors sell them by the bag (€4 per 4oz plastic bag) to take home, or to offer to the god.Ganesha’s favorite offerings are small, sweet dough balls called laddus, made of gram flour, fat, and sugar. Temple vendors sell them by the bag (€4 per 4oz plastic bag) to take home, or to offer to the god.
 
-Due to Ganesha’s title as the Lord of Letters and Learning, and the resident priesthood’s charity lunches, vegetarian food free to all respectful comers, Sri Pillaiyar Temple is also a popular destination for superstitious [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university) students during Finals week, and offerings of home-made cookies and energy drinks have also joined the synthflower wreaths, sandalwood paste, and plates of laddus at the altar to Ganesha.
+Due to Ganesha’s title as the Lord of Letters and Learning, and the resident priesthood’s charity lunches, vegetarian food free to all respectful comers, Sri Pillaiyar Temple is also a popular destination for superstitious [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university) students during Finals week, and offerings of home-made cookies and energy drinks have also joined the synthflower wreaths, sandalwood paste, and plates of laddus at the altar to Ganesha. Donations of KitKats from any of the neighborhood Vendits are considered appropriate for students. 
 
 ## The Satanist Temple Of Old Dome
 
