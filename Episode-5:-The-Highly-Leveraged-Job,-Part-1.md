@@ -22,7 +22,7 @@ Carbide thinks that what they’ve found out about the Rackhams suggests that Ta
 
 Paragon’s tap on Ebit’s Alexa turns up a call from one Zhessa, who’s got Ebit wrapped around her finger, apparently sexually and financially. It sounds like Ebit might be under quite a bit of pressure from her. Paragon recognizes the name as Orion. The team observes that at least they know Orion pheromones work on him! 
 
-Starscream makes arrangements to bring Vir to the Spire the next day as her PA, and from there she can do some digging into all the Spire residents at issue – the Rackhams and Zhessa. 
+Starscream makes arrangements to bring Paragon to the Spire the next day as her PA, and from there she can do some digging into all the Spire residents at issue – the Rackhams and Zhessa. 
 
 Paragon tries examining the transactions but bounces hard off the obscurity and complexity of real estate records, so Starscream calls her accountant again. Exactly at the end of his billable hour, her calls back: Odaiba hasn’t succeeded at every bid, but the net effect has been to vastly bidding up the prices of Old Dome real estate – and thus the value of Odaiba’s portfolio. Which looks like the kind of financial scam an ancient and reputable firm like Odaiba would come nowhere near. Another weird thing: while the seller in each transaction was naturally Dome Ops, which holds all abandoned property in the Dome, the same employee handled every one of the Odaiba bids. That’s distinctly unusual. The employee’s name: Daz Lomax, same last name as Mikayla. 
 
