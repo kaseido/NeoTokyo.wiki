@@ -12,7 +12,7 @@ The Party’s fortunes have waxed and waned over time, and the current organizat
 
 The 4I had a large resurgence in the 2330s, when a corp alliance overthrew the Charter of Responsibilities, a negotiated minimum code of behavior, labor laws, and environmental protections, that had held for 72 years. It took the corps six years to crush the uprisings, but they succeeded, and the 4I faded back underground.
 
-Three years ago (2362), in the aftermath of a corp coup resulting in a widespread banking crash, organizers and Medias with no ties to the historical organization took up the banner, bringing the Party a level of recognition and support it hadn’t seen in a generation. After a few seasons of revolutionary optimism, however, things got back to business as usual, and the mass Party declined again. 
+Four years ago (2362), in the aftermath of a corp coup resulting in a widespread banking crash, organizers and Medias with no ties to the historical organization took up the banner, bringing the Party a level of recognition and support it hadn’t seen in a generation. After a few seasons of revolutionary optimism, however, things got back to business as usual, and the mass Party declined again. 
 
 ## Structure
 
