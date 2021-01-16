@@ -141,3 +141,7 @@ CEO Tom Nook
 VPs Timmy and Tommy Nook, Isabelle
 
 The Happy Home Academy: including its Heavy Weapons Unit
+
+## True Calling Counseling Associates
+
+Corporate de/re-programmers. Independent corp, maintains strict neutrality. Has a library of proprietary brainwashing tools for all the zaibatsu. Off-the-books work is _very_ risky. 
