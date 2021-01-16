@@ -1,8 +1,8 @@
-# Paragon
+# Paragon (Olivia Hyde, unknown to Team)
 
 ![](https://github.com/kaseido/4thInternational/blob/main/paragon2.jpg)
 
-Her parents were senior executives at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInternational/wiki/Corps#bai-st-pierre-pharmaceuticals).
+Born 2342. Her parents were senior executives at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInternational/wiki/Corps#bai-st-pierre-pharmaceuticals).
 
 Born & raised in upper levels of the Spire. Got a nepotistic job as a corp netrunner, was gonna marry an exec. Then she came home and found all of her family and dog dead. she ran. She discovered she'd been framed for the murder, as the sole survivor. Her ex-fiance believes she's responsible - which was a great career move for him. 
 
