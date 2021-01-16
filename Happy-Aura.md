@@ -1,6 +1,6 @@
 # Happy Aura
 
-A popular corp popstar band/multimedia enterprise, until the terrible accident that disfigured [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream). Still popular with folks who were in the tweens/teens target demographic about 15 years ago. 
+A chart-topping corp popstar band/multimedia enterprise, until the terrible accident that disfigured [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and killed the other band members. Still nostalgically popular with folks who were in the tweens target demographic about 15 years ago. 
 
 Stars of animated and reality TV shows, the animated regarded as something of a classic - including the crossover episode with the animated favorite _HR Heroes_, featuring the hit song ["Hello Worker"](https://youtu.be/qO9BGX5fEz8). They voice themselves and there are live action sequences that bookend each episode with a little moral. Like brush your teeth and always drink CyCom brand soda pop. 
 
