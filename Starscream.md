@@ -2,7 +2,7 @@
 
 ![](https://github.com/kaseido/4thInternational/blob/main/hatsune%20miko.jpg) 
 
-Raised in the [CyCom](https://github.com/kaseido/4thInternational/wiki/Corps#cycom-consolidated-media) popstar factory. Lead singer of the mega-popular girl group [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura). _Everybody_ remembers the episode of animated corp kids' show  _HR Heroes _ that Happy Aura guest-starred in. 
+Raised in the [CyCom](https://github.com/kaseido/4thInternational/wiki/Corps#cycom-consolidated-media) popstar factory. Lead singer of the mega-popular girl group [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura). _Everybody_ remembers the episode of animated corp kids' show _HR Heroes_ that Happy Aura guest-starred in. 
 
 The explosion resulting in the deaths of her fellow  band members and her full body destruction is believed to have been a terrible accident, because who would harm a 16 year old popstar?! 
 
