@@ -1,7 +1,5 @@
 ## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
 
-## [Evan Catlow ("Firebrand")](https://github.com/kaseido/4thInternational/wiki/Evan-Catlow-(%22Firebrand%22))
-
 ## [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
 
 ## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
