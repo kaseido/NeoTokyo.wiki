@@ -24,6 +24,10 @@ Political theorist, 4I
 
 Fashion model, client recruiter, AI researcher, 4I
 
+### [Evan Catlow ("Firebrand")](https://github.com/kaseido/4thInternational/wiki/Evan-Catlow-(%22Firebrand%22))
+
+4I, Old Thirty, your landlord
+
 ### [Shift](https://github.com/kaseido/4thInternational/wiki/Shift)
 
 Holonovela writer/director, volunteer social worker, 4I
