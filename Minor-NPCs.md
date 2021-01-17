@@ -48,7 +48,7 @@ In 2366, an up and coming young exec (age 28) at [TFS Specialized Defense](https
 
 ## Tom Nook
 
-CEO of Nook, Inc. and Nookingtons, it's financial affiliate. A plush anthro raccoon. Nervous. 
+CEO of Nook, Inc. and Nookingtons, its financial affiliate. A plush anthro raccoon. Nervous. 
 
 ## Isabelle
 
