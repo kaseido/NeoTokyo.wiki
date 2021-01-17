@@ -28,7 +28,7 @@ Fixer for the [Napalm Freaks](https://github.com/kaseido/4thInternational/wiki/A
 
 ## Ebit
 
-Ferengi loanshark, a mid-level player. Lives on a lower level of The Spire, most of his clients in Old Dome. Offices on Old Dome Level 10. 
+Ferengi loanshark, a mid-level player. Offices on Old Dome Level 10. 
 
 ## Marcus Ashworth
 
