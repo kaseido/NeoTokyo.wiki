@@ -10,6 +10,8 @@
 
 ## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
+## [Ebit](https://github.com/kaseido/4thInternational/wiki/Ebit)
+
 ## [Zhessa](https://github.com/kaseido/4thInternational/wiki/Zhessa)
 
 ## Lachlan Waring
@@ -23,10 +25,6 @@
 ## Agent Orange
 
 Fixer for the [Napalm Freaks](https://github.com/kaseido/4thInternational/wiki/Allies#the-napalm-freaks). Owes Night NB185,000 worth of favors. 
-
-## Ebit
-
-Ferengi loanshark, a mid-level player. Offices on Old Dome Level 10. 
 
 ## Marcus Ashworth
 
