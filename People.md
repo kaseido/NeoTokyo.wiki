@@ -34,6 +34,6 @@ Holonovela writer/director, volunteer social worker, 4I
 
 ## [Allies](https://github.com/kaseido/4thInternational/wiki/Allies)
 
-## [Personal Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies#personal)
+## [Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies#personal)
 
 ## [Minor NPCs](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs)
