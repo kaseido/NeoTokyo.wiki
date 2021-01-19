@@ -67,3 +67,5 @@ Active stations range from immaculate and heavily patrolled to warzones.
 Generally squats are seen as a feature, not a bug: their precariousness means that there's always somebody in the food chain slurping down any cash poor folks can scrounge: gangs charging protection fees, squat landlords, Dome Ops workers taking bribes to keep the power on, drug dealers, loan sharks, the whole ecosystem reliant on those who're basically krill for everybody else. 
 
 There's some pushback, primarily Reclaimers. Problem is, sufficiently successful Reclaimers attract attention from the corps, and insufficiently successful ones get pulled back into the underclass. It's a delicate and unstable niche. 
+
+Valdis Barrick, VP of Redevelopment. Has a vacancy in title clearance and property auctions. 
