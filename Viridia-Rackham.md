@@ -2,11 +2,13 @@
 
 ![](https://github.com/kaseido/4thInternational/blob/main/Viridia%20Rackham.jpg)
 
-Manager, Old Dome Development, for [Odaiba Securities](https://github.com/kaseido/4thInternational/wiki/Corps#odaiba-securities). 
+Formerly Manager, Old Dome Development, for [Odaiba Securities](https://github.com/kaseido/4thInternational/wiki/Corps#odaiba-securities). 
 
-Age 23. Lives with brother? twin? husband? gender-flipped clone? [Taliesin Rackham](https://github.com/kaseido/4thInternational/wiki/Taliesin-Rackham) in a corp gated community in The Spire.
+Age 23. Associated with "brother?" [Taliesin Rackham](https://github.com/kaseido/4thInternational/wiki/Taliesin-Rackham) and "brother?" [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax).
 
-Appeared about a year ago when she started work at Odaiba. There's a two-year gap, and before that she was apparently Mikayla Lomax, Old Dome orphan - who in turn appeared mysteriously around age 12. Possibly connected to [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax).
+Appeared about a year ago when she started work at Odaiba. There's a two-year gap, and before that she was apparently Mikayla Lomax, Old Dome orphan - who in turn appeared mysteriously around age 12. 
+
+Terminated by order of her boss, Shima Tanzu, VP Real Assets Group. Missing after an explosion in Odaiba Securities headquarters. 
 
 ## Staff
 
