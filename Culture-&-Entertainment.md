@@ -12,6 +12,10 @@ In [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). A regu
 
 BDSM club/rocker venue in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction)’s a regular, with a lot of contacts there. 
 
+## Shadowdance
+
+Club in The Spire popular with a diverse, and offplanet, clientele. [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a regular, [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) is not. Zhessa is a contracting courtesan. Famous for the Pink Lizard Thunderbolt cocktail. 
+
 ### Talent
 
 [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
