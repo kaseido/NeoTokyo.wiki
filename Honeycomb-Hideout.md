@@ -16,5 +16,5 @@ Home to The Team, in [Haywood Heights](https://github.com/kaseido/4thInternation
 ## Modifications to original floorplans
 
 * Parlor Floor: Family Room into bedroom, Dining Room into workshop, Living Room into community tech space, subdivide Kitchen into full bath
-* 4th Floor: Bedroom/Library into double-sized library/research center
+* 4th Floor: Bedroom/Study into double-sized library/research center
 * backyard apiary under construction
