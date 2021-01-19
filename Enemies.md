@@ -6,7 +6,7 @@
 
 ### [Taliesin Rackham](https://github.com/kaseido/4thInternational/wiki/Taliesin-Rackham)
 
-## [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax)
+### [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax)
 
 
 
