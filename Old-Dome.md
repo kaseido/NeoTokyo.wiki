@@ -34,7 +34,7 @@ Squats, largely abandoned. Too close to Level 7 for a lot of people. Rampant rum
 
 ### Level 9
 
-Focus of gentrifiers and Reclaimers. The Nook, Inc. Islands are here. 
+Focus of gentrifiers and Reclaimers. The Nook, Inc. Islands are here, as is [Haywood Heights](https://github.com/kaseido/4thInternational/wiki/Haywood-Heights), home to The Team. 
 
 ### Level 10
 
