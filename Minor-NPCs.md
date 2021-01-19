@@ -10,8 +10,6 @@
 
 ## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
-## [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax)
-
 ## Lachlan Waring
 
 "Deceased." Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
