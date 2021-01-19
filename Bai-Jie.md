@@ -4,7 +4,7 @@
 
 Head of Security for [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInternational/wiki/Corps#bai-st-pierre-pharmaceuticals).
 
-Harb Bai's aunt, and holder of his leash.
+[Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)'s aunt, and holder of his leash.
 
 ## Team members: 
 
