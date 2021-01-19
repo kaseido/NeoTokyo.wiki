@@ -10,7 +10,7 @@ Home to The Team, in [Haywood Heights](https://github.com/kaseido/4thInternation
 * Garden Floor: Vir, clinic
 * Parlor Floor: Carbide, workshop
 * 3rd Floor: Night in master bedroom, Chance in half-bedroom, Party library
-* 4th Floor: Starscream, recording studio, terrace
+* 4th Floor: Starscream, recording studio
 * 5th Floor: Planning room, armory
 
 ## Modifications to original floorplans
