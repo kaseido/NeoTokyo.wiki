@@ -10,6 +10,8 @@
 
 ## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
+## [Zhessa](https://github.com/kaseido/4thInternational/wiki/Zhessa)
+
 ## Lachlan Waring
 
 "Deceased." Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
