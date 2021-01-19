@@ -9,7 +9,7 @@ Home to The Team, in [Haywood Heights](https://github.com/kaseido/4thInternation
 * Basement: Paragon, servers, generator
 * Garden Floor: Vir, clinic
 * Parlor Floor: Carbide, workshop
-* 3rd Floor: Night in master bedroom, Chance in half-bedroom, Party library
+* 3rd Floor: Night in master bedroom, Chance in half-bedroom, Party library/research center
 * 4th Floor: Starscream, recording studio, terrace/stage
 * 5th Floor: Planning room, armory
 
