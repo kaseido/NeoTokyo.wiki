@@ -18,10 +18,6 @@ They have monthly meetings in [Koto City](https://github.com/kaseido/4thInternat
 
 Nazzan (this month's chair), S’kaadass (secretary), K’sasibus (archives and memorabilia), Teezzan, L’zadaas
 
-## Personal
-
-## Political
-
 ### Night Witches (Nochny Vedni)
 
 Russian antifa strike groups, all female
@@ -29,3 +25,8 @@ Russian antifa strike groups, all female
 Tsveta Vecherniy, Old Dome Fixer
 
 Mina Sinchaloy, sniper
+
+## Personal
+
+
+
