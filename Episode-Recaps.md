@@ -1,3 +1,5 @@
+[Episode Five: The Highly Leveraged Job, Part 2](https://github.com/kaseido/4thInternational/wiki/Episode-Five:-The-Highly-Leveraged-Job,-Part-2)
+
 [Episode Five: The Highly Leveraged Job, Part 1](https://github.com/kaseido/4thInternational/wiki/Episode-5:-The-Highly-Leveraged-Job,-Part-1)
 
 [Episode Four: The Do Little Job](https://github.com/kaseido/4thInternational/wiki/Episode-4:-The-Do-Little-Job)
