@@ -10,7 +10,7 @@ Home to [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shi
 
 ### University Heights
 
-There's no "heights," obviously, but the neigbhorhood on the bay-side of the University campus is really quite nice: think Boulder or Mountain View. 
+There's no "heights," obviously, but the neigbhorhood on the bay-side of the University campus is really quite nice: think Boulder or Mountain View. Great view of sunrises over the Bay.
 
 ### [Sri Pillaiyar Temple](https://github.com/kaseido/4thInternational/wiki/Religions-and-Temples#sri-pillaiyar-temple)
 
