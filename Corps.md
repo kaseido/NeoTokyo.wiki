@@ -86,6 +86,7 @@ Employers of [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-As
 
 Operators of the orbital shuttle service to Yamato Station. Available in both "Greyhound" and "Emirates" versions: the plebs don't fly on the _same_ shuttle as first class!
 
+Parker McLaren or Walker Solari, desk clerks. It is conceivable they trade nametags. Or that there are only two nametags, regardless of staffing. 
 
 ## Wu Media Global
 
