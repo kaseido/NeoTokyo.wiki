@@ -16,6 +16,6 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 
 [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s advisor. 
 
-Armand Windslett: Land Chair of Accelerationist Studies
+Armand Windslett: Nick Land Chair of Accelerationist Studies
 
 Shicho Taku: Assistant Professor of Machine Sentience, Windslett's protege.
