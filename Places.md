@@ -12,6 +12,8 @@
 
 ## [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
 
+## [Yamato Station](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station)
+
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
 ## [Culture & Entertainment](https://github.com/kaseido/4thInternational/wiki/Culture-&-Entertainment)
