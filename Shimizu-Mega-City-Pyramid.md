@@ -14,7 +14,7 @@ There's no "heights," obviously, but the neigbhorhood on the bay-side of the Uni
 
 ### [Sri Pillaiyar Temple](https://github.com/kaseido/4thInternational/wiki/Religions-and-Temples#sri-pillaiyar-temple)
 
-### Kyourakutai
+### Kyourakutei
 
 A highly-regarded soba noodle shop in the Heights. Kenji Hasegawa, proprietor; Cheiko-chan, kittyborg regular. 
 
