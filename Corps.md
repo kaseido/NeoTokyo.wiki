@@ -82,6 +82,10 @@ An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth 
 
 Employers of [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents. 
 
+### Sata Aviation
+
+Operators of the orbital shuttle service to Yamato Station. Available in both "Greyhound" and "Emirates" versions: the plebs don't fly on the _same_ shuttle as first class!
+
 
 ## Wu Media Global
 
