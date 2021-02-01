@@ -84,7 +84,7 @@ Employers of [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-As
 
 ### Sata Aviation
 
-Operators of the orbital shuttle service to Yamato Station. Available in both "Greyhound" and "Emirates" versions: the plebs don't fly on the _same_ shuttle as first class!
+Operators of the orbital shuttle service to Yamato Station. Two models available: one, decommissioned 2230's-vintage Starfleet shuttles, commonly used on core worlds as school buses; the other, NeoTokyo-built sleek hypersonic luxury craft, about the size of a Bird of Prey. The plebs don't fly on the _same_ shuttle as first class!
 
 Parker McLaren or Walker Solari, desk clerks. It is conceivable they trade nametags. Or that there are only two nametags, regardless of staffing. 
 
