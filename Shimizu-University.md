@@ -18,4 +18,4 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 
 Armand Windslett: Land Chair of Accelerationist Studies
 
-Shicho Taku: Associate Professor of Machine Sentience
+Shicho Taku: Assistant Professor of Machine Sentience, Windslett's protege.
