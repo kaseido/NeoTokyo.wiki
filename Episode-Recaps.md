@@ -1,3 +1,5 @@
+[Episode Seven: The Going Too Farr Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-Seven:-The-Going-Too-Farr-Job,-Part-1)
+
 [Episode Six: The Sharper Image Job](https://github.com/kaseido/4thInternational/wiki/Episode-Six:-The-Sharper-Image-Job)
 
 [Episode Five: The Highly Leveraged Job, Part 2](https://github.com/kaseido/4thInternational/wiki/Episode-Five:-The-Highly-Leveraged-Job,-Part-2)
