@@ -8,6 +8,8 @@ The actual dome around the arcology building was torn down 175 years ago, as con
 
 About 5 sq mi at the base and shaped like a pudding, built to maximize use of space under the dome, with the dome as a backup in the early years of atmospheric terraforming. 
 
+Addresses are Level/Quadrant/100across x 100down grid: Haywood Heights is 9NE/17/43, or Level 9, Northeast Quadrant, the approximately 50 meter square 17 squares out from the centerline and 43 squares in. 
+
 ## Structure
 
 Ten levels, each with about six stories of useable space.
