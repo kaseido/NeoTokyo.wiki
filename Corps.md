@@ -88,6 +88,7 @@ Operators of the orbital shuttle service to Yamato Station. Two models available
 
 Parker McLaren or Walker Solari, desk clerks. It is conceivable they trade nametags. Or that there are only two nametags, regardless of staffing. 
 
+
 ## Wu Media Global
 
 One of the major entertainment conglomerates.
@@ -100,6 +101,7 @@ The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido
 
 Want your fashion licensed for replicators? You go through them. Don't worry, you'll probably still see a few NB in royalties even if you're not a major player. You could probably even count on covering your kibble budget. 
 
+
 ## Zephyr Wildner Services Unlimited
 
 A major player in the service industry, from personal stylists to mercenary companies. 
@@ -111,6 +113,8 @@ High-end concierge, receptionist, and maid services.
 ### TFS Specialized Defense 
 
 A heavy mercenary company, specializing in hard targets and demolition - at least for the next six years. 
+
+Employee [Isolde Foxwell](https://github.com/kaseido/4thInterstellar/wiki/Minor-NPCs#isolde-foxwell)
 
 ### TreeHouse
 
