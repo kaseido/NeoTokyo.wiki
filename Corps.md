@@ -110,7 +110,7 @@ High-end concierge, receptionist, and maid services.
 
 ### TFS Specialized Defense 
 
-A heavy mercenary company, specializing in hard targets and demolition. 
+A heavy mercenary company, specializing in hard targets and demolition - at least for the next six years. 
 
 ### TreeHouse
 
