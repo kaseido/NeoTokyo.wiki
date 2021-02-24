@@ -10,7 +10,7 @@ a major designer of cognitive enhancements, based in [Koto City](https://github.
 
 Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents. 
 
-## Bai-St Pierre Pharmaceuticals 
+## [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals)
 
 
 ## CranioSys Integrated Services
