@@ -20,9 +20,9 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Peregrine Forgrave ("Hayabusa")](https://github.com/kaseido/4thInterstellar/wiki/Peregrine-Forgrave), personal netrunner for Bai Jie. 
 
-[Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu)
+[Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.
 
-[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko)
+[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Senior Manager, Client Relations. 
 
 [Sibyl Drayden ("Windsor")](https://github.com/kaseido/4thInterstellar/wiki/Sibyl-Drayden-(%22Windsor%22)), personal assistant to Ishikawa Katsu.
 
