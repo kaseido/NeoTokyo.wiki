@@ -24,11 +24,11 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), an elder cousin of Harb, is Head of Security. 
 
-Amber Castiglione, Manager, Sourcing
-
 [Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu)
 
-Ishikawa Noriko
+[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko)
+
+Amber Castiglione, Manager, Sourcing
 
 Formerly, Paragon's parents (deceased).
 
