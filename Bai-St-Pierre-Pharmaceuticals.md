@@ -8,7 +8,9 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 ## Employees
 
-[Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre), CEO
+Bai Wen-Yi, Chairman of the Board.
+
+[Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre), CEO.
 
 [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) Assistant Vice President, Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). 
 
