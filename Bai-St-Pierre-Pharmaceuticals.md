@@ -2,7 +2,7 @@
 
 The major pharmaceutical subsidiary of [Lifetech Consolidated](https://github.com/kaseido/4thInterstellar/wiki/Corps#lifetech-consolidated).
 
-The team stole NB150,000 worth of drugs and an armored car worth NB185,000 from them. 
+The team stole NB150,000 worth of drugs and an armored car worth NB185,000 from them, not to mention two thefts from Harb Bai's house.
 
 Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)'s parents until their unfortunate but entirely necessary termination. 
 
