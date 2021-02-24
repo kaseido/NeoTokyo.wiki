@@ -26,7 +26,7 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 Amber Castiglione, Manager, Sourcing
 
-Ishikawa Katsu
+[Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu)
 
 Ishikawa Noriko
 
