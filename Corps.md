@@ -8,7 +8,7 @@ They're missing a bee.
 
 a major designer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
 
-Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents. 
+Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents, Chiara and Harlan.
 
 ## [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals)
 
@@ -68,7 +68,7 @@ An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth 
 
 ### Employees:
 
-[Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents, Chiara and Harlan.
+[Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents.
 
 ## Sata Aviation
 
