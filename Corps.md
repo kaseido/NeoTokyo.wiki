@@ -26,9 +26,15 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Carlo DiRossi](https://github.com/kaseido/4thInterstellar/wiki/Carlo-DiRossi), Security.
 
+[Peregrine Forgrave ("Hayabusa")](https://github.com/kaseido/4thInterstellar/wiki/Peregrine-Forgrave), personal netrunner for Bai Jie. 
+
 [Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu)
 
 [Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko)
+
+[Sibyl Drayden ("Windsor")](https://github.com/kaseido/4thInterstellar/wiki/Sibyl-Drayden-(%22Windsor%22)), personal assistant to Ishikawa Katsu.
+
+[Tsui Ju-Shao ("Qingniao")](https://github.com/kaseido/4thInterstellar/wiki/Tsui-Ju-Shao-(%22Qingniao%22)), research asssitant to Ishikawa Katsu.
 
 Amber Castiglione, Manager, Sourcing
 
