@@ -8,6 +8,7 @@
 
 ### [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax)
 
+### [Yandarian Karpaev](https://github.com/kaseido/4thInterstellar/wiki/Yandarian-Karpaev)
 
 
 ## Personal
