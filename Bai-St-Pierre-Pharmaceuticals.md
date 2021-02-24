@@ -33,6 +33,6 @@ Stephane-Louis St. Pierre, Assistant Vice President, Senolytics. Nephew of the C
 
 ## Deceased
 
-Frasier Hyde, Director, Senolytics Laboratory
+Frasier Hyde, Vice President, Senolytics
 
-Salma Hyde, Senior Researcher, Neuroplasticity Laboratory
+Salma Hyde, Senior Research Scientist, Neuroplasticity Laboratory
