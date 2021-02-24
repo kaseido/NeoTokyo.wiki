@@ -8,7 +8,7 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 ## Employees
 
-Bai Wen-Yi, Chairman of the Board.
+[Bai Wen-Yi](https://github.com/kaseido/4thInterstellar/wiki/Bai-Wen-Yi), Chairman of the Board.
 
 [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre), CEO.
 
