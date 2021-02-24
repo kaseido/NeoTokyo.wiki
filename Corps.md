@@ -22,9 +22,15 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) heads the Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). 
 
-[Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), an elder cousin of Harb, is head of security. 
+[Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), an elder cousin of Harb, is Head of Security. 
 
 Amber Castiglione, Manager, Sourcing
+
+Ishikawa Katsu
+
+Ishikawa Noriko
+
+Formerly, Paragon's parents (deceased).
 
 ## CranioSys Integrated Services
 
@@ -81,7 +87,7 @@ An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth 
 
 ### Employees:
 
-[Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents. 
+[Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents, Chiara and Harlan.
 
 ## Sata Aviation
 
