@@ -16,8 +16,8 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 
 [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s advisor. 
 
-Armand Windslett: Nick Land Chair of Accelerationist Studies. Oversees the Cybernetics program, among others. 
+[Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)): Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
 
-Shicho Taku: Assistant Professor of Cybernetics, Windslett's protege.
+Deceased: Armand Windslett, Nick Land Chair of Accelerationist Studies. Director of the Cybertech Lab. 
 
-[Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)): Grad student. Adorable. 
+Deceased: Shicho Taku, Assistant Professor of Cybernetics. Windslett's protege.
