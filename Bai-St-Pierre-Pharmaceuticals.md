@@ -6,7 +6,9 @@ The team stole NB150,000 worth of drugs and an armored car worth NB185,000 from 
 
 Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)'s parents until their unfortunate but entirely necessary termination. 
 
-## Employees:
+## Employees
+
+Antoine le Tellier-St. Pierre, CEO
 
 [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) heads the Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). 
 
