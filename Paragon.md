@@ -2,7 +2,7 @@
 
 ![](https://github.com/kaseido/4thInternational/blob/main/paragon2.jpg)
 
-Born 2342. Her parents, Frasier and Salma Hyde were senior scientist/executives at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals).
+Born 2342. Her parents, Frasier and Salma Hyde, were senior scientist/executives at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals).
 
 Born & raised in upper levels of the Spire. Got a nepotistic job as a corp netrunner, was gonna marry an exec. Then she came home and found all of her family and dog dead. she ran. She discovered she'd been framed for the murders, as the sole survivor. Her ex-fiance, Stephane-Louis St. Pierre, believes she's responsible - which was a great career move for him. 
 
