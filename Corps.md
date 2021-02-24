@@ -66,7 +66,7 @@ Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternatio
 
 An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology). 
 
-### Employees:
+### Employees
 
 [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents.
 
@@ -119,7 +119,7 @@ Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Ar
 
 A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
 
-Employees: 
+Employees
 
 [Shima Tanzo](https://github.com/kaseido/4thInternational/wiki/Shima-Tanzo), VP Real Assets Group
 
@@ -137,7 +137,7 @@ Real estate developers of "The Islands," communities for anthropomorphic-animal 
 
 Financial subsidiary Nookingtons. 
 
-### Employees:
+### Employees
 
 CEO Tom Nook
 
