@@ -24,6 +24,8 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), an elder cousin of Harb, is Head of Security. 
 
+[Carlo DiRossi](https://github.com/kaseido/4thInterstellar/wiki/Carlo-DiRossi), Security.
+
 [Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu)
 
 [Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko)
