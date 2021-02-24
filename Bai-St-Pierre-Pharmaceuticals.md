@@ -12,6 +12,8 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre), CEO.
 
+[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Personal Assistant to the CEO.  
+
 [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai), Assistant Vice President, Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). 
 
 [Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), Vice President, Security. Elder cousin of Harb. 
@@ -21,8 +23,6 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 [Peregrine Forgrave ("Hayabusa")](https://github.com/kaseido/4thInterstellar/wiki/Peregrine-Forgrave), personal netrunner for Bai Jie. 
 
 [Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.
-
-[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Senior Manager, Client Relations. 
 
 [Sibyl Drayden ("Windsor")](https://github.com/kaseido/4thInterstellar/wiki/Sibyl-Drayden-(%22Windsor%22)), personal assistant to Ishikawa Katsu.
 
