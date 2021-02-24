@@ -12,7 +12,7 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre), CEO.
 
-[Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) Assistant Vice President, Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). 
+[Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai), Assistant Vice President, Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-ration meds, that sort of thing). 
 
 [Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), Vice President, Security. Elder cousin of Harb. 
 
