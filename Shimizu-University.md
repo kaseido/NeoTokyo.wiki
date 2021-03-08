@@ -18,6 +18,12 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 
 [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)): Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
 
+Camden Zemke (“Marmorealist”): Grad student. Specializes in skins and subdermal armorings. Huge fan of military/spy adventure fiction, will likely end up working for one of the big defense corps, unless their dream of being snapped up by some mysterious agency comes true. 
+
+Lina Bolovoi (“Borborygmi”) Grad student. Gut specialist. Torn between research work and nasty-neighborhood ER, where she'd get to, er, lay a lot more pipe. 
+
+Amber Sonoda ("Backslash"): Grad student. Furious that Kylie got promoted over her, as she'd linked her career to Windslett's, doing AI work that's pushing the boundaries of what Netwatch will kill her barista over. Huge unrequited crush on Marmorealist. Generally not having a good year.  
+
 Deceased: Armand Windslett, Nick Land Chair of Accelerationist Studies. Director of the Cybertech Lab. 
 
 Deceased: Shicho Taku, Assistant Professor of Cybernetics. Windslett's protege.
