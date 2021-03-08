@@ -24,7 +24,7 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.
 
-Stephane-Louis St. Pierre, Assistant Vice President, Senolytics. Nephew of the CEO. Formerly engaged to [one Olivia Hyde](https://github.com/kaseido/4thInterstellar/wiki/Paragon), wanted for murder of her family. Recognized for his loyalty, and tasked with getting the Senolytics Division back on track after the murders. 
+[Stephane-Louis St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Stephane-Louis-St.-Pierre), Assistant Vice President, Senolytics. 
 
 [Sibyl Drayden ("Windsor")](https://github.com/kaseido/4thInterstellar/wiki/Sibyl-Drayden-(%22Windsor%22)), personal assistant to Ishikawa Katsu.
 
