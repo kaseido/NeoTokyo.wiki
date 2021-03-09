@@ -18,3 +18,5 @@
 ### Vasili Andreykov 
 
 ### Ezra Dewitt
+
+### Jade Khansa
