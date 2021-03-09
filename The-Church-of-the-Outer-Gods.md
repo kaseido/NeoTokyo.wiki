@@ -3,17 +3,17 @@
 
 ## Personnel
 
-### Archpriest Armitage
-
-### Acolyte Amelie
-
 ### Vicar-General Asenath
 
-### Brother Tempest
+### Archpriest Armitage
 
 ### Deacon Hepzibah
 
 ### Archimandrite Ambrosio
+
+### Brother Tempest
+
+### Acolyte Amelie
 
 ### Vasili Andreykov 
 
