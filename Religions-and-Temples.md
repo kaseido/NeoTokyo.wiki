@@ -1,3 +1,5 @@
+## The Church of the Outer Gods
+
 ## The Church of Loki/Liesmiths
 
 They focus on performance art: street theater, "happenings," structured alternate reality games. They run popular boffer-larp afternoons for kids every Thursday (Thursday? Why Thursday? ....Oh). 
