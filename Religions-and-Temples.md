@@ -1,4 +1,4 @@
-## The Church of the Outer Gods
+## [The Church of the Outer Gods](https://github.com/kaseido/4thInterstellar/wiki/The-Church-of-the-Outer-Gods)
 
 ## The Church of Loki/Liesmiths
 
