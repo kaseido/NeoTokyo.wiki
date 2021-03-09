@@ -5,6 +5,8 @@
 
 ### Vicar-General Asenath
 
+First to declare allegiance to her new goddess. Militant. 
+
 ### Archpriest Armitage
 
 The Church Face. Likes them young. 
@@ -18,6 +20,8 @@ Great chanting voice.
 Deceased: seems nobody bothered to drag him out of the waterfront temple. 
 
 ### Brother Tempest
+
+Creepy, even by Cthulhu-cultist standards.
 
 ### Acolyte Amelie
 
