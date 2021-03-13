@@ -69,3 +69,25 @@ There’ll be a short supplement of additions and replicator-derived price chang
 **AI** exists per the Cyberpunk Red manual, except Netwatch kills-on-detection any AI beginning to bootstrap itself to Singularity: they may be trans humanists, but they’ll prevent post human emergence – legend has it, even with a planetary self-destruct of last resort.
 Generally, NeoTokyo tech forked from Federation tech at the invention of warp drive, following an arc much more like that of prewar Humanity – and thus more familiar to us than the Federation’s more centralized and low-innovation tech base.
 Fashion, art, and design – and bodies as fashion, art, and design – may factor heavily.
+
+## Food
+
+### Agriculture
+
+Native plants aren't directly edible by terrestial life. However, they can be farmed and processed, which is the basis for kibble. Chickens and pigs can be fed kibble, so they're readily available as well.
+
+Terrestrial plants can be grown in hydroponic facilities, which don't scale to planetary populations. So fruit and veg is for the quite wealthy, particularly those in arcologies, where the facilities are already in place. 
+
+Ruminants are way out: there's no way to grow terrestrial grain crops at scale. 
+
+Continental Brands controls nearly all of the farms. 
+
+There are a lot of off-the-grid Dirty Hippie farms. If they get too big, Continental either burns them out or takes them over. They turn a blind eye to experimental terraforming and crop hybridization: they're happy to buy up anything useful that comes from black market/off the grid R&D, and recognize that that work is paid for by an income stream of black market truck farms. 
+
+### Replicators
+
+The high volume money is in replicator feedstock, a market Continental Brands owns pretty much all of. 
+
+The next step up is replicated flour: low-complexity, high-volume, sold to consumers, but largely to restaurants and bakeries. Easy stuff. 
+
+The high-NB money, however, is in licensing replicator-pattern IP. It's capital- and skill-intensive, and not Continental's thing, historically. The market is a mix of small R&D firms, and some Lifetech Consolidated subsidiaries. One hit pattern can make a startup firm's fortune. So far no firm has hit enough winners to enable them to consolidate the market, and Lifetech hasn't consistently bet on winners. There are still indie fortunes to be made here, by chefs, programmers, and marketers alike. 
