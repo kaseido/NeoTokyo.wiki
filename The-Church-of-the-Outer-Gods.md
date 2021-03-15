@@ -1,5 +1,14 @@
 # The Church of the Outer Gods
- ## (UNDER NEW MANAGEMENT)
+## Structure
+
+### Level Seven Operations, Inc. 
+
+The corporate vehicle for the Church in Old Dome/Koto City. Asenath, Armitage, Ambrosio, and Tempest own 48% of the stock. 
+
+### Arkham Consolidated Holdings, LLC
+
+The corporate vehicle for the Church planetary leadership. 
+
 
 ## Personnel
 
@@ -36,3 +45,11 @@ Too good for Russian tentacles.
 ### Jade Khansa
 
 Rescued from a fate worse than - well, probably was - death. Worships Starscream. Going to be a handful for her deprogrammer. 
+
+### The Old One
+
+A synthesized avatar? Representing the planetary leadership. 
+
+### Lavinia From Accounting
+
+You're 12% behind on your quarterly recruitment targets!
