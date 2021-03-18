@@ -18,7 +18,7 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 
 [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)): Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
 
-Camden Zemke (“Marmorealist”): Grad student. Specializes in skins and subdermal armorings. Huge fan of military/spy adventure fiction, will likely end up working for one of the big defense corps, unless their dream of being snapped up by some mysterious agency comes true. 
+Camden Zemke (“Marmorealist”): Asistant Professor. Specializes in skins and subdermal armorings. Huge fan of military/spy adventure fiction, will likely end up working for one of the big defense corps, unless their dream of being snapped up by some mysterious agency comes true. 
 
 Lina Bolovoi (“Borborygmi”): Assistant Professor. Gut specialist. Torn between research work and nasty-neighborhood ER, where she'd get to, er, lay a lot more pipe. 
 
