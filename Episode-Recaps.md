@@ -1,3 +1,5 @@
+[Episode Nine: The Test Kitchen Job, Part 1 ](https://github.com/kaseido/4thInterstellar/wiki/Episode-Nine:-The-Test-Kitchen-Job,-Part-1)
+
 [Episode Eight: The Threshold Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-Eight:-The-Threshold-Job)
 
 [Episode Seven: The Going Too Farr Job, Part 3](https://github.com/kaseido/4thInterstellar/wiki/Episode-Seven:-The-Going-Too-Farr-Job,-Part-3)
