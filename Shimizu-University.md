@@ -22,7 +22,7 @@ Camden Zemke (“Marmorealist”): Asistant Professor. Specializes in skins and 
 
 Lina Bolovoi (“Borborygmi”): Assistant Professor. Gut specialist. Torn between research work and nasty-neighborhood ER, where she'd get to, er, lay a lot more pipe. 
 
-Paulo Carvalho Viera: Grad student, psychopharmacology. Amateur existentialist, voluntary depressive. Street names are for poseurs: a true scholar uses a name to be immortalized for the ages. 
+Paulo Carvalho Viera: Grad student, metabolic biochemistry. Amateur existentialist, voluntary depressive. Street names are for poseurs: a true scholar uses a name to be immortalized for the ages. 
 
 Amber Sonoda ("Backslash"): Grad student. Furious that Kylie got promoted over her, as she'd linked her career to Windslett's, doing AI work that's pushing the boundaries of what Netwatch will kill her barista over. Huge unrequited crush on Marmorealist. Generally not having a good year.  
 
