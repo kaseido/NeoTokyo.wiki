@@ -62,15 +62,6 @@ Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher 
 
 ## The Smoking Gnu
 
-Anarchist/conspiracy theorist hangout just outside University Heights in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid).
-
-### Regulars
-
-Andrian Valetski
-
-Zelda Sanghvi
-
-Tessa Lavigne
 
 # Hotels
 
