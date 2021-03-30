@@ -9,6 +9,7 @@ Night is bitterly envious of their display of Trotksy memorabilia. Not that she'
 ## Employees
 
 ### Anamaria Filova, manager
+She does not approve of you. No, not at all. Night, she has to be civil to, because they all _adore_ [Firebrand](https://github.com/kaseido/4thInterstellar/wiki/Evan-Catlow-(%22Firebrand%22)). You? You want pastry, all right. Otherwise, we close in five.
 
 ### Sandria Semochai
 
