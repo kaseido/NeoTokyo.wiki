@@ -7,3 +7,18 @@ Developed and managed by [Firebrand](https://github.com/kaseido/4thInternational
 Home to The Team's [Honeycomb Hideout](https://github.com/kaseido/4thInternational/wiki/Honeycomb-Hideout).
 
 Semi-regular farmers' market run by [Dirty Hippies](https://github.com/kaseido/4thInternational/wiki/The-Dirty-Hippies). 
+
+## Co-Ops
+### The Honeycomb Hideout
+### The Synth Sanctuary
+### The Five-Year Flan
+
+## Residents
+### Allyson Desai
+
+Therapist. Hired to deprogram Jade Khansa, but brought on full-time for the Honeycomb Hideout and the Synth Sanctuary. 
+
+### [Firebrand](https://github.com/kaseido/4thInterstellar/wiki/Evan-Catlow-(%22Firebrand%22))
+
+### [Shift](https://github.com/kaseido/4thInterstellar/wiki/Shift)
+
