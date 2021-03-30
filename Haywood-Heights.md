@@ -9,7 +9,7 @@ Home to The Team's [Honeycomb Hideout](https://github.com/kaseido/4thInternation
 Semi-regular farmers' market run by [Dirty Hippies](https://github.com/kaseido/4thInternational/wiki/The-Dirty-Hippies). 
 
 ## Co-Ops
-### The Honeycomb Hideout
+### [The Honeycomb Hideout](https://github.com/kaseido/4thInterstellar/wiki/Honeycomb-Hideout)
 ### The Synth Sanctuary
 ### The Five-Year Flan
 
