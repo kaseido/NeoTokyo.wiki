@@ -60,7 +60,7 @@ Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher 
 
 # Makerspaces/Treehouses
 
-## The Smoking Gnu
+## [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
 
 
 # Hotels
