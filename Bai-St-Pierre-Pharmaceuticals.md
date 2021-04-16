@@ -30,6 +30,8 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Tsui Ju-Shao ("Qingniao")](https://github.com/kaseido/4thInterstellar/wiki/Tsui-Ju-Shao-(%22Qingniao%22)), research asssitant to Ishikawa Katsu.
 
+"Snow," agent for somebody offering information to Paragon. Big in the Princess Gang? 
+
 
 ## Deceased
 
