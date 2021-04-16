@@ -4,7 +4,17 @@ The major pharmaceutical subsidiary of [Lifetech Consolidated](https://github.co
 
 The team stole NB150,000 worth of drugs and an armored car worth NB185,000 from them, not to mention two thefts from Harb Bai's house.
 
-Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)'s parents until their unfortunate but entirely necessary termination. 
+
+## Divisions
+
+### Industrials
+Aerosolized obedience drugs, executive performance enhancers, anti-radiation meds, that sort of thing.
+
+### Senolytics
+
+Anti-aging drugs. 
+
+Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)'s parents until their unfortunate but entirely necessary termination. CEO Antoine le Tellier-St. Pierre got his start here, but the division has been troubled ever since his move upstairs. 
 
 ## Employees
 
@@ -20,7 +30,7 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Peregrine Forgrave ("Hayabusa")](https://github.com/kaseido/4thInterstellar/wiki/Peregrine-Forgrave), personal netrunner for Bai Jie. 
 
-[Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai), Assistant Vice President, Industrials Division (aerosolized obedience drugs, executive performance enhancers, anti-radiation meds, that sort of thing). 
+[Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai), Assistant Vice President, Industrials Division. 
 
 [Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.
 
