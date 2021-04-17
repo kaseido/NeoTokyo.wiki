@@ -1,5 +1,13 @@
 ## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
 
+## Mica Khansa
+
+HVAC technician, now the team housekeeper. Mother of Jade Khansa and now of Camila Contreras. 
+
+## Jade Khansa
+
+Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of housekeeper Mica Khansa, adoptive big sister of Camila Contreras. 
+
 ## [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
 
 ## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
