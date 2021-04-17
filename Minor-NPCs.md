@@ -10,6 +10,10 @@
 
 [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
 
+## Isabelle
+
+VP of Resident Services for Nook, Inc. A plush anthro shih tzu. Client. 
+
 ## Jade Khansa
 
 Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of housekeeper Mica Khansa, adoptive big sister of Camila Contreras.
@@ -21,9 +25,11 @@ Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of ho
 HVAC technician, now the team housekeeper. Mother of Jade Khansa and now of Camila Contreras. 
 
 ## [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith)
-## Lachlan Waring
 
-"Deceased." Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
+## Tom Nook
+
+CEO of Nook, Inc. and Nookingtons, its financial affiliate. A plush anthro raccoon. Nervous. 
+
 
 ## [Zhessa](https://github.com/kaseido/4thInternational/wiki/Zhessa)
 
@@ -54,10 +60,3 @@ In 2366, sugeon and biomedical researcher (age 44) at [CranioSys Integrated Serv
 
 In 2366, an up and coming young exec (age 28) at [TFS Specialized Defense](https://github.com/kaseido/4thInternational/wiki/Corps#tfs-specialized-defense)
 
-## Tom Nook
-
-CEO of Nook, Inc. and Nookingtons, its financial affiliate. A plush anthro raccoon. Nervous. 
-
-## Isabelle
-
-VP of Resident Services for Nook, Inc. A plush anthro shih tzu. Client. 
