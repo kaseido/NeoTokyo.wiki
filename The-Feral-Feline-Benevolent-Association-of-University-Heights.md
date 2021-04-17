@@ -4,7 +4,7 @@ Apparently the result of a long-running capstone project for the Cybernetics Dep
 
 There are at least two networks running on feral catbrains: one belonging to the University and one apparently run by the cats themselves. 
 
-Their more-or-less human contact is Mister Snuggles, a dropout from the Cybernetics Department. 
+Their more-or-less human contact is [Mister Snuggles](https://github.com/kaseido/4thInterstellar/wiki/Allies#mister-snuggles), a dropout from the Cybernetics Department. 
 
 ## Kitties
 
