@@ -7,3 +7,11 @@ The Dirty Hippies are largely commune-based, and a Hippie who does not agree wit
 Most of the Dirty Hippies are engaged in a constant fight against the forces of Continental Brands, who they consider the ultimate oppressor.
 
 [Firebrand](https://github.com/kaseido/4thInternational/wiki/Evan-Catlow-(%22Firebrand%22))'s communities regularly host Dirty Hippie farmers' markets. 
+
+## Hippies
+
+### Skyler Meadow
+BA in AgSci from Ishikawa U., went Dirty Hippie after a couple years on a ConBrands farm. Don't get him started. Took a liking to Vir and Star, offered help with their totally-not-a-bee issues. 
+
+### Arlo Harper
+Masters in ag-biochem from Ishikawa University. Dedicated to growing terrestrial root vegetables in Neo Tokyo soil. It's a Cause, not just a passion. 
