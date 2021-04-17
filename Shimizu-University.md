@@ -12,20 +12,26 @@ Students in the Cybertech Masters program are required to design, build, and ins
 
 The Unit has been running a cyberfeline techno-sociology program for at least a century, monitoring the cyber-feline colony in University Heights. It's not generally known who's actually collecting and analyzing all the data, or what it's being used for, but there's a _lot_ of it. 
 
-### Faculty/Students
+###Faculty/Students
 
-[Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)): [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s advisor. 
+### [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22))
+[Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s advisor. 
 
-[Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)): Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
+### [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22))
+Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
 
-Camden Zemke (“Marmorealist”): Asistant Professor. Specializes in skins and subdermal armorings. Huge fan of military/spy adventure fiction, will likely end up working for one of the big defense corps, unless their dream of being snapped up by some mysterious agency comes true. 
+### Camden Zemke (“Marmorealist”)
+Asistant Professor. Specializes in skins and subdermal armorings. Huge fan of military/spy adventure fiction, will likely end up working for one of the big defense corps, unless their dream of being snapped up by some mysterious agency comes true. 
 
-Lina Bolovoi (“Borborygmi”): Assistant Professor. Gut specialist. Torn between research work and nasty-neighborhood ER, where she'd get to, er, lay a lot more pipe. 
+L### ina Bolovoi (“Borborygmi”)
+Assistant Professor. Gut specialist. Torn between research work and nasty-neighborhood ER, where she'd get to, er, lay a lot more pipe. 
 
-Paulo Carvalho Viera: Grad student, metabolic biochemistry. Amateur existentialist, voluntary depressive. Street names are for poseurs: a true scholar uses a name to be immortalized for the ages. 
+### Paulo Carvalho Viera
+ Grad student, metabolic biochemistry. Amateur existentialist, voluntary depressive. Street names are for poseurs: a true scholar uses a name to be immortalized for the ages. 
 
-Amber Sonoda ("Backslash"): Grad student. Furious that Kylie got promoted over her, as she'd linked her career to Windslett's, doing AI work that's pushing the boundaries of what Netwatch will kill her barista over. Huge unrequited crush on Marmorealist. Generally not having a good year.  
+### Amber Sonoda ("Backslash") 
+Grad student. Furious that Kylie got promoted over her, as she'd linked her career to Windslett's, doing AI work that's pushing the boundaries of what Netwatch will kill her barista over. Huge unrequited crush on Marmorealist. Generally not having a good year.  
 
-Deceased: Armand Windslett, Nick Land Chair of Accelerationist Studies. Director of the Cybertech Lab. 
-
-Deceased: Shicho Taku, Assistant Professor of Cybernetics. Windslett's protege.
+### Deceased: 
+Armand Windslett, Nick Land Chair of Accelerationist Studies. Director of the Cybertech Lab. 
+Shicho Taku, Assistant Professor of Cybernetics. Windslett's protege.
