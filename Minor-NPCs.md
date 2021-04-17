@@ -1,38 +1,40 @@
+## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
+
+## [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
+
+## [Ebit](https://github.com/kaseido/4thInternational/wiki/Ebit)
+
 ## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
+
+## Jade Khansa
+
+Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of housekeeper Mica Khansa, adoptive big sister of Camila Contreras.
+
+## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
 
 ## Mica Khansa
 
 HVAC technician, now the team housekeeper. Mother of Jade Khansa and now of Camila Contreras. 
 
-## Jade Khansa
-
-Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of housekeeper Mica Khansa, adoptive big sister of Camila Contreras. 
-
-## [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
-
-## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
-
-## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
-
 ## [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith)
 
 ## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
 
-## [Ebit](https://github.com/kaseido/4thInternational/wiki/Ebit)
 
 ## [Zhessa](https://github.com/kaseido/4thInternational/wiki/Zhessa)
 
-## Lachlan Waring
 
-"Deceased." Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
+# Deceased
 
 ## Arik Moneaux
 
 "Deceased." Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wiki/Corps#murenano). Married to Lachlan Waring. 
 
-## Agent Orange
 
-Fixer for the [Napalm Freaks](https://github.com/kaseido/4thInternational/wiki/Allies#the-napalm-freaks). Owes Night NB185,000 worth of favors. 
+## Lachlan Waring
+
+"Deceased." Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
+
 
 ## Marcus Ashworth
 
@@ -41,6 +43,8 @@ Deceased. Former VP of Client Services for [The Horizon Group](https://github.co
 ## Iolanthe Barrett
 
 [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
+
+# Unmet
 
 ## Minerva Hartjen, MD, Phd
 
