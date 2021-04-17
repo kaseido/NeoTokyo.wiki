@@ -17,7 +17,7 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 ### [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22))
 [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s advisor. 
 
-### [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22))
+### [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22))("NeuralNymph")
 Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
 
 ### Camden Zemke (“Marmorealist”)
@@ -32,6 +32,6 @@ Assistant Professor. Gut specialist. Torn between research work and nasty-neighb
 ### Amber Sonoda ("Backslash") 
 Grad student. Furious that Kylie got promoted over her, as she'd linked her career to Windslett's, doing AI work that's pushing the boundaries of what Netwatch will kill her barista over. Huge unrequited crush on Marmorealist. Generally not having a good year.  
 
-### Deceased: 
+### Deceased
 Armand Windslett, Nick Land Chair of Accelerationist Studies. Director of the Cybertech Lab. 
 Shicho Taku, Assistant Professor of Cybernetics. Windslett's protege.
