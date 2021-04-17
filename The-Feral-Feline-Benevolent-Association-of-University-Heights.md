@@ -6,6 +6,8 @@ There are at least two networks running on feral catbrains: one belonging to the
 
 Their more-or-less human contact is [Mister Snuggles](https://github.com/kaseido/4thInterstellar/wiki/Allies#mister-snuggles), a dropout from the Cybernetics Department. 
 
+Apparently working with [Kylie Bentzen ("NeuralNymph")](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)), manager of the Cybernetics Lab. 
+
 ## Kitties
 
 ### Chieko-Chan
