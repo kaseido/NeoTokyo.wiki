@@ -4,4 +4,4 @@
 
 Solo. Huge fan of [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency).
 
-Took out a gang lieutenant in [The Asylum](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-asylum), and got himself on [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s contact list. 
+Took out a gang lieutenant in [The Asylum](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-asylum), and got himself on [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s contact list. Helped out in the rescue of Jade Khansa from the Church of the Outer Gods. 
