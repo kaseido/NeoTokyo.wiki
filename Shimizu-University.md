@@ -17,7 +17,7 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 ### [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22))
 [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s advisor. 
 
-### [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22))("NeuralNymph")
+### [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)) ("NeuralNymph")
 Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
 
 ### Camden Zemke (“Marmorealist”)
