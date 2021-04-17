@@ -10,7 +10,7 @@ Their more-or-less human contact is Mister Snuggles, a dropout from the Cybernet
 
 ### Chieko-Chan
 
-A regular at [Kyourakutei](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-Mega-City-Pyramid#kyourakutei), a highly regarded soba shop in the Heights. Quite close with Netwatch agent [Stridev](https://github.com/kaseido/4thInterstellar/wiki/Stridev)
+A regular at [Kyourakutei](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-Mega-City-Pyramid#kyourakutei), a highly regarded soba shop in the Heights. Quite close with[Netwatch](https://github.com/kaseido/4thInterstellar/wiki/Netwatch) agent [Stridev](https://github.com/kaseido/4thInterstellar/wiki/Stridev).
 
 ### Mango
 
