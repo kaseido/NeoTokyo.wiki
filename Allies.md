@@ -2,13 +2,17 @@
 
 ## Groups
 
-### [Sapphire Harmony Healing](https://github.com/kaseido/4thInterstellar/wiki/Sapphire-Harmony-Healing)
-
 ### The Happy Aura Fan Club (Gorn)
 
 They have monthly meetings in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). And their own Gorn-face Happy Aura licensed emoji. And access to heavy weapons. 
 
 Nazzan (this month's chair), S’kaadass (secretary), K’sasibus (archives and memorabilia), Teezzan, L’zadaas
+
+### [The Feral Feline Benevolent Association of University Heights](https://github.com/kaseido/4thInterstellar/wiki/The-Feral-Feline-Benevolent-Association-of-University-Heights)
+
+Apparently the result of a long-running capstone project for the Cybernetics Department at [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University), University Heights hosts a colony of cybernetically-enhanced street cats. 
+
+### [Sapphire Harmony Healing](https://github.com/kaseido/4thInterstellar/wiki/Sapphire-Harmony-Healing)
 
 
 ## Persons
