@@ -23,7 +23,7 @@ Grad student. Adorable. Newly promoted manager of the Cybertech Lab.
 ### Camden Zemke (“Marmorealist”)
 Asistant Professor. Specializes in skins and subdermal armorings. Huge fan of military/spy adventure fiction, will likely end up working for one of the big defense corps, unless their dream of being snapped up by some mysterious agency comes true. 
 
-L### ina Bolovoi (“Borborygmi”)
+### Lina Bolovoi (“Borborygmi”)
 Assistant Professor. Gut specialist. Torn between research work and nasty-neighborhood ER, where she'd get to, er, lay a lot more pipe. 
 
 ### Paulo Carvalho Viera
