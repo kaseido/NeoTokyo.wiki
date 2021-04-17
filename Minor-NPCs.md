@@ -6,6 +6,10 @@
 
 ## [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai)
 
+## Iolanthe Barrett
+
+[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
+
 ## Jade Khansa
 
 Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of housekeeper Mica Khansa, adoptive big sister of Camila Contreras.
@@ -17,9 +21,9 @@ Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of ho
 HVAC technician, now the team housekeeper. Mother of Jade Khansa and now of Camila Contreras. 
 
 ## [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith)
+## Lachlan Waring
 
-## [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
-
+"Deceased." Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
 
 ## [Zhessa](https://github.com/kaseido/4thInternational/wiki/Zhessa)
 
@@ -39,10 +43,6 @@ HVAC technician, now the team housekeeper. Mother of Jade Khansa and now of Cami
 ## Marcus Ashworth
 
 Deceased. Former VP of Client Services for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). Blackmailer, sex-slaver - run of the mill corp VP in other words. Terminated with extreme prejudice due to bad PR over blackmailing clients. 
-
-## Iolanthe Barrett
-
-[Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) agent. Human female, enforcer/netrunner.
 
 # Unmet
 
