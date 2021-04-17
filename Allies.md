@@ -16,3 +16,7 @@ Nazzan (this month's chair), S’kaadass (secretary), K’sasibus (archives and 
 ### "Snow"
 
 Member of the [Princesses](https://github.com/kaseido/4thInterstellar/wiki/Gangs#princesses) posergang. Apparently in the employ of someone at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals) who's presenting themselves as an ally to Paragon. 
+
+### [Shima Tanzo](https://github.com/kaseido/4thInterstellar/wiki/Shima-Tanzo)
+
+VP, Real Assets Group, [Odaiba Securities](https://github.com/kaseido/4thInternational/wiki/Corps#odaiba-securities). Cooperating with Star to bring down the Rackhams. 
