@@ -34,4 +34,5 @@ Grad student. Furious that Kylie got promoted over her, as she'd linked her care
 
 ### Deceased
 Armand Windslett, Nick Land Chair of Accelerationist Studies. Director of the Cybertech Lab. 
+
 Shicho Taku, Assistant Professor of Cybernetics. Windslett's protege.
