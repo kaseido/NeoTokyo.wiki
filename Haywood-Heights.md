@@ -8,16 +8,7 @@ Semi-regular farmers' market run by [Dirty Hippies](https://github.com/kaseido/4
 
 ## Co-Ops
 ### [The Honeycomb Hideout](https://github.com/kaseido/4thInterstellar/wiki/Honeycomb-Hideout)
-### The Synth Sanctuary/ Electric Sheeple
-
-Regulars: 
-* Vibrato
-* Blurred
-* Channels
-* Bunnybot
-* xxxScarlettxxx
-* Macmallah
-
+### [The Synth Sanctuary/Electric Sheeple](https://github.com/kaseido/4thInterstellar/wiki/The-Synth-Sanctuary--Electric-Sheeple)
 
 ### [The Five Year Flan](https://github.com/kaseido/4thInterstellar/wiki/The-Five-Year-Flan)
 
