@@ -14,4 +14,4 @@ Baby netrunners grow up on stories about him. A major player in the Corporate Wa
 [Tessa Lavigne](https://github.com/kaseido/4thInterstellar/blob/main/Tessa%20Lavigne%20gnu.jpg) ("Fan Heatsink")
 One of the biggest names on the Street: some call her this generation's Toledo Killswitch. Yeah, one of *those* Lavignes. Shut up. It's not like *she* owns the arcology. 
 
-Zelda Sanghvi
+Zelda Sanghvi ("Native Resolution" - "Nate")
