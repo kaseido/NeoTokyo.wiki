@@ -12,6 +12,6 @@ Just outside University Heights in the [Shimizu Mega-City Pyramid](https://githu
 Baby netrunners grow up on stories about him. A major player in the Corporate Wars, it's absolutely amazing he's still alive. For the bounty payouts on him, you could buy your own arcology. 
 
 [Tessa Lavigne](https://github.com/kaseido/4thInterstellar/blob/main/Tessa%20Lavigne%20gnu.jpg) ("Fan Heatsink")
-One of the biggest names on the Street: some call her this generation's Toledo Killswitch. Yeah, one of *those* Lavignes. Shut up. It's not like *she* owns the arcology. 
+One of the biggest names on the Street: some call her this generation's Toledo Killswitch. Yeah, one of *those* Lavignes. Shut up. It's not like *she* owns [the arcology](https://github.com/kaseido/4thInterstellar/wiki/Lavigne-Arcology). 
 
 Zelda Sanghvi ("Native Resolution" - "Nate")
