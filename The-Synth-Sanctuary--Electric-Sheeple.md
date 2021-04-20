@@ -13,9 +13,16 @@ Sandria Semochai of [The Five Year Flan](https://github.com/kaseido/4thInterstel
 ### [Shift](https://github.com/kaseido/4thInterstellar/wiki/Shift)
 Currently the only synth - other than Starscream - who lives in Haywood Heights. 
 
-### [Vibrato](https://github.com/kaseido/4thInterstellar/blob/main/Vibrato.jpeg)
+
 ### [Blurred](https://github.com/kaseido/4thInterstellar/blob/main/Blurred.png)
-### [Channels](https://github.com/kaseido/4thInterstellar/blob/main/channels.png)
+Seems to be an item with Vibrato. 
 ### [Bunnybot](https://github.com/kaseido/4thInterstellar/blob/main/Bunny%20Bot%2C%20Jessica%20Paterson.jpeg)
-### [xxxScarlettxxx](https://github.com/kaseido/4thInterstellar/blob/main/xxxScarlettxxx.jpeg)
+Pretty much what it says on the tin - sorry, no offense. 
+### [Channels](https://github.com/kaseido/4thInterstellar/blob/main/channels.png)
+Somewhat media-obsessed, but only covers sports.
 ### [Macmallah](https://github.com/kaseido/4thInterstellar/blob/main/tumblr_n0u3ygnk7N1qa1rhco1_640.jpeg)
+Fashion model, fetish blogger (“Synths Of The Flesh”), regular at The Crimson, which is how she knows Friction. 
+### [Vibrato](https://github.com/kaseido/4thInterstellar/blob/main/Vibrato.jpeg)
+Seems to be an item with Blurred.
+### [xxxScarlettxxx](https://github.com/kaseido/4thInterstellar/blob/main/xxxScarlettxxx.jpeg)
+Big-name celebrity pornstar: audience metrics better than Starscream's. For now. Reputedly seriously wealthy. Often does fetish/fashion events with Macmallah, but not interested in her. Flirts shamelessly with Sandria Semochai of The Five-Year Flan when she brings a pastry box by after hours. Definitely eats the tarts - that is, engages in recreational organic consumption - no, wait, that's not any better. Likes pastries. There we go. 
