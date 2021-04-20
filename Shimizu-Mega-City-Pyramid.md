@@ -18,7 +18,7 @@ There's no "heights," obviously, but the neigbhorhood on the bay-side of the Uni
 
 A highly-regarded soba noodle shop in the Heights. Kenji Hasegawa, proprietor; Cheiko-chan, kittyborg regular. 
 
-### [The Smoking Gnu](https://github.com/kaseido/4thInternational/wiki/Culture-&-Entertainment#the-smoking-gnu)
+### [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
 
 Anarchist hangout/makerspace just outside University Heights
 
