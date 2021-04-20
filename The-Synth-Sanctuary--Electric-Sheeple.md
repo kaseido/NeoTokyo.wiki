@@ -21,6 +21,6 @@ Somewhat media-obsessed, but only covers sports.
 ### [Macmallah](https://github.com/kaseido/4thInterstellar/blob/main/tumblr_n0u3ygnk7N1qa1rhco1_640.jpeg)
 Fashion model, fetish blogger (“Synths Of The Flesh”), regular at [The Crimson](https://github.com/kaseido/4thInterstellar/wiki/Culture-&-Entertainment#the-crimson), which is how she knows Friction. 
 ### [Vibrato](https://github.com/kaseido/4thInterstellar/blob/main/Vibrato.jpeg)
-Seems to be an item with Blurred.
+Seems to be an item with Blurred. Formerly a leading tenor with the Koto City Opera until an unfortunate accident - hey, wait, what is it with singers and unfortunate accidents in that town?
 ### [xxxScarlettxxx](https://github.com/kaseido/4thInterstellar/blob/main/xxxScarlettxxx.jpeg)
 Big-name celebrity pornstar: audience metrics better than Starscream's. For now. Reputedly seriously wealthy. Often does fetish/fashion events with Macmallah, but not interested in her. Flirts shamelessly with Sandria Semochai of The Five-Year Flan when she brings a pastry box by after hours. Definitely eats the tarts - that is, engages in recreational organic consumption - no, wait, that's not any better. Likes pastries. There we go. 
