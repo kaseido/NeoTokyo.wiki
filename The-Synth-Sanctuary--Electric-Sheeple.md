@@ -12,8 +12,6 @@ Sandria Semochai of [The Five Year Flan](https://github.com/kaseido/4thInterstel
 
 ### [Shift](https://github.com/kaseido/4thInterstellar/wiki/Shift)
 Currently the only synth - other than Starscream - who lives in Haywood Heights. 
-
-
 ### [Blurred](https://github.com/kaseido/4thInterstellar/blob/main/Blurred.png)
 Seems to be an item with Vibrato. 
 ### [Bunnybot](https://github.com/kaseido/4thInterstellar/blob/main/Bunny%20Bot%2C%20Jessica%20Paterson.jpeg)
@@ -21,7 +19,7 @@ Pretty much what it says on the tin - sorry, no offense.
 ### [Channels](https://github.com/kaseido/4thInterstellar/blob/main/channels.png)
 Somewhat media-obsessed, but only covers sports.
 ### [Macmallah](https://github.com/kaseido/4thInterstellar/blob/main/tumblr_n0u3ygnk7N1qa1rhco1_640.jpeg)
-Fashion model, fetish blogger (“Synths Of The Flesh”), regular at The Crimson, which is how she knows Friction. 
+Fashion model, fetish blogger (“Synths Of The Flesh”), regular at [The Crimson](https://github.com/kaseido/4thInterstellar/wiki/Culture-&-Entertainment#the-crimson), which is how she knows Friction. 
 ### [Vibrato](https://github.com/kaseido/4thInterstellar/blob/main/Vibrato.jpeg)
 Seems to be an item with Blurred.
 ### [xxxScarlettxxx](https://github.com/kaseido/4thInterstellar/blob/main/xxxScarlettxxx.jpeg)
