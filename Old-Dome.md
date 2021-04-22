@@ -46,6 +46,8 @@ Residential for day-workers in The Spire. Gentrified, not entirely safe: the tin
 
 Built when the Dome came down: 200 stories, through the center of the original structure, and the tallest building on the planet. All luxury corp living/working, completely sealed off from the arcology. THE prestige address for old money, despite it being relatively old and surrounded by a slum-hive. The parts that cut through Old Dome are sealed, aside from Metro passages. 
 
+Unlike other buildings on the planet, floors are numbered from the top down. Just so it's clear where you rank. 
+
 ## Dome Ops
 
 Basically a starship Engineering and Ops department, for a megastructure, funded by taxes on the myriad sovereign entities that have a presence in the Dome and The Spire. Even if Old Dome is half-abandoned residentially, it's still running, and supplying the needs of The Spire -and incidentally the remaining legitmate and squatter tenants. If there’s a fire, or a breakdown in life support, there’ll be a team on that stat. They work behind the scenes to keep the place running, and do _not_ take kindly to any damage to infrastructure.
