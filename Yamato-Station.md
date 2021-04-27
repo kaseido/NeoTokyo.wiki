@@ -5,4 +5,15 @@ NeoTokyo's gateway to the stars, built at the same time as landfall and substant
 
 Legally under NeoTokyo's (non-)jurisdiction, in practice much of what's on-station is licensed out by Ferengi, while everything leaving is very, very strictly controlled and inspected by Starfleet. Good times are had by all. 
 
-[Sata Aviation](https://github.com/kaseido/4thInterstellar/wiki/Corps#sata-aviation ) holds the ground-to-orbit transport monopoly.
+## Businesses and Locations
+
+### [Sata Aviation](https://github.com/kaseido/4thInterstellar/wiki/Corps#sata-aviation ) 
+They hold the ground-to-orbit transport monopoly.
+
+### Chao Noodles
+
+A nice mid-market, touristy restaurant with freakishly ruthless net security. 
+
+### Jexxin’s Exotic Supply and Care
+
+Benzite-run exotic pet store and veterinary clinic. All your exotic needs - except targs. No targs. 
