@@ -17,3 +17,7 @@ A nice mid-market, touristy restaurant with freakishly ruthless net security.
 ### Jexxin’s Exotic Supply and Care
 
 Benzite-run exotic pet store and veterinary clinic. All your exotic needs - except targs. No targs. 
+
+### Space Invaders! / Qotmagh's Famous Authentic BBQ
+
+The arcade games are great: tough but honest, unlike a lot of their competitors'. All the controls are sticky, but hey, the Klingon BBQ is well above average for Yamato Station. 
