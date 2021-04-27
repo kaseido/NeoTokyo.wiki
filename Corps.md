@@ -72,7 +72,7 @@ An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth 
 
 ## Sata Aviation
 
-Operators of the orbital shuttle service to Yamato Station. Two models available: one, decommissioned 2230's-vintage Starfleet shuttles, commonly used on core worlds as school buses; the other, NeoTokyo-built sleek hypersonic luxury craft, about the size of a Bird of Prey. The plebs don't fly on the _same_ shuttle as first class!
+Operators of the orbital shuttle service to Yamato Station. Two models available: one, decommissioned 2230's-vintage Starfleet shuttles, commonly used on core worlds as school buses; the other, NeoTokyo-built sleek hypersonic luxury craft, about the size of a Bird of Prey. The plebs don't fly on the _same_ shuttle as first class! Pleb tickets are NB300 each way on old but reliable ex-Starfleet shuttles; first class on a luxury NeoTokyo shuttle are NB1000, but include concierge service, TraumaTeam coverage, a TFS Specialized Defense contract. All projectile weapons must be checked or physically locked down before departure. Full scans arerequired for compliance and identification, with search run against databases for bounties, etc. Bounty hunters hang out there to catch the stupid.
 
 ### Employees
 
