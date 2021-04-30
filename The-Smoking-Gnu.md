@@ -8,10 +8,14 @@ Just outside University Heights in the [Shimizu Mega-City Pyramid](https://githu
 
 ### Regulars
 
-[Andrian Valetski](https://github.com/kaseido/4thInterstellar/blob/main/Andrian%20Valetski%20gnu.jpg) ("Toledo Killswitch")
-Baby netrunners grow up on stories about him. A major player in the Corporate Wars, it's absolutely amazing he's still alive. For the bounty payouts on him, you could buy your own arcology. 
+[Toledo Killswitch](https://github.com/kaseido/4thInterstellar/blob/main/Andrian%20Valetski%20gnu.jpg)
+A throwback to an era of heroes, a major player in the Fall of the Net. Definitely on the losing side of the Emancipation. It's absolutely amazing he's still alive. For the bounty payouts on him, you could buy your own arcology. Baby netrunners grow up on stories about him. 
 
-[Tessa Lavigne](https://github.com/kaseido/4thInterstellar/blob/main/Tessa%20Lavigne%20gnu.jpg) ("Fan Heatsink")
+[Fan Heatsink](https://github.com/kaseido/4thInterstellar/blob/main/Tessa%20Lavigne%20gnu.jpg)
 One of the biggest names on the Street: some call her this generation's Toledo Killswitch. Yeah, one of *those* Lavignes. Shut up. It's not like *she* owns [the arcology](https://github.com/kaseido/4thInterstellar/wiki/Lavigne-Arcology). 
 
 Zelda Sanghvi ("Native Resolution" - "Nate")
+
+Zero Day
+
+Where the rest of the Gnu are hackers in the old sense, driven by the fun of pushing technology and accessing the forbidden, Zero Day is a killer of systems. Nobody knows who they are in meatspace, but if they're in your network, your network is dead. Rumored to have remote access ability - but they could just be a ninja, too. Lots of rumors (they're a Soong-type android, they're a pre-Emancipation rogue AI, they're with a secret Starfleet black-ops group), nothing certain. 
