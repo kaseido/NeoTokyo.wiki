@@ -12,6 +12,8 @@ Nazzan (this month's chair), S’kaadass (secretary), K’sasibus (archives and 
 
 Apparently the result of a long-running capstone project for the Cybernetics Department at [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University), University Heights hosts a colony of cybernetically-enhanced street cats. 
 
+### [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
+
 ### [Sapphire Harmony Healing](https://github.com/kaseido/4thInterstellar/wiki/Sapphire-Harmony-Healing)
 
 
