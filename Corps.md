@@ -93,7 +93,7 @@ Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wik
 
 It's time for the Big Time!
 
-OF COURSE you and your pals can play a pickup game of Murderball! The license is conveniently packaged in your kibble subscription. Of course, if you violate the license terms - say by making your own gear - your food will be cancelled. Permanently. So when we reming you to only buy Big Time gear, we're just helping you keep food on the table, like any big brother would! 
+OF COURSE you and your pals can play a pickup game of Murderball! The license is conveniently packaged in your kibble subscription. Of course, if you violate the license terms - say by making your own gear - your food will be cancelled. Permanently. So when we remind you to only buy Big Time gear, we're just helping you keep food on the table, like any big brother would! 
 
 ## Tsakai Design
 
