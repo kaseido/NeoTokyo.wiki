@@ -89,7 +89,7 @@ Everything to separate tweens from money under one corporate roof. Continuity of
 
 Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
 
-## Big Time Sports Leagues
+## Big Time Sports
 
 It's time for the Big Time!
 
