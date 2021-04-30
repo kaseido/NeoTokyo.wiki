@@ -4,6 +4,8 @@ Makerspace and hookah bar just outside University Heights in the [Shimizu Mega-C
 
 Anarchist/conspiracy theorist hangout popular with [CCRU](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University#the-land-schoolcybernetic-culture-research-unit) dropouts and wannabees. Hacker collective, but more in the original sense of the term. They don't do contract netrunning, but they do love a challenge, or a juicy target. 
 
+Most anyone can hang out at the Gnu, but that doesn't make you *a* Gnu. That's invitation-only, and years go by without invitations being given out. Lots of wannabees say they're Gnus. Lots of wannabees eventually get their brains fried. 
+
 Just outside University Heights in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid).
 
 ### Regulars
