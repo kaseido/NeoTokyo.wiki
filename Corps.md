@@ -83,9 +83,17 @@ Parker McLaren or Walker Solari, desk clerks. It is conceivable they trade namet
 
 One of the major entertainment conglomerates.
 
-## CyCom Consolidated Media
+## Cheerful Rodent Empire
 
-The popstar factory. Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
+Everything to separate tweens from money under one corporate roof. Continuity of ownership with any pre-WW3 Earth corporations strictly denied. Ownership of certain pre-WW3 media libraries claimed under rights of salvage, not authorship. Penalties for infringement may include, but not be limited to, significant kinetic enforcement. Smile! It's a Cheerful Rodent day!
+
+Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
+
+## Big Time Sports Leagues
+
+It's time for the Big Time!
+
+OF COURSE you and your pals can play a pickup game of Murderball! The license is conveniently packaged in your kibble subscription. Of course, if you violate the license terms - say by making your own gear - your food will be cancelled. Permanently. So when we reming you to only buy Big Time gear, we're just helping you keep food on the table, like any big brother would! 
 
 ## Tsakai Design
 
