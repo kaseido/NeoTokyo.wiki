@@ -101,17 +101,18 @@ Kamal Sutherland, VP Franchise Management
 
 ### The Rollerball League
 
-the Spire Samurai
+* the Spire Samurai
 
-the Shimizu Shoguns 
+* the Shimizu Shoguns 
 
-the Koto City Commandos 
+* the Koto City Commandos 
 
-the Drift Dolphins 
+* the Drift Dolphins 
 
-the Lavigne Lightning
+* the Lavigne Lightning
 
-the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
+* the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
+ Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion and unofficial "Mayor" of the Outback
 
 ## Tsakai Design
 
