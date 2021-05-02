@@ -99,7 +99,7 @@ OF COURSE you and your pals can play a pickup game of Murderball! The license is
 
 Kamal Sutherland, VP Franchise Management
 
-### Rollerball Teams
+### The Rollerball League
 
 the Spire Samurai
 
