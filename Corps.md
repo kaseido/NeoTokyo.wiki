@@ -102,9 +102,13 @@ Kamal Sutherland, VP Franchise Management
 ### Rollerball Teams
 
 the Spire Samurai
+
 the Shimizu Shoguns 
+
 the Koto City Commandos 
+
 the Drift Dolphins 
+
 the Lavigne Lightning
 
 ## Tsakai Design
