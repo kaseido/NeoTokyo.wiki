@@ -16,7 +16,7 @@ A nice mid-market, touristy restaurant with freakishly ruthless net security.
 
 ### Jexxin’s Exotic Supply and Care
 
-Benzite-run exotic pet store and veterinary clinic. All your exotic needs - except targs. No targs. 
+Benzite-run pet store and veterinary clinic. All your exotic needs - except targs. No targs. 
 
 ### Space Invaders! / Qotmagh's Famous Authentic BBQ
 
