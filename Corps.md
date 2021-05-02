@@ -111,6 +111,8 @@ the Drift Dolphins
 
 the Lavigne Lightning
 
+the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
+
 ## Tsakai Design
 
 Want your fashion licensed for replicators? You go through them. Don't worry, you'll probably still see a few NB in royalties even if you're not a major player. You could probably even count on covering your kibble budget. 
