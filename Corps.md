@@ -112,7 +112,10 @@ Kamal Sutherland, VP Franchise Management
 * the Lavigne Lightning
 
 * the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
- Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion and unofficial "Mayor" of the Outback
+
+Yes, that's the offical team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
+ 
+Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
 
 ## Tsakai Design
 
