@@ -1,0 +1,41 @@
+# Wu Media Global
+
+The major entertainment conglomerate.
+
+## Cheerful Rodent Empire
+
+Everything to separate tweens from money under one corporate roof. Continuity of ownership with any pre-WW3 Earth corporations strictly denied. Ownership of certain pre-WW3 media libraries claimed under rights of salvage, not authorship. Penalties for infringement may include, but not be limited to, significant kinetic enforcement. Smile! It's a Cheerful Rodent day!
+
+Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
+
+## Big Time Sports
+
+It's time for the Big Time!
+
+OF COURSE you and your pals can play a pickup game of Murderball! The license is conveniently packaged in your kibble subscription. Just remember, if you violate the license terms - say by making your own gear - your food will be cancelled. Permanently. So when we remind you to only buy Big Time gear, we're just helping you keep food on the table, like any big brother would! 
+
+### Employees
+
+Kamal Sutherland, VP Franchise Management
+
+### The Rollerball League
+
+* the Spire Samurai
+
+* the Shimizu Shoguns 
+
+* the Koto City Commandos 
+
+* the Drift Dolphins 
+
+* the Lavigne Lightning
+
+* the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
+
+Yes, that's the offical team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
+ 
+Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
+
+## Tsakai Design
+
+Want your fashion licensed for replicators? You go through them. Don't worry, you'll probably still see a few NB in royalties even if you're not a major player. You could probably even count on covering your kibble budget. 
