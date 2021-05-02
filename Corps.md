@@ -95,6 +95,18 @@ It's time for the Big Time!
 
 OF COURSE you and your pals can play a pickup game of Murderball! The license is conveniently packaged in your kibble subscription. Of course, if you violate the license terms - say by making your own gear - your food will be cancelled. Permanently. So when we remind you to only buy Big Time gear, we're just helping you keep food on the table, like any big brother would! 
 
+### Employees
+
+Kamal Sutherland, VP Franchise Management
+
+### Teams
+
+the Spire Samurai
+the Shimizu Shoguns 
+the Koto City Commandos 
+the Drift Dolphins 
+the Lavigne Lightning
+
 ## Tsakai Design
 
 Want your fashion licensed for replicators? You go through them. Don't worry, you'll probably still see a few NB in royalties even if you're not a major player. You could probably even count on covering your kibble budget. 
