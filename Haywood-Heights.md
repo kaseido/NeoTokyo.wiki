@@ -15,7 +15,7 @@ Semi-regular farmers' market run by [Dirty Hippies](https://github.com/kaseido/4
 ## Residents
 ### Allyson Desai
 
-Therapist, formerly with [True Calling Counseling Associates](https://github.com/kaseido/4thInterstellar/wiki/Corps#true-calling-counseling-associates). Hired to deprogram Jade Khansa, but brought on full-time for the Honeycomb Hideout and the Synth Sanctuary. 
+Therapist, formerly with [True Calling Counseling Associates](https://github.com/kaseido/4thInterstellar/wiki/Institutions#true-calling-counseling-associates). Hired to deprogram Jade Khansa, but brought on full-time for the Honeycomb Hideout and the Synth Sanctuary. 
 
 ### [Firebrand](https://github.com/kaseido/4thInterstellar/wiki/Evan-Catlow-(%22Firebrand%22))
 
