@@ -43,6 +43,8 @@ VP, Real Assets Group, [Odaiba Securities](https://github.com/kaseido/4thInterna
 
 Member of the [Princesses](https://github.com/kaseido/4thInterstellar/wiki/Gangs#princesses) posergang. Apparently in the employ of someone at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals) who's presenting themselves as an ally to Paragon. 
 
+## [Thieu Linvaa (Netwatch)](https://github.com/kaseido/4thInterstellar/wiki/Thieu-Linvaa)
+
 ## Tom Nook
 
 CEO of Nook, Inc. and Nookingtons, its financial affiliate. A plush anthro raccoon. Nervous. 
