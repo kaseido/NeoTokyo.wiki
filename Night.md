@@ -16,7 +16,7 @@ Dropped out of [Ishikawa University](https://github.com/kaseido/4thInternational
 Has known Chance through [the Party](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar) since she was 14. Knows Chance crushes on her massively, and is cool with it. Moving into the Honeycomb Hideout at least got Chance off her sofa and into an actual bed, since Night gave her one right off the library. They spend most of their days together on the library level, absolutely texting by Agent even though they're in the same room. 
 
 ### [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) 
-Met Friction two years ago. Goes dancing with Chance and Friction whenever possible. 
+Met Friction two years ago. Goes dancing with Chance and Friction whenever possible. Noting with amusement that Friction's been around a lot since everyone moved into the Hideout. 
 
 
 ## Family
