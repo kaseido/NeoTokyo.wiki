@@ -2,7 +2,7 @@
 
 ![](https://i.pinimg.com/564x/9c/fe/72/9cfe7277d945c0e5b5702d099efeee41.jpg)
 
-Friction is an actual grad-student computer scientist at [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university), in the graduate program in Synthetic Computing ("we can't say AI, but AI"). Her advisor is [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)). Met [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect) there last year when Chance was doing espionage-by-graduate-degree in The Land School. 
+Friction is an actual grad-student computer scientist at [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Universities#shimizu-university), in the doctoral program in Synthetic Computing ("we can't say AI, but AI"). Her advisor is [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22)). Met [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect) there last year when Chance was doing espionage-by-graduate-degree in The Land School. 
 
 She's definitely abandoned her plans for a career in corporate AI design: it's fascinating, but she wants to make the world a better place, and sees her calling as helping people overcome injustice and making the world more beautiful through fashion. Nixietube is trying to talk her into academia, for a steady day job. 
 
