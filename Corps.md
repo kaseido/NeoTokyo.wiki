@@ -25,13 +25,6 @@ Genetic engineering, mostly to support terraforming: designer crops, predators, 
 
 They shipped a bee to their parent corp's HQ: not their problem the shipment got hit in transit. 
 
-## The Horizon Group
-
-Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
-
-### Employees
-
-EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
 
 # The Horizon Group
 
@@ -123,17 +116,3 @@ Generally known as "GrabbyHands."
 ## SuisseMinsheng
 
 Founding-era retail bank, big in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome) and the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid).
-
-# Nook, Inc.
-
-Real estate developers of "The Islands," communities for anthropomorphic-animal synths. 
-
-Financial subsidiary Nookingtons. 
-
-### Employees
-
-CEO Tom Nook
-
-VPs Timmy and Tommy Nook, Isabelle
-
-The Happy Home Academy: including its Heavy Weapons Unit
