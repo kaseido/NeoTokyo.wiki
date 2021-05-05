@@ -28,18 +28,18 @@ Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of ho
 
 HVAC technician, now the team housekeeper. Mother of Jade Khansa and now of Camila Contreras. 
 
-### Mister Snuggles
+## Mister Snuggles
 House doctor for the kittyborg. Dropout from the [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University). cybernetics Masters program, ages ago. Installed Paragons internal catbrain emulator. Currently working with [NeuralNymph](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)) on.... something. 
 
 Works as a warehouse watchman for a local private security firm/gang near University Heights in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-Mega-City-Pyramid).
 
 ## [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith)
 
-### [Shima Tanzo](https://github.com/kaseido/4thInterstellar/wiki/Shima-Tanzo)
+## [Shima Tanzo](https://github.com/kaseido/4thInterstellar/wiki/Shima-Tanzo)
 
 VP, Real Assets Group, [Odaiba Securities](https://github.com/kaseido/4thInternational/wiki/Corps#odaiba-securities). Cooperating with Star to bring down the Rackhams. 
 
-### "Snow"
+## "Snow"
 
 Member of the [Princesses](https://github.com/kaseido/4thInterstellar/wiki/Gangs#princesses) posergang. Apparently in the employ of someone at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals) who's presenting themselves as an ally to Paragon. 
 
