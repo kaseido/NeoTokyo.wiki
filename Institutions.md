@@ -12,23 +12,38 @@
 
 # Other Groups
 
-### [The Dirty Hippies](https://github.com/kaseido/4thInternational/wiki/The-Dirty-Hippies)
+## [The Dirty Hippies](https://github.com/kaseido/4thInternational/wiki/The-Dirty-Hippies)
 
-### [The Feral Feline Benevolent Association of University Heights](https://github.com/kaseido/4thInterstellar/wiki/The-Feral-Feline-Benevolent-Association-of-University-Heights)
+## [The Feral Feline Benevolent Association of University Heights](https://github.com/kaseido/4thInterstellar/wiki/The-Feral-Feline-Benevolent-Association-of-University-Heights)
 
 Apparently the result of a long-running capstone project for the Cybernetics Department at [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University), University Heights hosts a colony of cybernetically-enhanced street cats. 
 
-### The Happy Aura Fan Club (Gorn)
+## The Happy Aura Fan Club (Gorn)
 
 They have monthly meetings in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). And their own Gorn-face Happy Aura licensed emoji. And access to heavy weapons. 
 
 Nazzan (this month's chair), S’kaadass (secretary), K’sasibus (archives and memorabilia), Teezzan, L’zadaas
 
-### [Sapphire Harmony Healing](https://github.com/kaseido/4thInterstellar/wiki/Sapphire-Harmony-Healing)
+## Nook, Inc.
 
-### [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
+Real estate developers of "The Islands," communities for anthropomorphic-animal synths. 
 
-### True Calling Counseling Associates
+Financial subsidiary Nookingtons. 
+
+### Employees
+
+* CEO Tom Nook
+
+* VPs Timmy and Tommy Nook, Isabelle
+
+* The Happy Home Academy: including its Heavy Weapons Unit
+
+
+## [Sapphire Harmony Healing](https://github.com/kaseido/4thInterstellar/wiki/Sapphire-Harmony-Healing)
+
+## [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
+
+## True Calling Counseling Associates
 
 Corporate de/re-programmers. Independent corp, maintains strict neutrality. Has a library of proprietary brainwashing tools for all the zaibatsu. Off-the-books work is _very_ risky for counselors - meaning the reward has to be commensurate. 
 
