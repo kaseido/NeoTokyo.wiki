@@ -20,6 +20,10 @@ Kamal Sutherland, VP Franchise Management
 
 ### The Rollerball League
 
+Generally believed to have been popular on Old Earth in the Eugenics Wars - Third World War era. A pro-sports mainstay on NeoTokyo for generations. 
+
+Teams field 10 players at a time: five strikers, three (motorcycle) drivers, and two catchers, on an oval rollerskating track. The goal is for the catchers to recover a steel ball shot out onto the track, hand it off to a striker, who has to get it into a small basket guarded by the opposing team, with the drivers acting as tugs and blockers. A fairly significant level of violence is encouraged. 
+
 * the Spire Samurai
 
 * the Shimizu Shoguns 
