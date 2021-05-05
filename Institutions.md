@@ -12,3 +12,5 @@
 
 ## [The Dirty Hippies](https://github.com/kaseido/4thInternational/wiki/The-Dirty-Hippies)
 
+## [The Feral Feline Benevolent Association of University Heights](https://github.com/kaseido/4thInterstellar/wiki/The-Feral-Feline-Benevolent-Association-of-University-Heights)
+
