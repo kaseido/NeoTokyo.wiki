@@ -17,6 +17,14 @@ Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s p
 
 Cognitive enhancement development and installation
 
+## Wholesome Nature Inc.
+
+Genetic engineering, mostly to support terraforming: designer crops, predators, fruit-bearing trees, etc. Pretty much in open warfare with Veridian Dynamics. 
+
+[Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s parents worked for them until their untimely and bloody demise. 
+
+They shipped a bee to their parent corp's HQ: not their problem the shipment got hit in transit. 
+
 ## The Horizon Group
 
 Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
@@ -25,13 +33,14 @@ Specialists in legitmate, non-augmented full-body replacements. Did the work for
 
 EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
 
-## Wholesome Nature Inc.
+# The Horizon Group
 
-Genetic engineering, mostly to support terraforming: designer crops, predators, fruit-bearing trees, etc. Pretty much in open warfare with Veridian Dynamics. 
+Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
 
-[Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s parents worked for them until their untimely and bloody demise. 
+### Employees
 
-They shipped a bee to their parent corp's HQ: not their problem the shipment got hit in transit. 
+EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
+
 
 # LTC Defense
 
