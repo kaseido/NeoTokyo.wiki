@@ -24,7 +24,7 @@ Anarchist hangout/makerspace just outside University Heights
 
 ## Residents
 
-Home to the Feral Feline Benevolent Association of University Heights. 
+Home to the [The Feral Feline Benevolent Association of University Heights](https://github.com/kaseido/4thInterstellar/wiki/The-Feral-Feline-Benevolent-Association-of-University-Heights). 
 
 [Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev)
 
