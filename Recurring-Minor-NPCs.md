@@ -31,7 +31,7 @@ House doctor for the kittyborg. Dropout from the [Shimizu University](https://gi
 
 Works as a warehouse watchman for a local private security firm/gang near University Heights in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-Mega-City-Pyramid).
 
-[NeuralNymph](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22))
+## [NeuralNymph](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22))
 
 Manager of the Cybernetics Lab at Shimizu University.  Starscream's Pal. 
 
