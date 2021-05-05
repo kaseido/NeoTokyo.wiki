@@ -1,45 +1,3 @@
-# Lifetech Consolidated
-
-The major corporate owner of hospitals, cybernetics firms, pharmaceutical firms. 
-
-They're missing a bee. 
-
-## Amano Cybernetics GmbH
-
-a major designer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
-
-Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents, Chiara and Harlan.
-
-## [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals)
-
-
-## CranioSys Integrated Services
-
-Cognitive enhancement development and installation
-
-## Wholesome Nature Inc.
-
-Genetic engineering, mostly to support terraforming: designer crops, predators, fruit-bearing trees, etc. Pretty much in open warfare with Veridian Dynamics. 
-
-[Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s parents worked for them until their untimely and bloody demise. 
-
-They shipped a bee to their parent corp's HQ: not their problem the shipment got hit in transit. 
-
-
-# The Horizon Group
-
-Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
-
-### Employees
-
-EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
-
-
-# LTC Defense
-
-Specialists in antipersonnel systems. 
-
-
 # Bondarenko Amalgamated Defense Industries (BADI)
 
 Major producer of weapons systems, from corp defense to heavy assault. Does a lot of off-planet business, but not with the Federation. 
@@ -55,6 +13,15 @@ They own food. Pretty much all the food. And most every non-media replicator IP 
 ## Veridian Dynamics
 
 Ag-supply: pollinator drones, seeds with terminator genes, single-season pesticides: everything to crush the indie farmer and keep corp farms trapped in the system. Working to destroy Wholesome Nature, Inc. before they lose any more market share. 
+
+# The Horizon Group
+
+Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
+
+### Employees
+
+EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
+
 
 # Lavigne Aerospace Group
 
@@ -75,6 +42,56 @@ Operators of the orbital shuttle service to Yamato Station. Two models available
 ### Employees
 
 Parker McLaren or Walker Solari, desk clerks. It is conceivable they trade nametags. Or that there are only two nametags, regardless of staffing. 
+
+# Lifetech Consolidated
+
+The major corporate owner of hospitals, cybernetics firms, pharmaceutical firms. 
+
+They're missing a bee. 
+
+## Amano Cybernetics GmbH
+
+a major designer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
+
+Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents, Chiara and Harlan.
+
+## [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals)
+
+## CranioSys Integrated Services
+
+Cognitive enhancement development and installation
+
+## Wholesome Nature Inc.
+
+Genetic engineering, mostly to support terraforming: designer crops, predators, fruit-bearing trees, etc. Pretty much in open warfare with Veridian Dynamics. 
+
+[Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s parents worked for them until their untimely and bloody demise. 
+
+They shipped a bee to their parent corp's HQ: not their problem the shipment got hit in transit. 
+
+# LTC Defense
+
+Specialists in antipersonnel systems. 
+
+
+# NongHyup Financial Group
+
+## Odaiba Securities
+
+A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
+
+Employees
+
+[Shima Tanzo](https://github.com/kaseido/4thInternational/wiki/Shima-Tanzo), VP Real Assets Group
+
+## Loving Hands Insurance
+
+Generally known as "GrabbyHands."
+
+## SuisseMinsheng
+
+Founding-era retail bank, big in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome) and the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid).
+
 
 # [Wu Media Global](https://github.com/kaseido/4thInterstellar/wiki/Wu-Media-Global)
 
@@ -97,22 +114,3 @@ A heavy mercenary company, specializing in hard targets and demolition - at leas
 ## TreeHouse
 
 Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology).
-
-
-# NongHyup Financial Group
-
-## Odaiba Securities
-
-A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
-
-Employees
-
-[Shima Tanzo](https://github.com/kaseido/4thInternational/wiki/Shima-Tanzo), VP Real Assets Group
-
-## Loving Hands Insurance
-
-Generally known as "GrabbyHands."
-
-## SuisseMinsheng
-
-Founding-era retail bank, big in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome) and the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid).
