@@ -8,8 +8,6 @@
 
 [Gangs](https://github.com/kaseido/4thInternational/wiki/Gangs)
 
-[Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies)
-
 [Aliens](https://github.com/kaseido/4thInternational/wiki/Aliens)
 
 [Pop Culture](https://github.com/kaseido/4thInternational/wiki/Pop-Culture)
