@@ -30,7 +30,8 @@ Fashion model, client recruiter, AI researcher, 4I
 
 ### [Shift](https://github.com/kaseido/4thInternational/wiki/Shift)
 
-Holonovela writer/director, volunteer social worker, 4I
+Holonovela writer/director, holographic event designer. 
+
 
 ### Mango
 
