@@ -39,8 +39,6 @@ NeoTokyo is 4057 Wei Xiu IV, orbiting at 1.92 AU. Its year is 1.9 times that of 
 
 **NeoBucks** are convertible into latinum for offplanet trade, but the exchange rate isn’t great: NeoBucks aren’t Monopoly money, but they’re derived from planetary economic activity, which means in practice that they’re worth whatever the NeoTokyo Branch of the Bank of Ferenginar feels like buying them for today (and what do they do with the NeoBucks they buy, you ask? Nobody really knows how much of the planetary economy is actually controlled by Ferengi interests). 
 
-OOC’ly, NeoBucks are Eurobucks for pricing per the Cyberpunk Red manual.
-
 ## Galactic Politics
 
 If NeoTokyo had a constitution, it would read in full: None Of That Crap Is Any Business of Ours. 
@@ -60,15 +58,11 @@ There’s a decaying maglev train network covering much of the planet: it’s ru
 
 ## Tech
 
-Pretty much anything in the Cyberpunk RED manual works, with the addition of legitimate stun-phasers and expensive black market Federation and Klingon military gear, much of it ancient surplus. 
-
 **Replicator** tech is available. This will have some effect on prices: open-source designs for food, clothing, and simple objects can be obtained more cheaply than in the manual, but otherwise prices still apply, as you’re mostly paying for the IP, more than manufacturing and shipping, anyway.
 
-There’ll be a short supplement of additions and replicator-derived price changes.
+Netwatch kills-on-detection any AI beginning to bootstrap itself to Singularity: they may be trans humanists, but they’ll prevent post human emergence – legend has it, even with a planetary self-destruct of last resort.
 
-**AI** exists per the Cyberpunk Red manual, except Netwatch kills-on-detection any AI beginning to bootstrap itself to Singularity: they may be trans humanists, but they’ll prevent post human emergence – legend has it, even with a planetary self-destruct of last resort.
-Generally, NeoTokyo tech forked from Federation tech at the invention of warp drive, following an arc much more like that of prewar Humanity – and thus more familiar to us than the Federation’s more centralized and low-innovation tech base.
-Fashion, art, and design – and bodies as fashion, art, and design – may factor heavily.
+Generally, NeoTokyo tech forked from Federation tech at the invention of warp drive, following an arc much more like that of prewar Humanity.
 
 ## [Aliens](https://github.com/kaseido/4thInterstellar/wiki/Aliens)
 
