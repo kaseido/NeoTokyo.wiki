@@ -70,6 +70,8 @@ There’ll be a short supplement of additions and replicator-derived price chang
 Generally, NeoTokyo tech forked from Federation tech at the invention of warp drive, following an arc much more like that of prewar Humanity – and thus more familiar to us than the Federation’s more centralized and low-innovation tech base.
 Fashion, art, and design – and bodies as fashion, art, and design – may factor heavily.
 
+## [Aliens](https://github.com/kaseido/4thInterstellar/wiki/Aliens)
+
 ## Food
 
 ### Agriculture
