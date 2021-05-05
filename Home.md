@@ -4,9 +4,9 @@
 
 [Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
 
-[Corps](https://github.com/kaseido/4thInternational/wiki/Corps)
+* [Corps](https://github.com/kaseido/4thInternational/wiki/Corps)
 
-[Gangs](https://github.com/kaseido/4thInternational/wiki/Gangs)
+* [Gangs](https://github.com/kaseido/4thInternational/wiki/Gangs)
 
 [Pop Culture](https://github.com/kaseido/4thInternational/wiki/Pop-Culture)
 
