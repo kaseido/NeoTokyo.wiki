@@ -45,11 +45,6 @@ Member of the [Princesses](https://github.com/kaseido/4thInterstellar/wiki/Gangs
 
 ## [Thieu Linvaa (Netwatch)](https://github.com/kaseido/4thInterstellar/wiki/Thieu-Linvaa)
 
-## Tom Nook
-
-CEO of Nook, Inc. and Nookingtons, its financial affiliate. A plush anthro raccoon. Nervous. 
-
-## [Zhessa](https://github.com/kaseido/4thInternational/wiki/Zhessa)
 
 # Deceased
 
