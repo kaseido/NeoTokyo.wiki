@@ -16,7 +16,7 @@ The Gorn fucking love NeoTokyo. Nobody’s sure why. Tour buses are a common sig
 
 ## Klingons
 
-Shore leave on a planet full of heavily armed Humans, and the Federation doesn’t care if you fight them? PARTY TIME! Also, they dig a lot of the music. And the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved) Rollerball games pack 'em in. Recently, though, there's been a lot of friction over the whole Klingon Blood Fleas outbreak, and that's got the potential to be seriously ugly. 
+Shore leave on a planet full of heavily armed Humans, and the Federation doesn’t care if you fight them? PARTY TIME! Also, they dig a lot of the music. And the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved) [Rollerball](https://github.com/kaseido/4thInterstellar/wiki/Wu-Media-Global#the-rollerball-league) games pack 'em in. Recently, though, there's been a lot of friction over the whole Klingon Blood Fleas outbreak, and that's got the potential to be seriously ugly. 
 
 
 ## Orions
@@ -29,4 +29,4 @@ A fair number in, and dealing with, biotech and biomedical firms in particular.
 
 ## Vulcans
 
-Quite a few in [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch), who’ve been here for generations. Of course they’re spying for the Federation. 
+Quite a few in [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch), who’ve been here for generations. Generally believed to be spying for the Federation. Lots of people with a bit of Vulcan ancestry around, however. 
