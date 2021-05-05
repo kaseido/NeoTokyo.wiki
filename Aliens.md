@@ -1,16 +1,22 @@
 # Aliens
 
+## Ferengi
+
+You don't see the high rollers. Anybody who thinks about it thoroughly enough will realize that the Bank of Ferenginar has a lock on NeoTokyo's galactic finance, and through that a huge influence on the planetary monetary supply. Nobody really knows what the Bank is doing with all those NeoBucks, but presumably they own a lot more of the corporate commanding heights than anyone admits to.
+
+The small-timers? They're around, mostly on [Yamato Station](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station), [Odaiba](https://github.com/kaseido/4thInterstellar/wiki/Odaiba), and [Old Dome](https://github.com/kaseido/4thInterstellar/wiki/Old-Dome) - the best places to separate newcomers from their liquid assets. 
+
 ## Orions
 
-there are ultra-high-end nightclubs run by Orions, and some at resorts catering to CEOs. They are, of course, spies for the Syndicate, and/or Syndicate Fixers. 
+There are ultra-high-end nightclubs run by Orions, and some at resorts catering to CEOs. They are, of course, spies for the Syndicate, and/or Syndicate Fixers. 
 
 ## Vulcans
 
-quite a few in [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch), who’ve been here for generations. Of course they’re spying for the Federation. 
+Quite a few in [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch), who’ve been here for generations. Of course they’re spying for the Federation. 
 
 ## Trill and Denobulans
 
-a fair number in, and dealing with, biotech and biomedical firms in particular.
+A fair number in, and dealing with, biotech and biomedical firms in particular.
 
 ## Betazoids
 
@@ -18,7 +24,7 @@ Do-gooder social workers and counselors. Some CEOs and Board members employ Beta
 
 ## Klingons
 
-Shore leave on a planet full of heavily armed Humans, and the Federation doesn’t care if you fight them? PARTY TIME! Also, they dig a lot of the music. 
+Shore leave on a planet full of heavily armed Humans, and the Federation doesn’t care if you fight them? PARTY TIME! Also, they dig a lot of the music. And the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved) Rollerball games pack 'em in. Recently, though, there's been a lot of friction over the whole Klingon Blood Fleas outbreak, and that's got the potential to be seriously ugly. 
 
 ## Gorn
 
