@@ -10,8 +10,6 @@
 
 [Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies)
 
-[Allies](https://github.com/kaseido/4thInternational/wiki/Allies)
-
 [Aliens](https://github.com/kaseido/4thInternational/wiki/Aliens)
 
 [Pop Culture](https://github.com/kaseido/4thInternational/wiki/Pop-Culture)
