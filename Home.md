@@ -8,9 +8,9 @@
 
 * [Gangs](https://github.com/kaseido/4thInternational/wiki/Gangs)
 
-[Pop Culture](https://github.com/kaseido/4thInternational/wiki/Pop-Culture)
-
 [General Background](https://github.com/kaseido/4thInternational/wiki/General-Background)
+
+* [Pop Culture](https://github.com/kaseido/4thInternational/wiki/Pop-Culture)
 
 [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
 
