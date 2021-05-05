@@ -16,7 +16,7 @@ Daughter of a Sekushina Meido! employee framed for the team's burglary of Harb B
 
 ## Isabelle
 
-VP of Resident Services for Nook, Inc. A plush anthro shih tzu. Client. 
+VP of Resident Services for Nook, Inc. A plush anthro shih tzu. Another satisfied client. 
 
 ## Jade Khansa
 
