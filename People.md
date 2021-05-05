@@ -39,4 +39,4 @@ Kittyborg, in charge of a litter of augmented kittens and another litter of augm
 
 ## [Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies#personal)
 
-## [Minor NPCs](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs)
+## [Recurring Minor NPCs](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs)
