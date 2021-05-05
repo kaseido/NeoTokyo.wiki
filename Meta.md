@@ -12,6 +12,12 @@
 
 5. [Medtech roll rule]
 
+## Random Bits
+
+* OOC’ly, NeoBucks are Eurobucks for pricing per the Cyberpunk Red manual.
+
+* Pretty much any tech in the Cyberpunk RED manual works, with the addition of legitimate stun-phasers and expensive black market Federation and Klingon military gear, much of it ancient surplus. 
+
 ## Resources
 
 [Cyberpunk Name Generator: ethnic, corps, screennames](https://donjon.bin.sh/scifi/name/#type=cp;cp=modern_female)
