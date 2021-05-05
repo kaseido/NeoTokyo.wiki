@@ -10,7 +10,7 @@
 
 ## [The Fourth Interstellar](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar)
 
-## Other Groups
+# Other Groups
 
 ### [The Dirty Hippies](https://github.com/kaseido/4thInternational/wiki/The-Dirty-Hippies)
 
