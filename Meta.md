@@ -12,6 +12,8 @@
 
 5. [Medtech roll rule]
 
+6. Drug: "Impact." Identifiable on DV12 Med+Pharm check. If resist torture/drugs roll at DV15 is failed, anyone rolling Persuasion against the character gains +10, for one hour, after which roll Endurance DV 18 to stay awake for the next 8 hours. If the Endurance check is passed, the user will smell eggplant for 8 hours instead. 
+
 ## Random Bits
 
 * OOC’ly, NeoBucks are Eurobucks for pricing per the Cyberpunk Red manual.
@@ -25,6 +27,10 @@
 [Cyberpunk Nickname Generator](https://www.fantasynamegenerators.com/cyberpunk-names.php)
 
 [John's Cyberpunk Pinboard](https://www.pinterest.com/darth_academicus/cyberpunk/)
+
+[The Big Book of Drugs for Cyberpunk 2020](https://www.cyberpunk2020.de/the-big-book-of-drugs-for-cyberpunk-2020/)
+
+[Ocelot's Drug Generation Rules For Cyberpunk 2020](https://www.cyberpunk2020.de/2007/10/16/drug-lab-101-ocelots-drug-generation-rule-for-cyberpunk-2020/)
 
 ## Roleplaying Cyberpsychosis
  
