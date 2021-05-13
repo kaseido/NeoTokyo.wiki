@@ -16,7 +16,7 @@
 
 The Swarm (B.B.B.B. -> 4Bs -> The Swarm) is the primary general-services contracting board for the greater Old Dome/Spire/Koto City area. About a hundred years ago it was just a bounty board, but then somebody took out a bounty on all the toilets in their building, and the rest was history. 
 
-Somewhere between hacker-friendly and hacker-resigned: they've decided to make getting hacked into a business sideline by owning the internet cafe next door, Le Phreak, C'est Chic, on the thought that if you give your hackers a good snacking experience, they're less likely to trash your system. 
+Somewhere between hacker-friendly and hacker-resigned: they've decided to make getting hacked into a business sideline by owning the internet cafe next door, [Le Phreak, C'est Chic](https://github.com/kaseido/4thInterstellar/wiki/Culture-&-Entertainment#le-phreak-cest-chic), on the thought that if you give your hackers a good snacking experience, they're less likely to trash your system. 
 
 ## [The Dirty Hippies](https://github.com/kaseido/4thInternational/wiki/The-Dirty-Hippies)
 
