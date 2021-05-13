@@ -50,7 +50,7 @@ Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wi
 
 ## Le Phreak, C'est Chic 
 
-Internet cafe adjacent to The Swarm corporate headquarters. Pastries are complimentary, but the coffee is pricey and very good. There's a leaderboard in the cafe for fastest hack and weirdest transaction you found. The second is decided by monthly vote. The prize is a children’s karate trophy with googly eyes glued on. 
+Internet cafe adjacent to [The Swarm](https://github.com/kaseido/4thInterstellar/wiki/Institutions#big-brunos-bounty-board-the-swarm) corporate headquarters. Pastries are complimentary, but the coffee is pricey and very good. There's a leaderboard in the cafe for fastest hack and weirdest transaction you found. The second is decided by monthly vote. The prize is a children’s karate trophy with googly eyes glued on. 
 
 
 ## The Unicorn and Serpent 
