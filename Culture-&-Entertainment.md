@@ -65,66 +65,66 @@ Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher 
 
 ## [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
 
-## Bands
-### [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
+# Bands
+## [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
 
-### [Monsters of Malice](https://github.com/kaseido/4thInternational/wiki/Monsters-of-Malice)
+## [Monsters of Malice](https://github.com/kaseido/4thInternational/wiki/Monsters-of-Malice)
 
-### [Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
+## [Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
 
-### [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
+## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
 
-### The Merry Stripes
+## The Merry Stripes
 
-### Cannibal Essence
+## Cannibal Essence
 
-### Asylum of Sin
+## Asylum of Sin
 			
 regulars at [Crimson](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-crimson)
 
-### Format of Progress	
+## Format of Progress	
 	
 Fashwave
 
-### Solid Aurora
+## Solid Aurora
 
-### Ironbound	
+## Ironbound	
 		
 [Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
 
-### Comedy of Slaughter		
+## Comedy of Slaughter		
 [Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
 
-### Inception of Jade
+## Inception of Jade
 
-### Caged Droids	
+## Caged Droids	
 		
 fetish chrome jobs, regulars at [Crimson](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-crimson)
 
-### Elaborate Shame
+## Elaborate Shame
 
-### Flux Artillery			
+## Flux Artillery			
 
 [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
 
-### Mighty Echo
+## Mighty Echo
 
-### Honey Trance
+## Honey Trance
 
-### Lunar Shakedown
+## Lunar Shakedown
 
-### Sisterhood of Infinity
+## Sisterhood of Infinity
 
 Dark Enlightenment, all male
 
-### The Rococo Basilisks	
+## The Rococo Basilisks	
 
 Singularitarian art-rock full-body-mods, war on [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch)
 
-## Tracks
+# Tracks
 Sphinx, Nostalgia, Euphoric Rogues, Mind Glitter, Turmoil, Dynamite Royale, Idle Crows, Oblivion, Deceit, Ritual of Comfort, Nuclear Storm, Fragment of Heaven, Enemies of Boogie, Explosive Glamour, Parade of Solitude, Temple of Torment, Typical Nation, Fire Tonight, Pride of Refusal, Basement Creatures, Cane Rack, Dance of Perfection, Magnets, Exchange of Fire, Hard Broadcast, Decoy
 
-## Fashion
+# Fashion
 
 The [Old Thirties](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar#the-old-thirties) tend to classic space-prole: worn jumpsuits and heavy boots. 
 
