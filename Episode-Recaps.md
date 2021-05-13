@@ -1,3 +1,5 @@
+[Episode Twelve: The Hardball Job, Part 2](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twelve:-The-Hardball-Job,-Part-2)
+
 [Episode Twelve: The Hardball Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twelve:-The-Hardball-Job,-Part-One)
 
 [Episode Eleven: The Flying Fish Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-Eleven:-The-Flying-Fish-Job)
