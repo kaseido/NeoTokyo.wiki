@@ -12,7 +12,7 @@
 
 [General Background](https://github.com/kaseido/4thInternational/wiki/General-Background)
 
-* [Pop Culture](https://github.com/kaseido/4thInternational/wiki/Pop-Culture)
+* [Culture & Entertainment](https://github.com/kaseido/4thInterstellar/wiki/Culture-&-Entertainment)
 
 [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
 
