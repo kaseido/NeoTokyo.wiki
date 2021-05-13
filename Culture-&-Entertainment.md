@@ -48,6 +48,10 @@ No longer has a striking Vulcan/Human nonbinary on staff.
 
 Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. [Night](https://github.com/kaseido/4thInternational/wiki/Night) sometimes rents the back rooms for secure meetings. 
 
+## Le Phreak, C'est Chic 
+
+Internet cafe adjacent to The Swarm corporate headquarters. Pastries are complimentary, but the coffee is pricey and very good. There's a leaderboard in the cafe for fastest hack and weirdest transaction you found. The second is decided by monthly vote. The prize is a children’s karate trophy with googly eyes glued on. 
+
 
 ## The Unicorn and Serpent 
 
