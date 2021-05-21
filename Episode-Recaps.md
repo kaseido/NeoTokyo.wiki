@@ -1,3 +1,5 @@
+[Episode Twelve: The Hardball Job, Part 3](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twelve:-The-Hardball-Job,-Part-3)
+
 [Episode Twelve: The Hardball Job, Part 2](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twelve:-The-Hardball-Job,-Part-2)
 
 [Episode Twelve: The Hardball Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twelve:-The-Hardball-Job,-Part-One)
