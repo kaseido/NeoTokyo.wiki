@@ -14,7 +14,7 @@ The corporate vehicle for the Church planetary leadership.
 
 ### Vicar-General Asenath
 
-First to declare allegiance to her new goddess. Militant. 
+First to declare allegiance to her new goddess. Militant. Cyber-psycho is such a prejudicial term - and besides, her sanity is a sacrifice to the Outer Gods. Respect that. 
 
 ### Archpriest Armitage
 
@@ -22,7 +22,7 @@ The Church Face. Likes them young.
 
 ### Deacon Hepzibah
 
-Great chanting voice. 
+Great chanting voice. Might be the brains of the local franchise?
 
 ### Archimandrite Ambrosio
 
@@ -41,6 +41,8 @@ Creepy, even by Cthulhu-cultist standards.
 Too good for Russian tentacles. 
 
 ### Ezra Dewitt
+
+Muscle. 
 
 ### Jade Khansa
 
