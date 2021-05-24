@@ -20,7 +20,7 @@ Specialists in legitmate, non-augmented full-body replacements. Did the work for
 
 ### Employees
 
-EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
+* EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
 
 
 # Lavigne Aerospace Group
@@ -33,7 +33,7 @@ An aerospace subsidiary of Lavigne Aerospace Group, based on the [Myatna-Nyseth 
 
 ### Employees
 
-[Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents.
+* [Chance](https://github.com/kaseido/4thInternational/wiki/Chance-Aspect)'s parents: Chiara and Harlan Catlow
 
 ## Sata Aviation
 
@@ -73,6 +73,22 @@ They shipped a bee to their parent corp's HQ: not their problem the shipment got
 
 Specialists in antipersonnel systems. 
 
+# Nguyen Acquisitions
+
+### Employees
+
+* CEO Tiffany Nguyen
+Young, ruthless, intense powerhouse
+
+* Executive Assistant Mina Nerova
+Young dragon-lady in training. Threshold guardian
+
+* Kenneth Allegre
+Owner's rep to the Spire Samurai. Loves his job. 
+
+* Fujo Romi
+Miss Nguyen's bodyguard. 
+
 
 # NongHyup Financial Group
 
@@ -80,9 +96,9 @@ Specialists in antipersonnel systems.
 
 A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
 
-Employees
+### Employees
 
-[Shima Tanzo](https://github.com/kaseido/4thInternational/wiki/Shima-Tanzo), VP Real Assets Group
+* [Shima Tanzo](https://github.com/kaseido/4thInternational/wiki/Shima-Tanzo), VP Real Assets Group
 
 ## Loving Hands Insurance
 
