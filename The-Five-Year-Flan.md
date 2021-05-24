@@ -13,6 +13,10 @@ She does not approve of you. No, not at all. Night, she has to be civil to, beca
 
 ### Sandria Semochai
 
+Morning shift croissant specialist. Usually yawning. 
+
 ### Ximena Sidorovna
+
+Breadista, store closer. 
 
 Most evenings, she brings a box of pastries over to [Electric Sheeple](https://github.com/kaseido/4thInterstellar/wiki/The-Synth-Sanctuary--Electric-Sheeple). Suspected of a crush on [xxxScarlettxxx](https://github.com/kaseido/4thInterstellar/blob/main/xxxScarlettxxx.jpeg) 
