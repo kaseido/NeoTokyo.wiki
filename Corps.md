@@ -75,6 +75,8 @@ Specialists in antipersonnel systems.
 
 # Nguyen Acquisitions
 
+Venture capital firm, meteorically successful.
+
 ### Employees
 
 * CEO Tiffany Nguyen
