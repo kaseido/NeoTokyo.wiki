@@ -18,6 +18,10 @@ The Swarm (B.B.B.B. -> 4Bs -> The Swarm) is the primary general-services contrac
 
 Somewhere between hacker-friendly and hacker-resigned: they've decided to make getting hacked into a business sideline by owning the internet cafe next door, [Le Phreak, C'est Chic](https://github.com/kaseido/4thInterstellar/wiki/Culture-&-Entertainment#le-phreak-cest-chic), on the thought that if you give your hackers a good snacking experience, they're less likely to trash your system. 
 
+## Crazy Yoshi's World Of Bargains
+
+Superstore on Level 8 of Old Dome. Crazy Yoshi also has the contract to auction goods seized in asset forfeiture: "goods" including "indenture contracts." "Slave" is such a dirty word. 
+
 ## [The Dirty Hippies](https://github.com/kaseido/4thInternational/wiki/The-Dirty-Hippies)
 
 ## [The Feral Feline Benevolent Association of University Heights](https://github.com/kaseido/4thInterstellar/wiki/The-Feral-Feline-Benevolent-Association-of-University-Heights)
