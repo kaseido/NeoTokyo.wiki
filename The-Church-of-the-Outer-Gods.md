@@ -50,6 +50,6 @@ Rescued from a fate worse than - well, probably was - death. Worships Starscream
 
 A synthesized avatar? Representing the planetary leadership. 
 
-### Lavinia From Accounting
+### Lavinia From Accounting (Lavinia Gaspare-Salvatore)
 
 You're 12% behind on your quarterly recruitment targets!
