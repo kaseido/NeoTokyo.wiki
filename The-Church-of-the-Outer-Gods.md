@@ -3,7 +3,7 @@
 
 ### Level Seven Operations, Inc. 
 
-The corporate vehicle for the Church in Old Dome/Koto City. Asenath, Armitage, Ambrosio, and Tempest own 48% of the stock. 
+The corporate vehicle for the Church in Old Dome/Koto City. Starscream now owns 48% of the stock. 
 
 ### Arkham Consolidated Holdings, LLC
 
