@@ -17,6 +17,10 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 ### [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22))
 [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s advisor. 
 
+### Astrid Madigan ("Sister Chromatid")
+
+Biochemist specializing in synth/flesh neurochemical interfaces. NeuralNymph poached her from Singularity University in Koto City. Full-on Singularitarian, but not one of the preachy ones. A graduate of the Cybernetics Lab and veteran of the kittyborg capstone. Knows Friction from the clubs and Chance from arguing on net forums.
+
 ### [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)) ("NeuralNymph")
 Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
 
