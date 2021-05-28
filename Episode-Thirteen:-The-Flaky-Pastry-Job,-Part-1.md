@@ -7,10 +7,15 @@ Vir gets a digital dump and sets up a date later to go over the stuff with Hepzi
 Star sets up a meeting with Kiselyov later this week (after she gets to cram). He knows she’s a diva popstar, even if she is a con man, so didn’t expect an immediate interview. She starts planning her outfit: she’ll work subtle embroidery into her sleeves. Eely can be there at the meeting, that’s fine, but no, Paragon, we’re not going to hang tentacles everywhere. Have you been missing your therapy sessions again? Turns out yes: Paragon’s got a calendar filter to make them go away. 
 
 Kamal Sutherland passes on to Star all that he’s found out about his sisters in fifteen years. It isn’t much, but: 
+
 •	3 younger sisters: Aditi, Nisha, Sadia. 15 years ago he was 13, they were 11, 9, and 3. 
+
 •	Parents Chandra and Malcolm were both VP-level at Wu Media, the parent company, in acquisitions. He was supposed to be babysitting, but fucked off to get high with his friends. Came home to find them gone, and word that his parents had been killed in an attack on corporate HQ by MilCom. 
+
 •	Official word was that the retaliation was total, and nothing more was ever said by anybody. He’s talked to a lot of the mercs, and nobody’s ever credibly mentioned involved with hostages or prisoners. 
+
 •	Unsubstantiated rumors that they were held at a black site prison in the Outback, but never anything specific
+
 •	Nguyen said she had a roster taken after an attempted breakout a couple years after the fall of MilCom. 
 
 Paragon doesn’t think a sports executive is all that great at netrunning, so she’d like to do her own searches. And she thinks he’s an idiot, which Star is adamant about: that was the dumbest blackmail deal ever. 
@@ -34,15 +39,25 @@ Paragon takes a break from database searches to pick up the bakery question. She
 
 The bakery’s net security is… bakery-level security. Weirdly, it kicks Paragon’s ass, and there’s a long, brutal net-fight against NB150 worth of defenses. At least nobody was around to see that! She returns to her lair and goes through the files, which are extensive and meticulous: apparently Filova is as hardcore about her paperwork as she is about her customers. Paragon learns: 
 •	The Flan bakes on site from real ingredients. 
+
 •	Sandria Semochai opens, and bakes croissants, muffins, and pastries. 
+
 •	Annamaria Filova comes in to work counter in the morning, then rotates with Sandria, as she does patisserie. 
+
 •	Ximena Sidorovna comes in to work counter at lunch, then bakes breads, cakes, and pies. She closes. 
+
 •	They produce about 1000 kilos of baked goods a week. A lot of that is cakes, which don’t seem to sell much at all ((but are heavy)). 
+
 •	They seem to be selling about 10% of that (8-17% spread), at prices that are on the high side for the area, but considerably less than, say, Café Hoàn Kiếm in The Spire. They sell mostly breads, with a fair amount of breakfast stuff: croissants, muffins, etc. Hardly any of the signature cakes in their displays.
+
 •	Not everything they buy is from ConBrands Wholesale! You’d expect a bit of local black-market sourcing, especially for berries, etc., that can be grown under arcology sunlight and camouflaged relatively easily. But! 
+
 •	They seem to be getting *real fucking wheat flour* from an independent source. Like, from wheat. Not replicated, and not the NeoGrain™ grown on terraformed farms. This is earth-shattering. You might want to consult with the Dirty Hippies. 
+
 •	Their contract for the flour is with Arkham Consolidated Holdings, LLC – the parent company of Level Seven Operations, Inc., of which Starscream is the minority shareholder. 
+
 •	The contract provides them with flour and working capital if and only if they produce a minimum of 1000 kilos of baked goods per week. Contract signed by Lavinia Gaspare-Salvatore. 
+
 •	Every other day there’s a closing-time pickup of everything left – except the box that Ximena brings to the Electric Sheeple. 
 
 It’s the middle of the night, but Paragon wakes up the team, informing Star of the wheat-smuggling: “They’re supplying something to the bakery. They say it’s actual wheat flour from plants!”
