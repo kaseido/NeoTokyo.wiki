@@ -1,4 +1,4 @@
-[Episode Thirteen: The Flaky Pastry Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-Thirteen:-The-Flaky-Pastry-Job,-Part-1)
+[Episode Thirteen: The Flaky Pastry Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-Thirteen:-The-Flaky-Pastry-Job,-Part-1)
 
 [Episode Twelve: The Hardball Job, Part 3](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twelve:-The-Hardball-Job,-Part-3)
 
