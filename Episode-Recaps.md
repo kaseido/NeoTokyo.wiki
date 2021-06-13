@@ -1,3 +1,5 @@
+[Episode Fourteen: Hitting The Fan(s)](https://github.com/kaseido/4thInterstellar/wiki/Episode-Fourteen:-Hitting-The-Fan(s))
+
 [Episode Thirteen: The Flaky Pastry Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-Thirteen:-The-Flaky-Pastry-Job)
 
 [Episode Twelve: The Hardball Job, Part 3](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twelve:-The-Hardball-Job,-Part-3)
