@@ -14,7 +14,7 @@ Carbide did a solid for a member (Glory) on the Metro, who offered up contact in
 
 ## The Napalm Freaks
 
-Boostergang. Their fixer is Agent Orange, who's worked with Night. The gang owes the 4I NB185,000 worth of favors for the M984A HEMTT Heavy Truck Night gave them after the Vial Job. That's a lot of favors. 
+Boostergang. Their fixer is Agent Orange, who's worked with Night. The gang owed the 4I NB185,000 worth of favors for the M984A HEMTT Heavy Truck Night gave them after the Vial Job. Pretty much even after kamikaze-ing it into a ConBrands APC at Haywood Heights. 
 
 ## Night Witches (Nochny Vedni)
 
