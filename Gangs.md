@@ -4,7 +4,7 @@
 
 ## Princesses
 
-"Snow" is apparently in the employ of someone at BSP presenting themselves as an ally to Paragon. 
+"Snow" is apparently in the employ of someone at BSP presenting themselves as an ally to Paragon. Apparently they've got "Mandalorian" combat kit - a lot heavier than the usual street gang knives and cheap SMGs. Interesting. 
 
 ## The Street Queens
 
@@ -23,6 +23,11 @@ Russian antifa strike groups, all female
 Tsveta Vecherniy, Old Dome Fixer
 
 Mina Sinchaloy, sniper
+
+## Blue 12
+A "gang" that's basically a plausibly-deniable corporate-enforcer squad. Usually do kneecaps, collections, and minor arson. Not who you want in a standup fight. 
+
+Suntory Mace, "Fixer" - or corp stooge, since his contracts basically come to him. Non-combatant. 
 
 ## Fashies
 * > [Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
