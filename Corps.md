@@ -121,9 +121,7 @@ Founding-era retail bank, big in [Old Dome](https://github.com/kaseido/4thIntern
 
 A major player in the service industry, from personal stylists to mercenary companies. 
 
-## Sekushīna Meido!
-
-High-end concierge, receptionist, and maid services.
+## [Sekushīna Meido!](https://github.com/kaseido/4thInterstellar/wiki/Sekush%C4%ABna-Meido!)
 
 ## TFS Specialized Defense 
 
