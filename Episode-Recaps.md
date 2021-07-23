@@ -1,3 +1,5 @@
+[Episode Seventeen: The Battle of Tentacle Temple](https://github.com/kaseido/4thInterstellar/wiki/Episode-Seventeen:-The-Battle-of-Tentacle-Temple)
+
 [Episode Sixteen: Raptured](https://github.com/kaseido/4thInterstellar/wiki/Episode-Sixteen:-Raptured)
 
 [Episode Fifteen: The Fans Hit Back](https://github.com/kaseido/4thInterstellar/wiki/Episode-Fifteen:-The-Fans-Hit-Back)
