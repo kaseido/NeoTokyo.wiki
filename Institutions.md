@@ -26,8 +26,6 @@ Superstore on Level 8 of Old Dome. Crazy Yoshi also has the contract to auction 
 
 ## [The Feral Feline Benevolent Association of University Heights](https://github.com/kaseido/4thInterstellar/wiki/The-Feral-Feline-Benevolent-Association-of-University-Heights)
 
-Apparently the result of a long-running capstone project for the Cybernetics Department at [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University), University Heights hosts a colony of cybernetically-enhanced street cats. 
-
 ## [The Happy Aura Fan Club (Gorn)](https://github.com/kaseido/4thInterstellar/wiki/The-Happy-Aura-Fan-Club-(Gorn))
 
 ## Nook, Inc.
