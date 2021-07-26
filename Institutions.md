@@ -28,11 +28,9 @@ Superstore on Level 8 of Old Dome. Crazy Yoshi also has the contract to auction 
 
 Apparently the result of a long-running capstone project for the Cybernetics Department at [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University), University Heights hosts a colony of cybernetically-enhanced street cats. 
 
-## The Happy Aura Fan Club (Gorn)
+## [The Happy Aura Fan Club (Gorn)](Pitched as the baby sister of the group, tooth-rottingly sweet public persona. Behind the scenes, absolutely felt passed over for the lead, was not quiet about it. Would definitely have been a suspect in the assassination attempt had not her entire head splattered and then seared itself onto the ceiling of the limo.)
 
-They have monthly meetings in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). And their own Gorn-face Happy Aura licensed emoji. And access to heavy weapons. 
 
-Nazzan (this month's chair), S’kaadass (secretary), K’sasibus (archives and memorabilia), Teezzan, L’zadaas
 
 ## Nook, Inc.
 
