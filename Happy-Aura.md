@@ -12,6 +12,7 @@ Later [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream)
 
 ## Moongleam Fawn
 
+## [The Happy Aura Fan Club (Gorn)](https://github.com/kaseido/4thInterstellar/wiki/The-Happy-Aura-Fan-Club-(Gorn))
 Pitched as the baby sister of the group, tooth-rottingly sweet public persona. Behind the scenes, absolutely felt passed over for the lead, was not quiet about it. Would definitely have been a suspect in the assassination attempt had not her entire head splattered and then seared itself onto the ceiling of the limo.
 
 ## Cinnamon Twirl
