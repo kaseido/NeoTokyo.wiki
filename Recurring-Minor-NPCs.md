@@ -1,7 +1,3 @@
-## Camila Contreras
-
-Daughter of a Sekushina Meido! employee framed for the team's burglary of Harb Bai's house. Scheduled to be sold at asset forfeiture, rescued and given to Mica Khansa to raise. 
-
 ## [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
 
 ## [Ebit](https://github.com/kaseido/4thInternational/wiki/Ebit)
@@ -16,15 +12,9 @@ Daughter of a Sekushina Meido! employee framed for the team's burglary of Harb B
 
 VP of Resident Services for Nook, Inc. A plush anthro shih tzu. Another satisfied client. 
 
-## Jade Khansa
-
-Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of housekeeper Mica Khansa, adoptive big sister of Camila Contreras.
 
 ## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
 
-## Mica Khansa
-
-HVAC technician, now the team housekeeper. Mother of Jade Khansa and now of Camila Contreras. 
 
 ## Mister Snuggles
 House doctor for the kittyborg. Dropout from the [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University). cybernetics Masters program, ages ago. Installed Paragons internal catbrain emulator. Currently working with [NeuralNymph](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)) on.... something. 
@@ -45,6 +35,9 @@ Member of the [Princesses](https://github.com/kaseido/4thInterstellar/wiki/Gangs
 
 ## [Thieu Linvaa (Netwatch)](https://github.com/kaseido/4thInterstellar/wiki/Thieu-Linvaa)
 
+## Isolde Foxwell
+
+Up and coming young exec (age 28) at [TFS Specialized Defense](https://github.com/kaseido/4thInternational/wiki/Corps#tfs-specialized-defense). Loves her borrowed Gorn shocktroopers, sent over a basket of live choolate covered crickets as a get-well gift. Had an, er, blast at the Battle of Tentacle Temple. Got all her people safely to Trauma Team.
 
 # Deceased
 
@@ -66,6 +59,3 @@ Deceased. Former VP of Client Services for [The Horizon Group](https://github.co
 
 In 2366, sugeon and biomedical researcher (age 44) at [CranioSys Integrated Services](https://github.com/kaseido/4thInternational/wiki/Corps#craniosys-integrated-services)
 
-## Isolde Foxwell
-
-In 2366, an up and coming young exec (age 28) at [TFS Specialized Defense](https://github.com/kaseido/4thInternational/wiki/Corps#tfs-specialized-defense)
