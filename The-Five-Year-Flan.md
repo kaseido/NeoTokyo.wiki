@@ -1,6 +1,8 @@
-# The Five Year Flan
+# ~The Five Year Flan~
 
 ![](https://github.com/kaseido/4thInterstellar/blob/main/flanworkers%20upload.jpeg)
+
+Destroyed by the ConBrands strike team as part of the coordinated assault against Bai Jie's enemies. 
 
 Mexican-Russian bakery in Haywood Heights, run by three young women of old [Party](https://github.com/kaseido/4thInterstellar/wiki/The-Fourth-Interstellar) families. They're not of [Night's faction](https://github.com/kaseido/4thInterstellar/wiki/The-Fourth-Interstellar#rescan-nights-faction), and they're more than a little suspicious of her and the Team. But damn, can they bake. 
 
@@ -19,4 +21,4 @@ Morning shift croissant specialist. Usually yawning.
 
 Breadista, store closer. 
 
-Most evenings, she brings a box of pastries over to [Electric Sheeple](https://github.com/kaseido/4thInterstellar/wiki/The-Synth-Sanctuary--Electric-Sheeple). Suspected of a crush on [xxxScarlettxxx](https://github.com/kaseido/4thInterstellar/blob/main/xxxScarlettxxx.jpeg).
+Most evenings, she brings a box of pastries over to [Electric Sheeple](https://github.com/kaseido/4thInterstellar/wiki/The-Synth-Sanctuary--Electric-Sheeple). Now on the run with [xxxScarlettxxx](https://github.com/kaseido/4thInterstellar/blob/main/xxxScarlettxxx.jpeg).
