@@ -21,3 +21,14 @@ Therapist, formerly with [True Calling Counseling Associates](https://github.com
 
 ### [Shift](https://github.com/kaseido/4thInterstellar/wiki/Shift)
 
+### Mica Khansa
+
+HVAC technician, now the team housekeeper. Mother of Jade Khansa and now of Camila Contreras. 
+
+### Jade Khansa
+
+Age 14, ex-tentacle-god-cultist. Being deprogrammed by Dr. Desai. Daughter of housekeeper Mica Khansa, adoptive big sister of Camila Contreras.
+
+### Camila Contreras
+
+Daughter of a Sekushina Meido! employee framed for the team's burglary of Harb Bai's house. Scheduled to be sold at asset forfeiture, rescued and given to Mica Khansa to raise. 
