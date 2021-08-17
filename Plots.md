@@ -2,14 +2,25 @@
 
 
 1.	**The Nanites**: Netwatch has hired you through Antoine to investigate the origins of the cyber-croissants. There’s also the related issue of the wheat, which is a curious thing. If you want, you could ask Night to find a client to turn that part into a paying gig as well. 
-2.	**The Kittyborg**: The cats have warned about some sort of great wrongness tickling the edges of their ability to sense and process. They need more cats, and/or better networking. You’ve offered a central storage/processing system, as a planetary network would displease Netwatch. That’ll be an Expensive item to Invent and then to Fabricate, so a total of 2 weeks, with 2 DV21 rolls, if I’m reading the rules right. 
+
+2.	**The Kittyborg**: The cats have warned about some sort of great wrongness tickling the edges of their ability to sense and process. They need more cats, and/or better networking. You’ve offered a central storage/processing system, as a planetary network would displease Netwatch. That’ll need two weeks of Carbide's time. 
+
 3.	**The Captives:** Kamal Sutherland of Big Time Sports has contracted with you to investigate the information that Nguyen claimed she had about his sisters’ disappearance.
-4.	**The Bee**: You have a bee. Skyler of the Dirty Hippies tried to tell you something about it, but things got lost in suspicion/translation. 
-5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues. 
-6.	**Vir’s Sister:** Is apparently reasonably safe with the Sailor Scouts. 
-7.	**The Rollerball Franchise**: Star owns a share. The current season’s still running, so this should be quiet for a while. 
-8.	**The Rackhams and Bai Jie**: Are on the run. And presumably are even less fond of you than they were. 
-9.	**Your Mentors**: Are available for training. Except for Star. She’s a goddess. Goddesses do not have mentors. 
-10.	**The Honeycomb Hideout and Haywood Heights**: Could probably use upgrades to their defenses, physical and cyber. 
+
+4.	**The Bee**: You have a bee. Arlo of the Dirty Hippies told you it's a unique prototype of a pollinator able to survive and reproduce in the wild, which could break ConBrands' hold on farmers across the planet. You're talking with Firebrand to come up with a plan for it.
+
+5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues.
+ 
+6.	**Vir’s Sister:** Apparently somebody the Sailor Scouts' cat doesn't approve of is forcing the posergang to do bad things, and Shan's upset. You're collecting intel.  
+
+7.	**The Rollerball Franchise**: The Team owns a share, throgh Star's deal with Tiffany Nguyen. The current season’s still running, so this should be quiet for a while. 
+
+8.	**Various Enemies**: Bai Jie and the Rackhams are on the run, and presumably are even less fond of you than they were. You've pissed off quite a few other people, but nobody's on your radar right now. Aside from Bai Wen-Yi, who's headed to Club Fed and gave Star a rather astonishing and cryptic gift. 
+
+9.	**Your Mentors**: Are available for training whenever you have a full week of downtime.  
+
+10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. Naanobot's working on a business plan for a new bakery, specializing in donuts.
+ 
 11.	**Making Stuff**: Vir and Carbide, you both have a pretty long list. 
-12.	T**wirly:** Is out there somewhere, maybe ready to come in from the cold? 
+
+12.	**Allspice** Who the hell is wearing Star's dead best friend's face?!
