@@ -1,5 +1,6 @@
 ## ACT TWO
 
+[Episode Eighteen: The Peace and Quiet Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-Eighteen:-The-Peace-and-Quiet-Job)
 
 ## ACT ONE
 
