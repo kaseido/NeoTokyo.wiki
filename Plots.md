@@ -23,4 +23,4 @@
  
 11.	**Making Stuff**: Vir and Carbide, you both have a pretty long list. 
 
-12.	**Allspice** Who the hell is wearing Star's dead best friend's face?!
+12.	**Allspice**: Who the hell is wearing Star's dead best friend's face?!
