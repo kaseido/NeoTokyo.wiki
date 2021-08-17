@@ -4,6 +4,8 @@
 
 * [Haywood Heights](https://github.com/kaseido/4thInterstellar/wiki/Haywood-Heights)
 
+[Plots](https://github.com/kaseido/4thInterstellar/wiki/Plots)
+
 [Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
 
 * [Corps](https://github.com/kaseido/4thInternational/wiki/Corps)
