@@ -10,9 +10,15 @@
 
 4. During downtime, if you spend the week with your mentor instead of taking a side job, you can buy skill upgrades for -25%. 
 
-5. [Medtech roll rule]
+5. Medtechs roll 1d10+role ability+skill.
 
-6. Drug: "Impact." Identifiable on DV12 Med+Pharm check. If resist torture/drugs roll at DV15 is failed, anyone rolling Persuasion against the character gains +10, for one hour, after which roll Endurance DV 18 to stay awake for the next 8 hours. If the Endurance check is passed, the user will smell eggplant for 8 hours instead. 
+6. [Spreadsheet of Drugs](https://docs.google.com/spreadsheets/d/1blUJlTZC3t8Z7RUF2MAyTqINfwZTg1_u7jxLI3yyLCo/edit#gid=0)
+
+7. Monthly expenses: NB850 unless otherwise negotiated
+•	every building pays their own DomeOps utilities bill. Since you all are sucking down power like whoa, let’s call that NB250/month each. 
+•	figure out your food expenses per p.377 – I figure most of you are on Good Prepak at 600/month
+•	there’s a co-op fee for security, landscaping, and whatnot, per building. you can pay in cash or labor. Carbide’s easily carrying all of you, and Vir’s running a bit of a surplus as well. Night pays cash for herself and Chance (who’s still never been on camera!) Firebrand told Star quietly that if she hangs out with the synths at the Electric Sheeple a couple times a week, he won’t notice she’s a filthy capitalist and charge her a premium  
+
 
 ## Random Bits
 
