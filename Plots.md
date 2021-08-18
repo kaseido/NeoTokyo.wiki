@@ -19,7 +19,7 @@
 
 9.	**Your Mentors**: Are available for training whenever you have a full week of downtime.  
 
-10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. Naanobot's working on a business plan for a new bakery, specializing in donuts.
+10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. He's also gotten the bakery rebuilt after the bombing. Naanobot's working on a business plan for a new bakery, specializing in donuts.
  
 11.	**Making Stuff**: Vir and Carbide, you both have a pretty long list. 
 
