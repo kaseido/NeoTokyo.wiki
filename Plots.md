@@ -1,7 +1,7 @@
 # Plots
 
 
-1.	**The Nanites**: Netwatch has hired you through Antoine to investigate the origins of the cyber-croissants. There’s also the related issue of the wheat, which is a curious thing. If you want, you could ask Night to find a client to turn that part into a paying gig as well. 
+1.	**The Nanites**: Netwatch has hired you through Antoine to investigate the origins of the cyber-croissants. You know that the nanites are a fork of WW3 Asian Coalition military tech, and not Federation state of the art. There’s also the related issue of the wheat, which is a curious thing. If you want, you could ask Night to find a client to turn that part into a paying gig as well. 
 
 2.	**The Kittyborg**: The cats have warned about some sort of great wrongness tickling the edges of their ability to sense and process. They need more cats, and/or better networking. You’ve offered a central storage/processing system, as a planetary network would displease Netwatch. That’ll need two weeks of Carbide's time. 
 
