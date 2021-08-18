@@ -12,6 +12,8 @@ Semi-regular farmers' market run by [Dirty Hippies](https://github.com/kaseido/4
 
 ### [~The Five Year Flan~](https://github.com/kaseido/4thInterstellar/wiki/The-Five-Year-Flan)
 
+### [Panda Muerto](https://github.com/kaseido/4thInterstellar/wiki/Panda-Muerto)
+
 ## Residents
 ### Allyson Desai
 
