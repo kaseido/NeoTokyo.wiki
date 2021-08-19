@@ -81,29 +81,6 @@ Genetic engineering, mostly to support terraforming: designer crops, predators, 
 
 They shipped a bee to their parent corp's HQ: not their problem the shipment got hit in transit. 
 
-# Nguyen Acquisitions
-
-Venture capital firm, meteorically successful.
-
-### Employees
-
-* CEO Tiffany Nguyen
-
-Young, ruthless, intense powerhouse
-
-* Executive Assistant Mina Nerova
-
-Young dragon-lady in training. Threshold guardian
-
-* Kenneth Allegre
-
-Owner's rep to the Spire Samurai. Loves his job. 
-
-* Fujo Romi
-
-Miss Nguyen's bodyguard
-
-
 # NongHyup Financial Group
 
 ## Odaiba Securities
