@@ -5,7 +5,7 @@ Net architectures, digital security, cyberware, data storage and processing.
 
 ## Amano Cybernetics GmbH
 
-The major designer and (legitimate) installer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
+The major designer of cyberware, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
 
 Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents, Chiara and Harlan.
 
