@@ -33,11 +33,20 @@ Net architectures, digital security, cyberware, data storage and processing.
 
 # [Lavigne Aerospace Group](https://github.com/kaseido/4thInterstellar/wiki/Lavigne-Aerospace-Group)
 
+Aerospace and transportation.
+
 # [Lifetech Consolidated](https://github.com/kaseido/4thInterstellar/wiki/Lifetech-Consolidated)
+
+Biomedical, pharmaceutical, hospitals. 
 
 # [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group)
 
+Money.
 
 # [Wu Media Global](https://github.com/kaseido/4thInterstellar/wiki/Wu-Media-Global)
 
+Media and entertainment.
+
 # [Zephyr-Wildner Services Unlimited](https://github.com/kaseido/4thInterstellar/wiki/Zephyr-Wildner-Services-Unlimited)
+
+Pretty much everything service-related, from maid cafes to a heavy mercenary company. 
