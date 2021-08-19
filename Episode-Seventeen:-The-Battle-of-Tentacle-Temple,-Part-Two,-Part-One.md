@@ -17,10 +17,15 @@ Carbide and Paragon have taken and secured the catwalk-level office inside the w
 
 Before the battle, the Team agreed to a deal with Armand and Netwatch, as contractors investigating the wheat-nanites in return for immunity for previous actions. 
 Through the evening Armand has been scheming against the Bais, using the noodle-shop evidence from Netwatch. 
+
 •	Armand has flipped Harb, offering him his father’s Board seat and a promotion to EVP in return for accepting him as CEO and Chairman. 
+
 •	He’s gotten his own conviction and bounty reversed by a Temporary Committee judge. 
+
 •	He’s gotten a conviction against Bai Wen-Yi for treasonous activities (i.e., drawing down the wrath of Netwatch through production of controlled substances), who was arrested at the family compound in the Spire. 
+
 •	He only managed an arrest and interrogation bounty on Jie (NB20k for delivering her alive to agents of Antoine or the Temporary Committee). The judge wasn’t convinced she was carrying out orders she knew to be against corporate law. However, he’s within his rights to put out a hit on her as a now-disobedient employee, which he hasn’t done. 
+
 •	He got a message to the command team about all this, offering Jie an out, to turn herself in alive. She – rightly – didn’t trust him and hung up on him. 
 
 Star won over Lavinia From Accounting with revenue projections for the liveshow of the showdown. Antoine is under strict orders not to poach her from the Church. 
