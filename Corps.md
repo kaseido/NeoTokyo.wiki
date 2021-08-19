@@ -2,16 +2,14 @@
 
 The ruling council of NeoTokyo since the wars of the 2330s.
 Composed of the CEOS of
-* Exacorp - information technologies
 * BADI - military
 * ConBrands - food
+* Exacorp - information technologies
 * Lavigne Aerospace Group - aerospace
 * Lifetech Consolidated - biomedical
 * NongHyup Financial - finance
 * Wu Media Global - entertainment
 * ZephyrWildner Services Unlimited - services
-
-((missing energy))
 
 # Bondarenko Amalgamated Defense Industries (BADI)
 
