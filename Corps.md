@@ -1,3 +1,17 @@
+# The Temporary Committee
+
+The ruling council of NeoTokyo since the wars of the 2330s.
+Composed of the CEOS of
+* BADI - military
+* ConBrands - food
+* Lavigne Aerospace Group - aerospace
+* Lifetech Consolidated - biomedical
+* NongHyup Financial - finance
+* Wu Media Global - entertainment
+* ZephyrWildner Services Unlimited - services
+
+((missing cybernetics and energy))
+
 # Bondarenko Amalgamated Defense Industries (BADI)
 
 Major producer of weapons systems, from corp defense to heavy assault. Does a lot of off-planet business, but not with the Federation. 
@@ -68,10 +82,6 @@ Genetic engineering, mostly to support terraforming: designer crops, predators, 
 [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s parents worked for them until their untimely and bloody demise. 
 
 They shipped a bee to their parent corp's HQ: not their problem the shipment got hit in transit. 
-
-# LTC Defense
-
-Specialists in antipersonnel systems. 
 
 # Nguyen Acquisitions
 
