@@ -14,7 +14,7 @@
 
 ## [Yamato Station](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station)
 
-## Baikonur Industrial Zone
+## [Baikonur Industrial Zone](https://github.com/kaseido/4thInterstellar/wiki/Baikonur-Industrial-Zone)
 
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
