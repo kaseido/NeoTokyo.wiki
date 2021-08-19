@@ -28,15 +28,6 @@ They own food. Pretty much all the food. And most every non-media replicator IP 
 
 Ag-supply: pollinator drones, seeds with terminator genes, single-season pesticides: everything to crush the indie farmer and keep corp farms trapped in the system. Working to destroy Wholesome Nature, Inc. before they lose any more market share. 
 
-# The Horizon Group
-
-Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
-
-### Employees
-
-* EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
-
-
 # Lavigne Aerospace Group
 
 Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology) 
@@ -61,7 +52,6 @@ Parker McLaren or Walker Solari, desk clerks. It is conceivable they trade namet
 
 The major corporate owner of hospitals, cybernetics firms, pharmaceutical firms. 
 
-They're missing a bee. 
 
 ## Amano Cybernetics GmbH
 
@@ -74,6 +64,14 @@ Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s p
 ## CranioSys Integrated Services
 
 Cognitive enhancement development and installation
+
+## The Horizon Group
+
+Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
+
+### Employees
+
+* EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
 
 ## Wholesome Nature Inc.
 
