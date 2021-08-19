@@ -8,4 +8,4 @@ Genetic engineering, mostly to support terraforming: designer crops, predators, 
 
 [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s parents worked for them until their untimely and bloody demise. 
 
-They shipped a bee to their parent corp's HQ: not their problem the shipment got hit in transit. 
+Their shipment of a bee got hit in transit. 
