@@ -4,7 +4,7 @@
 
 ## Princesses
 
-"Snow" is apparently in the employ of someone at BSP presenting themselves as an ally to Paragon. Apparently they've got "Mandalorian" combat kit - a lot heavier than the usual street gang knives and cheap SMGs. Interesting. 
+"Snow" is [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre)'s agent, and in command of a squad, both combat and support. They've got "Mandalorian" combat kit - a lot heavier than the usual street gang knives and cheap SMGs. Interesting. 
 
 ## The Street Queens
 
