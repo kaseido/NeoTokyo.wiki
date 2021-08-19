@@ -48,9 +48,3 @@ Financial subsidiary Nookingtons.
 ## [Sapphire Harmony Healing](https://github.com/kaseido/4thInterstellar/wiki/Sapphire-Harmony-Healing)
 
 ## [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
-
-## True Calling Counseling Associates
-
-Corporate de/re-programmers. Independent corp, maintains strict neutrality. Has a library of proprietary brainwashing tools for all the zaibatsu. Off-the-books work is _very_ risky for counselors - meaning the reward has to be commensurate. 
-
-A division also handles synth-body counseling. Starscream was not the only crossover patient. 
