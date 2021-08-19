@@ -1,27 +1,8 @@
 # Lifetech Consolidated
 
-The major corporate owner of hospitals, cybernetics firms, pharmaceutical firms. 
-
-## Amano Cybernetics GmbH
-
-a major designer of cognitive enhancements, based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
-
-Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents, Chiara and Harlan.
+The major corporate owner of hospitals, biomedical research, and pharmaceutical firms. 
 
 ## [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals)
-
-## CranioSys Integrated Services
-
-Cognitive enhancement development and installation
-
-## The Horizon Group
-
-Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
-
-### Employees
-
-* EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
-
 
 ## True Calling Counseling Associates
 
