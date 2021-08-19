@@ -2,6 +2,7 @@
 
 The ruling council of NeoTokyo since the wars of the 2330s.
 Composed of the CEOS of
+* Exacorp - information technologies
 * BADI - military
 * ConBrands - food
 * Lavigne Aerospace Group - aerospace
@@ -10,7 +11,7 @@ Composed of the CEOS of
 * Wu Media Global - entertainment
 * ZephyrWildner Services Unlimited - services
 
-((missing cybernetics and energy))
+((missing energy))
 
 # Bondarenko Amalgamated Defense Industries (BADI)
 
@@ -27,6 +28,10 @@ They own food. Pretty much all the food. And most every non-media replicator IP 
 ## Veridian Dynamics
 
 Ag-supply: pollinator drones, seeds with terminator genes, single-season pesticides: everything to crush the indie farmer and keep corp farms trapped in the system. Working to destroy Wholesome Nature, Inc. before they lose any more market share. 
+
+# Exacorp
+
+Net architectures, digital security, cyberware, data storage and processing.  
 
 # Lavigne Aerospace Group
 
