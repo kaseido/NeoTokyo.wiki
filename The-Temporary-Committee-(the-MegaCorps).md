@@ -5,6 +5,7 @@ Composed of the CEOS of
 * BADI - military
 * ConBrands - food
 * [Exacorp](https://github.com/kaseido/4thInterstellar/wiki/Exacorp) - information technologies
+* [Izanami](https://github.com/kaseido/4thInterstellar/wiki/Izanami) - terraforming
 * [Lavigne Aerospace Group](https://github.com/kaseido/4thInterstellar/wiki/Lavigne-Aerospace-Group) - aerospace
 * [Lifetech Consolidated](https://github.com/kaseido/4thInterstellar/wiki/Lifetech-Consolidated) - biomedical
 * [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group) - finance
