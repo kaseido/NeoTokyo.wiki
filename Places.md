@@ -14,6 +14,8 @@
 
 ## [Yamato Station](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station)
 
+## Baikonur Industrial Zone
+
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
 ## Sado Island
@@ -23,5 +25,3 @@ Distant penal colony for what passes for nonviolent offenders on NeoTokyo. Mostl
 Quite comfortable: basically a resort compound. But utterly shut off to all communications and supplies.  Prison staff maintains the reactor and transporter/comms inhibitors, nothing else, and are rotated every six months, so as not to get too close to the prisoners. 
 
 Occasionally a city will do a roundup of homeless and exile them as laborers/servants. 
-
-## [Culture & Entertainment](https://github.com/kaseido/4thInternational/wiki/Culture-&-Entertainment)
