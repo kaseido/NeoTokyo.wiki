@@ -17,3 +17,7 @@ Specialists in legitmate, non-augmented full-body replacements. Did the work for
 
 EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
 
+## Zetatech
+
+Decking hardware, network architectures.
+
