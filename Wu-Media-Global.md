@@ -2,12 +2,6 @@
 
 The major entertainment conglomerate.
 
-## Cheerful Rodent Empire
-
-Everything to separate tweens from money under one corporate roof. Continuity of ownership with any pre-WW3 Earth corporations strictly denied. Ownership of certain pre-WW3 media libraries claimed under rights of salvage, not authorship. Penalties for infringement may include, but not be limited to, significant kinetic enforcement. Smile! It's a Cheerful Rodent day!
-
-Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
-
 ## Big Time Sports
 
 It's time for the Big Time!
@@ -39,6 +33,16 @@ Teams field 10 players at a time: five strikers, three (motorcycle) drivers, and
 Yes, that's the offical team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
  
 Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
+
+## Cheerful Rodent Empire
+
+Everything to separate tweens from money under one corporate roof. Continuity of ownership with any pre-WW3 Earth corporations strictly denied. Ownership of certain pre-WW3 media libraries claimed under rights of salvage, not authorship. Penalties for infringement may include, but not be limited to, significant kinetic enforcement. Smile! It's a Cheerful Rodent day!
+
+Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
+
+## Goody!
+
+IP enforcement arm: mostly they bust up unlicensed music stalls and braindance parlors, but they've got some heavy capacity. You never know when you might need a suborbital strike against movie pirates. 
 
 ## Tsakai Design
 
