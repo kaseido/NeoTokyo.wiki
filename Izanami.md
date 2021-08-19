@@ -2,6 +2,8 @@
 
 The terraforming authority.
 
+### Avril Stoyer, VP of Long Range Planning
+
 ## Wholesome Nature Inc.
 
 Genetic engineering, mostly to support terraforming: designer crops, predators, fruit-bearing trees, etc. Pretty much in open warfare with Veridian Dynamics. 
