@@ -17,3 +17,7 @@ Operators of the orbital shuttle service to Yamato Station. Two models available
 ### Employees
 
 Parker McLaren or Walker Solari, desk clerks. It is conceivable they trade nametags. Or that there are only two nametags, regardless of staffing. 
+
+## U G LEE
+
+Suborbital troopships: put to heavy use in the wars of the 2330s. Ulysses Grant Lee's Strikebreaker Brigade is a shadow of its former self, but they're still ready to drop against commies anywhere in the world. Yamato Station would take some work, but they'd certainly try. 
