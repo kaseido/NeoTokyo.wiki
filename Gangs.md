@@ -28,8 +28,8 @@ Tsveta Vecherniy, Old Dome Fixer
 
 Mina Sinchaloy, sniper
 
-## Blue 12
-A "gang" that's basically a plausibly-deniable corporate-enforcer squad. Usually do kneecaps, collections, and minor arson. Not who you want in a standup fight. 
+## ~~Blue 12~~
+A "gang" that was basically a plausibly-deniable corporate-enforcer squad. Usually do kneecaps, collections, and minor arson. Not who you want in a standup fight. Wiped out in the Battle of Tentacle Temple by Church forces backed with the Gorn. 
 
 Suntory Mace, "Fixer" - or corp stooge, since his contracts basically come to him. Non-combatant. 
 
