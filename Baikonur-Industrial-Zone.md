@@ -1,0 +1,5 @@
+# Baikonur Industrial Zone
+
+Way the hell out north, past the sprawl and the ConBrands farms. 
+
+Terraforming infrastructure, heavy fabrication, agricultural research (as the ConBrands farm belt is due south), and a lot of various sorts of things that want to be 2000 km from corporate HQ: sketchy research, black-site prisons, slave pens, you name it. 
