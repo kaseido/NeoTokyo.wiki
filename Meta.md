@@ -1,5 +1,20 @@
 # Meta
 
+## Team skills at Level 5+
+
+•	Vir: deduction, perception, education, biochemistry, evasion, shoulder arms, basic tech, paramedic
+
+•	Carbide: education, street culture, metallurgy, evasion, shoulder arms, basic tech, cyber tech, electronics-security tech, first aid, land vehicle tech, pick lock, weapons tech
+
+•	Paragon: conceal/reveal object, stealth, cryptography, education, library search, corp culture, basic tech, cyber tech, electronics-security tech, forgery, pick pocket
+
+•	Star: composition, guitar, voice, human perception, personal grooming, persuasion, streetwise
+
+•	Birdseye: perception, composition, deduction, local expert Old Dome, evasion, handgun, bribery, conversation, human perception, persuasion
+
+•	Allspice: perception, brawling, evasion, melee weapon, martial arts, handgun, percussion, conversation, persuasion
+
+
 ## House Rules and Addenda
 
 1. Anything priced up to Expensive (NB500) you can just buy readily in Old Dome
