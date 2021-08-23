@@ -39,7 +39,7 @@ Hot contemporary art gallery in [The Spire](https://github.com/kaseido/4thIntern
 
 ## [Takazawa](https://www.takazawa-y.co.jp/)
 
-Perhaps the best nouvelle-Japanese restaurant on the planet. Astronomically expensive. Quite possibly the owner is beholden to Bai Wen-Ji in some way. At any rate, Star is a most honored guest there. 
+Located in an upper level of The Spire. Perhaps the best nouvelle-Japanese restaurant on the planet. Astronomically expensive. Quite possibly the owner is beholden to Bai Wen-Ji in some way. At any rate, Star is a most honored guest there. 
 
 ## Café Hoàn Kiếm
 
