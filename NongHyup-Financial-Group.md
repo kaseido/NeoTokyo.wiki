@@ -7,6 +7,7 @@ A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternat
 ### Employees
 
 * [Shima Tanzo](https://github.com/kaseido/4thInternational/wiki/Shima-Tanzo), VP Real Assets Group
+* Dai Shao-Fu, Account Manager, Bai Senior Family
 
 ## Loving Hands Insurance
 
