@@ -37,6 +37,10 @@ Hot contemporary art gallery in [The Spire](https://github.com/kaseido/4thIntern
 
 # Food & Drink
 
+## Takazawa
+
+Perhaps the best nouvelle-Japanese restaurant on the planet. Astronomically expensive. Quite possibly the owner is beholden to Bai Wen-Ji in some way. At any rate, Star is a most honored guest there. 
+
 ## Café Hoàn Kiếm
 
 48th Floor of [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire), lakeside. Try the egg coffee and chocolate truffles, or the brownies made from Vietnamese cocoa.
