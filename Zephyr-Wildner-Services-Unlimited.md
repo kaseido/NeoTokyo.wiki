@@ -2,6 +2,14 @@
 
 A major player in the service industry, from personal stylists to mercenary companies. 
 
+## The Horizon Group
+
+Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
+
+### Employees
+
+EVP of Marketing [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a force to be reckoned with. 
+
 ## [Sekushīna Meido!](https://github.com/kaseido/4thInterstellar/wiki/Sekush%C4%ABna-Meido!)
 
 ## TFS Specialized Defense 
