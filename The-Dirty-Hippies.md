@@ -15,3 +15,9 @@ BA in AgSci from Ishikawa U., went Dirty Hippie after a couple years on a ConBra
 
 ### Arlo Harper
 Masters in ag-biochem from Ishikawa University. Dedicated to growing terrestrial root vegetables in Neo Tokyo soil. It's a Cause, not just a passion. 
+
+### Adam Hamilton
+Covert agent, managed the handoff of the sequestered sheep semen. 
+
+### Maxwell Alcantar
+Formerly undercover at the Wholesome Foods, Inc. lab in the Baikonur Industrial Zone. Probably a great geneticist, kinda shitty spy.
