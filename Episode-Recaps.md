@@ -1,5 +1,7 @@
 ## ACT TWO
 
+[Episode Nineteen: The Splooge Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-Nineteen:-The-Splooge-Job)
+
 [Episode Eighteen: The Peace and Quiet Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-Eighteen:-The-Peace-and-Quiet-Job)
 
 ## ACT ONE
