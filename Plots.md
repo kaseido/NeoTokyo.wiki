@@ -21,6 +21,6 @@
 
 10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. He's also gotten the bakery rebuilt after the bombing. Naanobot's working on a business plan for a new bakery, specializing in donuts.
  
-11.	**Making Stuff**: Vir and Carbide, you both have a pretty long list. 
+11.	**The Gut Biz**: Should be ready for commercial rollout on 1 Von Braun, barring issues in human-subjects testing. 
 
 12.	**Allspice**: Who the hell is wearing Star's dead best friend's face?!
