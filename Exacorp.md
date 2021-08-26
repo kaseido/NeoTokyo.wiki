@@ -9,6 +9,10 @@ The major designer of cyberware, based in [Koto City](https://github.com/kaseido
 
 Employers of [Night](https://github.com/kaseido/4thInternational/wiki/Night)'s parents, Chiara and Harlan.
 
+## Funo Secure Services
+
+Cryptocurrency mining, blockchain ledger maintenance, etc. Kinda looks like a bank? Kinda? 
+
 ## The Horizon Group
 
 Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. 
