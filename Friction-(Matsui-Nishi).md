@@ -16,4 +16,4 @@ In no small part from Starscream's influence, she's been moving from occasional 
 
 She's been spending a lot of time with the team lately, on PR and various design projects. Nixietube will likely be having words with her soon. 
 
-Parents and two elder brothers killed in a corporate hit when she was six, grew up in a foster co-op in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Mother was a geneticist for [Wholesome Nature, Inc. ](https://github.com/kaseido/4thInternational/wiki/Corps#wholesome-nature-inc), father was a data analyst for the company. 
+Parents and two elder brothers killed in a corporate hit when she was six, grew up in a foster co-op in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Mother was a geneticist for [Wholesome Nature, Inc. ](https://github.com/kaseido/4thInterstellar/wiki/Izanami#wholesome-nature-inc), father was a data analyst for the company. 
