@@ -19,7 +19,8 @@ First, she wants to announce that Chance won the Stelkath Prize for Comparative 
 Chance kept the trophy, donated 10% of the cash to the Party, and – she throws up her hands – gave the rest to her. She’s going to use some of it to throw a party, but after Star’s next show. 
 
 She turns it over to Firebrand: They’ve been talking about the bee issue and the Dirty Hippies, and fate dropped something on them. They’d like to hire you for a quick job, right up your alley: a corporate heist of a biomedical package from a very remote lab – and likely the one the bee came from. So you may want to do some intel gathering on the side while you’re there. 
-The object in question is a 10 liter liquid nitrogen containment vessel. Deliver it intact to a DH agent at a rendezvous of your choice, and you’ll get NB4000. 
+
+The object in question is a 10 liter liquid nitrogen containment vessel. Deliver it intact to a Dirty Hippie agent at a rendezvous of your choice, and you’ll get NB4000. 
 
 Since Night didn’t exactly know how to handle Skyler, she’s not taking a cut on this one, and he’ll waive a cut: he’s got too many other things to think about right now, but that’s a one time only freebie. 
 
@@ -34,7 +35,7 @@ Anyway, she has done up a briefing packet based on  - sigh  - making sense out o
 
 You’ll be going out to the Baikonur Industrial Zone. It’s 6 hours by bullet train from here – far AF, in other words. Train is NB50 each way, or 250 for a first-class suite. Take the regular Spire-Shimizu line to Little Saigon. Leaves Little Saigon 6 AM, arrives 12:15 PM, leaves 6 PM, arrives 12:15 AM. 
 
-The target location is a Wholesome Foods ag lab. They’ve been doing research on sheep – nevermind what those are, they’re waist high, fluffy and harmless. Please see figure 1 in your packets. Apparently they generate natural clothing fibers, which she thought was bullshit, but Friction says it’s true. Asterisk on Friction. 
+The target location is a Wholesome Nature ag lab. They’ve been doing research on sheep – nevermind what those are, they’re waist high, fluffy and harmless. Please see figure 1 in your packets. Apparently they generate natural clothing fibers, which she thought was bullshit, but Friction says it’s true. Asterisk on Friction. 
 
 Vir is banging their head against the wall at the team’s lack of nature knowledge. Star did a movie with a CGI tennis ball she was acting against, but they did have an amazing song out of it. Everybody else’s clothes came out of a nice clean replicator. Vir says natural fiber clothes are just for rich people. Paragon asks about worms that poop clothing fiber. No, they spit them out. Star is weirded out that her silk is bug spit. Star also did a series as a 12 year old vet working with thoroughbreds. Twirly was the jockey in a remake of Seabiscut. 
 
@@ -50,6 +51,7 @@ You’ll need transportation from the train station out to the site. You can tak
 How you structure the job is up to you. You can hit the warehouse or lab before shipment, hit the transport to the train, hit the train, or hit the ConBrands transport. That’s worst-case, as exfiltration from there will be really hard. You can arrange for a handoff in either Baikonur, Little Saigon, or Old Dome. 
 
 That’s the job. Now the side jobs. If you want to hit the net architecture, chances are good you can learn about the bee project. Also, Friction’s asked as a personal favor that if you do hit the databases, you scrape everything corporate for her: her parents were killed working for Wholesome, though not that facility, and she’d love to learn anything she can. 
+
 So, plan, and let her know what you come up with, and she’ll pass it on to Skyler to coordinate your handoff, payment, and exfil if need be. 
 
 Vir suggests a big sack, Carbide suggests a decoy cylinder – he can make something that looks like that with a fake readout to swap out. They won’t notice until they open it that there won’t be sheep semen. 
@@ -85,6 +87,7 @@ Star should probably read a book or something?
 Paragon suggests Star and Vir go first class, the “laborers” not. They investigate what the security is on the train: nothing to be concerned about. (Star assumes that cattle class is just like first class but with bottom shelf alcohol and no choice of perfumes in the bathrooms)
 
 Vir’s goes on their date, and it’s fine, nothing wrong, Vir was dancing okay. Both had an okay time. Star kept frantically tweeting for updates. “Your footwear is adequate and I think you’re smart enough to be with me”. Star gives tips on moves. Real time Cyrano-ing destroys her spontaneity. Vir’s back by 4am. 
+
 The next morning they head off early for the train.
 
 On arrival, Star and Vir kill time at the train station – Star doesn’t want to vamp for an hour. 
@@ -94,7 +97,9 @@ Carbide is dying of allergies, and Vir has the drugs back in town. He puts on hi
 It takes them over two hours to cross the fields. Using his TeleOptics, Carbide sees medium-sized animals from a distance, and recognizes them as security geese, noting that some of them have cyber-eyes, presumably feeding to a security station. He easily remote-hacks the wired geese, and somehow charms the rest into eating pocket kibble and not sounding an alarm. 
 
 They sneak up to the Shipping & Receiving building, Carbide watching until the clerk finishes with the canister and goes back to stacking boxes. Paragon sneaks in and grabs the canister.
-They do the swap outside. Paragon then hacks the network: they have a perfect copy of the network running on a virtual machine inside Dino. Paragon borrows a handkerchief, writes WHOLESOME FOODS CEO on it and ties it around Dino’s neck like a kerchief. She sneaks back in to make the swap. 
+
+They do the swap outside. Paragon then hacks the network: they have a perfect copy of the network running on a virtual machine inside Dino. Paragon borrows a handkerchief, writes WHOLESOME NATURE CEO on it and ties it around Dino’s neck like a kerchief. She sneaks back in to make the swap. 
+
 Since Carbide never called to say they arrived, Star and Vir are STILL having lunch at a local brewery, still sampling IPAs as Vir recaps all the stupid things they said at their date. They went antiquing first… 
 
 Carbide makes the handoff to the Dirty Hippie agent, who gave the recognition codes and handed over the credit chip for the job. He finds Star and Vir, making a flat aggrieved expression – behind his breath mask. “OK, I need a beer and Paragon should have something to drink, where is this brewery?” Star recommends the pear cider. She bought a spinning wheel antiquing. She spent 500 and made NO profit on the job. 
