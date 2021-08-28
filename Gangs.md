@@ -2,6 +2,8 @@
 
 ## Sailor Scouts
 
+Still largely unknown to the Team. Vir's sister is a Sailor Jupiter with them. Apparently their kittyborg, Luna, thinks they're being influenced by some outsider to do things some in the gang don't approve of. 
+
 ## Princesses
 
 "Snow" is [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre)'s agent, and in command of a squad, both combat and support. They've got "Mandalorian" combat kit - a lot heavier than the usual street gang knives and cheap SMGs. Interesting. 
