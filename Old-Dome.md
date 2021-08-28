@@ -24,7 +24,9 @@ Residential for workers on Levels 1 and 2. Primarily Dome Ops, with a fair bit o
 
 ### Levels 4-6
 
-Squats, lots of abandoned territory. 
+Squats, lots of abandoned territory. What territory is occupied is generally claimed and fought over by some sort of gang. These range from de facto municipal governments to Sharks v Jets bored-teen gangs. 
+
+The Sailor Scouts claim a decent bit of territory on Level 4. 
 
 ### Level 7
 
