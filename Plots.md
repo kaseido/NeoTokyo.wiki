@@ -15,7 +15,11 @@
 
 7.	**The Rollerball Franchise**: The Team owns a share, throgh Star's deal with Tiffany Nguyen. The current season’s still running, so this should be quiet for a while. 
 
-8.	**Various Enemies**: Bai Jie and the Rackhams are on the run, and presumably are even less fond of you than they were. You've pissed off quite a few other people, but nobody's on your radar right now. Aside from Bai Wen-Yi, who's headed to Club Fed and gave Star a rather astonishing and cryptic gift. 
+8.	**Various Enemies**: 
+
+* Bai Jie and the Rackhams are on the run, and presumably are even less fond of you than they were.  
+* Bai Wen-Yi ia headed to Club Fed and gave Star a rather astonishing and cryptic gift. 
+* Yandarian Karpaev, fresh out of hospital after losing more body parts in the Battle of Tentacle Temple, attacked and killed his replacement as head of security at BADI. He was substantially injured in the attack, but escaped. The Team is aware but has taken no action. 
 
 9.	**Your Mentors**: Are available for training whenever you have a full week of downtime.  
 
