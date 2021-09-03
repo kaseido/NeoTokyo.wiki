@@ -11,7 +11,7 @@
 
 5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues. Acolyte Amelie has been chatting up Jade Khansa. 
  
-6.	**Vir’s Sister:** Apparently somebody the Sailor Scouts' cat doesn't approve of is forcing the posergang to do bad things, and Shan's upset. You're collecting intel. Vir and Paragon scouted their headquarters, which is quite secure. They plan on taking the team to a concert in their nightclub, to scope the place from inside. 
+6.	**Vir’s Sister:** Apparently somebody the Sailor Scouts' cat doesn't approve of is forcing the posergang to do bad things, and Shan's upset. Night has had an agent collecting intel. Vir and Paragon scouted their headquarters, which is quite secure. They plan on taking the team to a concert in their nightclub, to scope the place from inside. 
 
 7.	**The Rollerball Franchise**: The Team owns a share, throgh Star's deal with Tiffany Nguyen. The current season’s still running, so this should be quiet for a while. 
 
