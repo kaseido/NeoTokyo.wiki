@@ -7,7 +7,7 @@
 
 3.	**The Captives:** Kamal Sutherland of Big Time Sports has contracted with you to investigate the information that Nguyen claimed she had about his sisters’ disappearance.
 
-4.	**The Bee**: You have a bee. Arlo of the Dirty Hippies told you it's a unique prototype of a pollinator able to survive and reproduce in the wild, which could break ConBrands' hold on farmers across the planet. You're talking with Firebrand to come up with a plan for it. You pulled data from the Wholesome Nature servers: they think the bee was hijacked by ConBrands and are breeding a replacement to ship to their corporate HQ. 
+4.	**The Bee**: You've handed the prototype wild-pollinator bee off to the Dirty Hippies, in return for cash and a steady honey supply. 
 
 5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues. Acolyte Amelie has been chatting up Jade Khansa. 
  
