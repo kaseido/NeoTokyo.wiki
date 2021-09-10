@@ -7,9 +7,9 @@
 
 3.	**The Captives:** Kamal Sutherland of Big Time Sports has contracted with you to investigate the information that Nguyen claimed she had about his sisters’ disappearance.
 
-4.	**The Bee**: You've handed the prototype wild-pollinator bee off to the Dirty Hippies, in return for cash and a steady honey supply. 
+~~4.	**The Bee**: You've handed the prototype wild-pollinator bee off to the Dirty Hippies, in return for cash and a steady honey supply.~~ 
 
-5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues. Acolyte Amelie has been chatting up Jade Khansa. 
+5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues: Star's asked her loyalists to investigate. Lavinia From Accounting seems to be appeased for the time being.  Acolyte Amelie has been chatting up Jade Khansa. 
  
 6.	**Vir’s Sister:** Apparently somebody the Sailor Scouts' cat doesn't approve of is forcing the posergang to do bad things, and Shan's upset. Night has had an agent collecting intel. Vir and Paragon scouted their headquarters, which is quite secure. They plan on taking the team to a concert in their nightclub, to scope the place from inside. 
 
@@ -27,4 +27,4 @@
  
 11.	**The Gut Biz**: Should be ready for commercial rollout on 1 Von Braun, barring issues in human-subjects testing. 
 
-12.	**Allspice**: Star has asked for Allspice's contract with RS Contracting LLC. Carbide and Night have offered full cooperation with anything that Star wants to do regarding her. 
+12.	**Allspice**: Star has asked for Allspice's contract with RS Contracting LLC. Carbide and Night have offered full cooperation with anything that Star wants to do regarding her. There's also been talk of the Team investigating the original accident. 
