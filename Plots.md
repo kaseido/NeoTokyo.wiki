@@ -1,7 +1,7 @@
 # Plots
 
 
-1.	**The Nanites**: Netwatch has hired you through Antoine to investigate the origins of the cyber-croissants. You know that the nanites are a fork of WW3 Asian Coalition military tech, and not Federation state of the art. There’s also the related issue of the wheat, which is a curious thing. If you want, you could ask Night to find a client to turn that part into a paying gig as well. 
+1.	**The Nanites**: Netwatch has hired the team through Antoine to investigate the origins of the cyber-croissants. You know that the nanites are a fork of WW3 Asian Coalition military tech, and not Federation state of the art. There’s also the related issue of the wheat, which is a curious thing. If you want, you could ask Night to find a client to turn that part into a paying gig as well. 
 
 2.	**The Kittyborg**: The cats have warned about some sort of great wrongness tickling the edges of their ability to sense and process. They need more cats, and/or better networking. You’ve offered a central storage/processing system, as a planetary network would displease Netwatch. That’ll need two weeks of Carbide's time. Boo apparently can unscrew air vent covers and is as smart as Allspice. 
 
@@ -11,7 +11,7 @@
 
 5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues: Star's asked her loyalists to investigate. Lavinia From Accounting seems to be appeased for the time being.  Acolyte Amelie has been chatting up Jade Khansa. 
  
-6.	**Vir’s Sister:** Apparently somebody the Sailor Scouts' cat doesn't approve of is forcing the posergang to do bad things, and Shan's upset. Night has had an agent collecting intel. Vir and Paragon scouted their headquarters, which is quite secure. They plan on taking the team to a concert in their nightclub, to scope the place from inside. 
+6.	**Vir’s Sister:** Vir's sister is a Sailor Jupiter. The team has agreed to try to rescue the Cabin Kids, the trainee scouts who were kidnapped by agents of Arcade Systems Unlimited, after having been warned by Luna the Cat that the Scouts were being forced to do bad things - kidnapping others to exchange for their kids. Shan and Vir seem pretty well reconciled, and willing to stay in contact. 
 
 7.	**The Rollerball Franchise**: The Team owns a share, throgh Star's deal with Tiffany Nguyen. The current season’s still running, so this should be quiet for a while. 
 
@@ -27,4 +27,6 @@
  
 11.	**The Gut Biz**: Should be ready for commercial rollout on 1 Von Braun, barring issues in human-subjects testing. 
 
-12.	**Allspice**: Star has asked for Allspice's contract with RS Contracting LLC. Carbide and Night have offered full cooperation with anything that Star wants to do regarding her. There's also been talk of the Team investigating the original accident. 
+12.	**Allspice**: Star has gotten Allspice's contract with RS Contracting LLC and ascertained it's really Twirly. Carbide and Night have offered full cooperation with anything that Star wants to do regarding her. There's also been talk of the Team investigating the original accident. 
+
+13.    **Ebit's Business**: He's met with Crazy Yoshi, a high-ranking fixer in the Orion Syndicate who specializes in money laundering, and some powerful exec. He's also tried and failed to hire an arsonist to burn down some pubs he's invested in, who're getting squeezed by a would-be franchise builder. You've met with one of the pub owners, and been sympathetic to his plight, caught between the the crappy exec wannabe and the Ferengi loanshark. 
