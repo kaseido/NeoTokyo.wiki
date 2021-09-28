@@ -1,5 +1,7 @@
 ## ACT TWO
 
+[Episode Twenty-One: The Hi-Score Job, Part 2](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twenty-One:-The-Hi-Score-Job,-Part-2)
+
 [Episode Twenty-One: The Hi-Score Job, Part One](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twenty-One:-The-Hi-Score-Job,-Part-One)
 
 [Episode Twenty: The Spicy Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twenty:-The-Spicy-Job)
