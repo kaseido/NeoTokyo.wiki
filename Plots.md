@@ -13,7 +13,7 @@
  
 6.	**Vir’s Sister:** Vir's sister is a Sailor Jupiter. The team has agreed to try to rescue the Cabin Kids, the trainee scouts who were kidnapped by agents of Arcade Systems Unlimited, after having been warned by Luna the Cat that the Scouts were being forced to do bad things - kidnapping others to exchange for their kids. Shan and Vir seem pretty well reconciled, and willing to stay in contact. 
 
-7.	**The Rollerball Franchise**: The Team owns a share, throgh Star's deal with Tiffany Nguyen. The current season’s still running, so this should be quiet for a while. 
+7.	**The Rollerball Franchise**: The Team owns a share in a new Old Dome franchise, throgh Star's deal with Tiffany Nguyen. The current season’s still running, so this should be quiet for a while. 
 
 8.	**Various Enemies**: 
 
