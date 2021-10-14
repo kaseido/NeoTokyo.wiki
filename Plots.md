@@ -11,7 +11,7 @@
 
 5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues: Star's asked her loyalists to investigate. Lavinia From Accounting seems to be appeased for the time being.  Acolyte Amelie has been chatting up Jade Khansa. 
  
-6.	**Vir’s Sister:** Vir's sister is a Sailor Jupiter. The team has agreed to try to rescue the Cabin Kids, the trainee scouts who were kidnapped by agents of Arcade Systems Unlimited, after having been warned by Luna the Cat that the Scouts were being forced to do bad things - kidnapping others to exchange for their kids. Shan and Vir seem pretty well reconciled, and willing to stay in contact. 
+6.	**Vir’s Sister and the Sailor Scouts:** Vir's sister is a Sailor Jupiter. The team rescued the trainee scouts who were kidnapped by agents of Arcade Systems Unlimited, after having been warned by Luna the Cat that the Scouts were being forced to do bad things - kidnapping others to exchange for their kids. Shan and Vir seem pretty well reconciled, and willing to stay in contact. The Scouts have offered you pretty much a blank check of support in return for the rescue. Also, you're comped at the bar in the Hi-Score Club. 
 
 7.	**The Rollerball Franchise**: The Team owns a share in a new Old Dome franchise, throgh Star's deal with Tiffany Nguyen. The current season’s still running, so this should be quiet for a while. 
 
@@ -23,7 +23,7 @@
 
 9.	**Your Mentors**: Are available for training whenever you have a full week of downtime.  
 
-10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. He's also gotten the bakery rebuilt after the bombing. Naanobot's working on a business plan for a new bakery, specializing in donuts.
+10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. He's also gotten the bakery rebuilt after the bombing, which is about to have its grand opening under new management: Naanobot's going to be specializing in donuts, and working with a dim sum master. Hence, the new name, Panda Muerte. 
  
 11.	**The Gut Biz**: Should be ready for commercial rollout on 1 Von Braun, barring issues in human-subjects testing. 
 
