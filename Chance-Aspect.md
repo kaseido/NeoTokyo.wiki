@@ -12,7 +12,7 @@ Age 26, enough older than Night and [Friction](https://github.com/kaseido/4thInt
 
 The [4I](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar)'s political theoretician – and actually one of the leading anarcho-socialist theoreticians in known space. 
 
-Will never admit to her distance PhD from the London School of Economics, on top of two Masters degrees from [Shimizu University](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar), in Corporate Management and Accelerationist Studies (as part of her Know Your Enemy program). LSE Press published her dissertation, and her second book, on pricing of artisan goods in pre-Enlightenment Vulcan and the Andorian Heroic Age, won the Stelkath Prize for Comparative Economics.
+Will never admit to her distance PhD from the London School of Economics, on top of two Masters degrees from [Shimizu University](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar), in Corporate Management and Accelerationist Studies (as part of her Know Your Enemy program). LSE Press published her dissertation, and her second book, on pricing of artisan goods in pre-Enlightenment Vulcan and the Andorian Heroic Age, won the Stelkath Prize for Comparative Economics. That's her financially set for - basically forever, given her kibble-and-couch lifestyle.
 
 ## Connections
 
