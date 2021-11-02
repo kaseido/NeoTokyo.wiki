@@ -1,5 +1,9 @@
 ## ACT TWO
 
+[Episode Twenty-Two: Dia de la Panaderia](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twenty-Two:-Dia-de-la-Panaderia)
+
+[The Bonsai Recordings](https://github.com/kaseido/4thInterstellar/wiki/The-Bonsai-Recordings)
+
 [Episode Twenty-One: The Hi-Score Job, Part 4](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twenty-One:-The-Hi-Score-Job,-Part-4)
 
 [Episode Twenty-One: The Hi-Score Job, Part 3](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twenty-One:-The-Hi-Score-Job,-Part-3)
