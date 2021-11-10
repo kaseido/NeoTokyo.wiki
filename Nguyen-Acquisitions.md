@@ -6,7 +6,7 @@ Venture capital firm, meteorically successful. Partnering with Starscream in own
 
 ### CEO Tiffany Nguyen
 
-Young, ruthless, intense powerhouse
+Young, ruthless, intense powerhouse. Landed a hyper-rare invite to the stratospherically exclusive Flux VII Space private showing.
 
 ### Executive Assistant Mina Nerova
 
