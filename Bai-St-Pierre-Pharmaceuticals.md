@@ -22,7 +22,7 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre), CEO.
 
-~~[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Personal Assistant to the CEO.~~ ON THE RUN 
+~~[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Personal Assistant to the CEO.~~ BOUNTY 
 
 ~~[Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), Vice President, Security. Elder cousin of Harb.~~ BOUNTY
 
