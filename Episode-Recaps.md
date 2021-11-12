@@ -1,6 +1,6 @@
 ## ACT TWO
 
-[Episode 23:The Pint Size Job/ The Six Little Romulans Job, Part One](https://github.com/kaseido/4thInterstellar/wiki/Episode-23:-The-Pint-Size-Job--The-Six-Little-Romulans-Job,-Part-One)
+[Episode 23: The Pint Size Job/ The Six Little Romulans Job, Part One](https://github.com/kaseido/4thInterstellar/wiki/Episode-23:-The-Pint-Size-Job--The-Six-Little-Romulans-Job,-Part-One)
 
 [Episode Twenty-Two: Dia de la Panaderia](https://github.com/kaseido/4thInterstellar/wiki/Episode-Twenty-Two:-Dia-de-la-Panaderia)
 
