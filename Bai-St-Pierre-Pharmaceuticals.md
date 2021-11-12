@@ -18,33 +18,33 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 ## Employees
 
-[Bai Wen-Yi](https://github.com/kaseido/4thInterstellar/wiki/Bai-Wen-Yi), Chairman of the Board.
+~~[Bai Wen-Yi](https://github.com/kaseido/4thInterstellar/wiki/Bai-Wen-Yi), Chairman of the Board.~~ EXILED
 
 [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre), CEO.
 
-[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Personal Assistant to the CEO.  
+~~[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Personal Assistant to the CEO.~~ ON THE RUN 
 
-[Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), Vice President, Security. Elder cousin of Harb. 
+~~[Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), Vice President, Security. Elder cousin of Harb.~~ BOUNTY
 
-[Carlo DiRossi](https://github.com/kaseido/4thInterstellar/wiki/Carlo-DiRossi), Security.
-
-[Peregrine Forgrave ("Hayabusa")](https://github.com/kaseido/4thInterstellar/wiki/Peregrine-Forgrave), personal netrunner for Bai Jie. 
+~~[Carlo DiRossi](https://github.com/kaseido/4thInterstellar/wiki/Carlo-DiRossi), Security.~~ ON THE RUN
 
 [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai), Assistant Vice President, Industrials Division. 
 
-[Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.
+~~[Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.~~ ON THE RUN
 
 [Stephane-Louis St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Stephane-Louis-St.-Pierre), Assistant Vice President, Senolytics. 
 
-[Sibyl Drayden ("Windsor")](https://github.com/kaseido/4thInterstellar/wiki/Sibyl-Drayden-(%22Windsor%22)), personal assistant to Ishikawa Katsu.
+~~[Sibyl Drayden ("Windsor")](https://github.com/kaseido/4thInterstellar/wiki/Sibyl-Drayden-(%22Windsor%22)), personal assistant to Ishikawa Katsu.~~ UNKNOWN 
 
-[Tsui Ju-Shao ("Qingniao")](https://github.com/kaseido/4thInterstellar/wiki/Tsui-Ju-Shao-(%22Qingniao%22)), research asssitant to Ishikawa Katsu.
+~~[Tsui Ju-Shao ("Qingniao")](https://github.com/kaseido/4thInterstellar/wiki/Tsui-Ju-Shao-(%22Qingniao%22)), research asssitant to Ishikawa Katsu.~~ UNKNOWN
 
-"Snow," agent for somebody offering information to Paragon. Big in the Princess Gang? 
+"Snow," agent for Antoine. Big in the Princess Gang.
 
 
 ## Deceased
 
-Frasier Hyde, Vice President, Senolytics
+[Peregrine Forgrave ("Hayabusa")](https://github.com/kaseido/4thInterstellar/wiki/Peregrine-Forgrave), personal netrunner for Bai Jie. Killed while hacking Star's agent, Sue. 
 
-Salma Hyde, Senior Research Scientist, Neuroplasticity Laboratory
+Frasier Hyde, Vice President, Senolytics. Killed by order of Bai Wen-Yi and Antoine le Tellier St. Pierre. 
+
+Salma Hyde, Senior Research Scientist, Neuroplasticity Laboratory. Killed by order of Bai Wen-Yi and Antoine le Tellier St. Pierre. 
