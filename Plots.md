@@ -18,7 +18,7 @@
 8.	**Various Enemies**: 
 
 * Bai Jie and the Rackhams are on the run, and presumably are even less fond of you than they were.  
-* Bai Wen-Yi ia headed to Club Fed and gave Star a rather astonishing and cryptic gift. 
+* Bai Wen-Yi is ensconced in Club Fed and gave Star a rather astonishing and cryptic gift. Plus a 400 year old bonsai :P
 * Yandarian Karpaev, fresh out of hospital after losing more body parts in the Battle of Tentacle Temple, attacked and killed his replacement as head of security at BADI. He was substantially injured in the attack, but escaped. The Team is aware but has taken no action. 
 
 9.	**Your Mentors**: Are available for training whenever you have a full week of downtime.  
