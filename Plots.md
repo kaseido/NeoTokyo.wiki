@@ -23,10 +23,12 @@
 
 9.	**Your Mentors**: Are available for training whenever you have a full week of downtime.  
 
-10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. He's also gotten the bakery rebuilt after the bombing, which is about to have its grand opening under new management: Naanobot's going to be specializing in donuts, and working with a dim sum master. Hence, the new name, Panda Muerte. 
+10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. He's also gotten the bakery rebuilt after the bombing, which had its grand opening under new management: Naanobot's going to be specializing in donuts, and working with a dim sum master. Hence, the new name, Panda Muerto. 
  
 11.	**The Gut Biz**: Should be ready for commercial rollout on 1 Von Braun, barring issues in human-subjects testing. 
 
 12.	**Allspice**: Star has gotten Allspice's contract with RS Contracting LLC and ascertained it's really Twirly. Carbide and Night have offered full cooperation with anything that Star wants to do regarding her. There's also been talk of the Team investigating the original accident. 
 
 13.    **Ebit's Business**: He's met with Crazy Yoshi, a high-ranking fixer in the Orion Syndicate who specializes in money laundering, and some powerful exec. He's also tried and failed to hire an arsonist to burn down some pubs he's invested in, who're getting squeezed by a would-be franchise builder. You've met with one of the pub owners, and been sympathetic to his plight, caught between the the crappy exec wannabe and the Ferengi loanshark. 
+
+14. **War On The Mouse**: Star wants to burn the Mouse to the ground for what they did to Twirly. Superstar young investor Tiffany Nguyen loves the idea, especially if it leaves her owning Big Time Sports, the Rollerball league owners. Night is all in as well.
