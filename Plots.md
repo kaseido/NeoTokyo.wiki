@@ -25,7 +25,9 @@
 
 * The Rollerball Franchise: The Team owns a share in a new Old Dome franchise, throgh Star's deal with Tiffany Nguyen. The current season’s still running, so this should be quiet for a while. 
 
-* The Gut Biz: Should be ready for commercial rollout on 1 Von Braun, barring issues in human-subjects testing. 
+* The Gut Biz: Should be ready for commercial rollout on 1 Von Braun, barring issues in human-subjects testing.
+* Star has a standing lunch date on the first of the month with Vanta Black.
+* Star has an exclusive benefit concert coming up on 10 Thatcher, in a month. 
 
 8.	**Various Enemies**: 
 
