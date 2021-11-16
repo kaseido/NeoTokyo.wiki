@@ -19,7 +19,10 @@
 
 * Armitage has been missing since before the Battle For Tentacle Temple. 
  
-6.	**Vir’s Sister and the Sailor Scouts:** Vir's sister is a Sailor Jupiter. The team rescued the trainee scouts who were kidnapped by agents of Arcade Systems Unlimited, after having been warned by Luna the Cat that the Scouts were being forced to do bad things - kidnapping others to exchange for their kids. Shan and Vir seem pretty well reconciled, and willing to stay in contact. The Scouts have offered you pretty much a blank check of support in return for the rescue. Also, you're comped at the bar in the Hi-Score Club. 
+6.	**Vir’s Sister and the Sailor Scouts:** 
+* Vir's sister is a Sailor Jupiter. She and Vir seem pretty well reconciled, and willing to stay in contact. 
+
+* In gratitude for rescuing their kids, the Scouts have offered you pretty much a blank check of support. Also, you're comped at the bar in the Hi-Score Club. 
 
 7.	**Star's Biz**
 
