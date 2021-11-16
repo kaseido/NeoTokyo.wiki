@@ -9,7 +9,15 @@
 
 ~~4.	**The Bee**: You've handed the prototype wild-pollinator bee off to the Dirty Hippies, in return for cash and a steady honey supply.~~ 
 
-5.	**The Church**: Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues: Star's asked her loyalists to investigate. Lavinia From Accounting seems to be appeased for the time being.  Acolyte Amelie has been chatting up Jade Khansa. 
+5.	**The Church**: 
+
+* Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues: Star's asked her loyalists to investigate. 
+
+*Lavinia From Accounting seems to be appeased for the time being.  
+
+* Acolyte Amelie has been chatting up Jade Khansa. 
+
+* Armitage has been missing since before the Battle For Tentacle Temple. 
  
 6.	**Vir’s Sister and the Sailor Scouts:** Vir's sister is a Sailor Jupiter. The team rescued the trainee scouts who were kidnapped by agents of Arcade Systems Unlimited, after having been warned by Luna the Cat that the Scouts were being forced to do bad things - kidnapping others to exchange for their kids. Shan and Vir seem pretty well reconciled, and willing to stay in contact. The Scouts have offered you pretty much a blank check of support in return for the rescue. Also, you're comped at the bar in the Hi-Score Club. 
 
