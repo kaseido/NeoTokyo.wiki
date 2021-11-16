@@ -13,7 +13,7 @@
 
 * Star’s hold on the local franchise is rock-solid. Local management and relations with Corporate might be open issues: Star's asked her loyalists to investigate. 
 
-*Lavinia From Accounting seems to be appeased for the time being.  
+* Lavinia From Accounting seems to be appeased for the time being.  
 
 * Acolyte Amelie has been chatting up Jade Khansa. 
 
