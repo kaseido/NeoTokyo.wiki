@@ -40,7 +40,7 @@
 
 9.	**Your Mentors**: Are available for training whenever you have a full week of downtime.  
 
-10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. He's also gotten the bakery rebuilt after the bombing, which had its grand opening under new management: Naanobot's going to be specializing in donuts, and working with a dim sum master. Hence, the new name, Panda Muerto. 
+10.	**The Honeycomb Hideout and Haywood Heights**: Firebrand got funds from the Party Secretariat to upgrade defenses. 
 
 11.	**Allspice**: Star has gotten Allspice's contract with RS Contracting LLC and ascertained it's really Twirly. Carbide and Night have offered full cooperation with anything that Star wants to do regarding her. There's also been talk of the Team investigating the original accident. 
 
