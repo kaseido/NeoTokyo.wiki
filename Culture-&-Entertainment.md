@@ -35,11 +35,21 @@ Currently the hot club in [The Spire](https://github.com/kaseido/4thInternationa
 Hot contemporary art gallery in [The Spire](https://github.com/kaseido/4thInternational/wiki/Old-Dome#old-dome-spire). [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) is a regular at openings. 
 
 
-# Food & Drink
+# Restaurants
 
 ## [Takazawa](https://www.takazawa-y.co.jp/)
 
 Located in an upper level of The Spire. Perhaps the best nouvelle-Japanese restaurant on the planet. Astronomically expensive (lunch is NB350, reservations taken a month in advance, on the first of the month only). Quite possibly the owner is beholden to Bai Wen-Ji in some way. At any rate, Star is a most honored guest there. 
+
+## The Crimson Diner
+
+Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. [Night](https://github.com/kaseido/4thInternational/wiki/Night) sometimes rents the back rooms for secure meetings. 
+
+## [Tatiana's](https://www.tatianasrestaurant.com/)
+
+Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher levels of Old Dome. 
+
+# Cafes 
 
 ## Café Hoàn Kiếm
 
@@ -47,23 +57,38 @@ Located in an upper level of The Spire. Perhaps the best nouvelle-Japanese resta
 
 No longer has a striking Vulcan/Human nonbinary on staff. 
 
-
-## The Crimson Diner
-
-Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. [Night](https://github.com/kaseido/4thInternational/wiki/Night) sometimes rents the back rooms for secure meetings. 
-
 ## Le Phreak, C'est Chic 
 
 Internet cafe adjacent to [The Swarm](https://github.com/kaseido/4thInterstellar/wiki/Institutions#big-brunos-bounty-board-the-swarm) corporate headquarters. Pastries are complimentary, but the coffee is pricey and very good. There's a leaderboard in the cafe for fastest hack and weirdest transaction you found. The second is decided by monthly vote. The prize is a children’s karate trophy with googly eyes glued on. 
+
+## Brewed Awakening
+
+A pretty good cafe near Ebit's place. 
+
+# Bars
 
 ## The Unicorn and Serpent 
 
 Pub in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome), the “local” for a lot of the Old Thirties. 
 
+## The Tin Tabby
+Unexpectedly, kind of an orgy. Kylie Alcantar, proprietor, partners with Monte Lockley of The Chromium Serpent. 
 
-## [Tatiana's](https://www.tatianasrestaurant.com/)
+## The Violet Heart
+Pretty great goth bar. Vika Bazheva, proprietor. Really hit it off with Star. 
 
-Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher levels of Old Dome. 
+## The Ostrich and Rye
+
+Boring old-folks bar. 
+
+## The Chromium Serpent
+
+Kind of an orgy scene. Proprietor, Monte Lockley, partnered with The Tin Tabby's owner Kylie Alcantar. Looks out for vulnerable girls. 
+
+## The Coach and Loaf
+
+Working-class pub in the Old Dome. Proprietor, Bobby Styles. Friend to Star and the Gorn; tipped you off to the Ebit/Boozer financial squeeze. 
+
 
 # Makerspaces/Treehouses
 
