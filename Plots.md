@@ -19,8 +19,9 @@
 
 * Armitage has been missing since before the Battle For Tentacle Temple. 
  
-6.	**Vir’s Sister and the Sailor Scouts:** 
+6.	**Vir’s Family and the Sailor Scouts:** 
 * Vir's sister is a Sailor Jupiter. She and Vir seem pretty well reconciled, and willing to stay in contact. 
+* Vir has a couple places to check out where Betazoids hang out, to find out something about their missing father. 
 
 * In gratitude for rescuing their kids, the Scouts have offered you pretty much a blank check of support. Also, you're comped at the bar in the Hi-Score Club. 
 
@@ -37,6 +38,7 @@
 * Bai Jie and the Rackhams are on the run, and presumably are even less fond of you than they were.  
 * Bai Wen-Yi is ensconced in Club Fed and gave Star a rather astonishing and cryptic gift. Plus a 400 year old bonsai :P
 * Yandarian Karpaev, fresh out of hospital after losing more body parts in the Battle of Tentacle Temple, attacked and killed his replacement as head of security at BADI. He was substantially injured in the attack, but escaped. The Team is aware but has taken no action. 
+* The Rackhams are now Da and Hua Tsui, working at BADI. Da/Taleisin has offered Star a truce: they'll take no action against the team if the team doesn't tell any of their previous employers they've been spotted. Da also has offered to trade information. 
 
 9.	**Your Mentors**: Are available for training whenever you have a full week of downtime.  
 
