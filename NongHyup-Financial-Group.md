@@ -9,9 +9,11 @@ A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternat
 * [Shima Tanzo](https://github.com/kaseido/4thInternational/wiki/Shima-Tanzo), VP Real Assets Group
 * Dai Shao-Fu, Account Manager, Bai Senior Family
 
-## Loving Hands Insurance
+## LovingHands Insurance
 
 Generally known as "GrabbyHands."
+
+The Team was hired by insurance investigator Elyssa Castiglione to take out "Boozer," who was leaning on local pubs, trying to take them over to build a franchise. They came to her attention after inadvertently saving them from a million-NB payout on Stridev's life insurance, after they rescued him from kidnappers. 
 
 ## SuisseMinsheng
 
