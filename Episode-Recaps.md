@@ -1,5 +1,7 @@
 ## ACT TWO
 
+[Episode 25: The Erasure Job, Part 2](https://github.com/kaseido/4thInterstellar/wiki/Episode-25:-The-Erasure-Job,-Part-2)
+
 [Episode 25: The Erasure Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-25:-The-Erasure-Job,-Part-1)
 
 [Episode 24: Insights and Investigations](https://github.com/kaseido/4thInterstellar/wiki/Episode-24:-Insights-and-Investigations)
