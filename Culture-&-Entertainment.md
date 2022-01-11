@@ -16,6 +16,14 @@ BDSM club/rocker venue in [Old Dome](https://github.com/kaseido/4thInternational
 
 Club in The Spire popular with a diverse, and offplanet, clientele. [Selene Vanlith](https://github.com/kaseido/4thInternational/wiki/Selene-Vanlith) is a regular, [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai) is not. Zhessa is a contracting courtesan. Famous for the Pink Lizard Thunderbolt cocktail. 
 
+## Nightshade
+
+Best club on The Drift, the oceangoing arcology. 
+
+## Aphelion
+
+"Traditional Betazoid social club" in The Spire - nude and telepathic. Outsiders tolerated if they "respect Betazoid customs." Onasem Agamor, bartender.
+
 ### Talent
 
 [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
@@ -48,6 +56,10 @@ Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wi
 ## [Tatiana's](https://www.tatianasrestaurant.com/)
 
 Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher levels of Old Dome. 
+
+## Tratlen Ridge
+
+Andorian bar/restaurant in the offworlder enclave of Odaiba Island. Popular with the embassy crowd, specifically. Bartender Avrittas hit it off with Paragon and Vir. 
 
 # Cafes 
 
