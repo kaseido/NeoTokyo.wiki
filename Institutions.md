@@ -48,3 +48,9 @@ Financial subsidiary Nookingtons.
 ## [Sapphire Harmony Healing](https://github.com/kaseido/4thInterstellar/wiki/Sapphire-Harmony-Healing)
 
 ## [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
+
+## Terabase Express Corporation
+Real estate development and rentals on The Drift
+
+## Armiger Global Logistics
+You need it WHEN? 
