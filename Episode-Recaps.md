@@ -1,5 +1,7 @@
 ## ACT TWO
 
+[Episode 27, The Squishie Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-27,-The-Squishie-Job,-Part-1)
+
 [Episode 26: The Reward For A Job Well Done Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-26:-The-Reward-For-A-Job-Well-Done-Job)
 
 [Episode 25: The Erasure Job, Part 3](https://github.com/kaseido/4thInterstellar/wiki/Episode-25:-The-Erasure-Job,-Part-3)
