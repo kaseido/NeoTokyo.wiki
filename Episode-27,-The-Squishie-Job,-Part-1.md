@@ -7,8 +7,8 @@ Paragon spent some time on her historical research, but ended up on the Wars of 
 Star got an infodump from Sue on Oto-Nishi Logistics, the company that may have delivered the captives to the secret prison. She learned that: 
 	* they run the ferries to Sado Island, where Wen-Yi is exiled
  	*they run labor camps out in the wilds, for ConBrands and for Izanami
-* 	they’re the point of contact for a lot of bounties: payment on delivery to an Oto-Nishi representative or office
-* 	they have an odd sideline in historical data, called Oracle: historical and scientific questions answered that can’t be answered by other means. Just whispered around, no details. (should you ask Chance, she knows of them but doesn’t use them because by definition there’s no independent verification of the answers)
+	*they’re the point of contact for a lot of bounties: payment on delivery to an Oto-Nishi representative or office
+ 	*they have an odd sideline in historical data, called Oracle: historical and scientific questions answered that can’t be answered by other means. Just whispered around, no details. (should you ask Chance, she knows of them but doesn’t use them because by definition there’s no independent verification of the answers)
 
 She sends her findings to the team with 4 thinky-face emojis. They think Oracle must be some sort of  database: “You can have it as a wedding present if you want, we just have to figure out how to get it.”Star asks what this might have to do with her monthly lunch date with Vanta Black, given the ferry connection. 
 
