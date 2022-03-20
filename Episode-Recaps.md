@@ -1,5 +1,7 @@
 ## ACT TWO
 
+[Episode 28: The Eye In The Sky Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-28:-The-Eye-In-The-Sky-Job,-Part-1)
+
 [Episode 27, The Squishie Job, Part 3](https://github.com/kaseido/4thInterstellar/wiki/Episode-27,-The-Squishie-Job,-Part-3)
 
 [Episode 27, The Squishie Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-27,-The-Squishie-Job,-Part-1)
