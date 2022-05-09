@@ -1,13 +1,10 @@
 # Plots
 
-
 1.	**The Nanites**: Netwatch has hired the team through Antoine to investigate the origins of the cyber-croissants. You know that the nanites are a fork of WW3 Asian Coalition military tech, and not Federation state of the art. There’s also the related issue of the wheat, which is a curious thing. If you want, you could ask Night to find a client to turn that part into a paying gig as well. 
 
 2.	**The Kittyborg**: The cats have warned about some sort of great wrongness tickling the edges of their ability to sense and process. They need more cats, and/or better networking. You’ve offered a central storage/processing system, as a planetary network would displease Netwatch. That’ll need two weeks of Carbide's time. Boo apparently can unscrew air vent covers and is as smart as Allspice. 
 
 3.	**The Captives:** Kamal Sutherland of Big Time Sports has contracted with you to investigate the information that Nguyen claimed she had about his sisters’ disappearance.
-
-~~4.	**The Bee**: You've handed the prototype wild-pollinator bee off to the Dirty Hippies, in return for cash and a steady honey supply.~~ 
 
 5.	**The Church**: 
 
@@ -20,10 +17,11 @@
 * Armitage has been missing since before the Battle For Tentacle Temple. 
  
 6.	**Vir’s Family and the Sailor Scouts:** 
-* Vir's sister is a Sailor Jupiter. She and Vir seem pretty well reconciled, and willing to stay in contact. 
-* Vir has a couple places to check out where Betazoids hang out, to find out something about their missing father. 
+* Vir's sister Shan is a Sailor Jupiter. She and Vir seem pretty well reconciled, and willing to stay in contact. 
 
 * In gratitude for rescuing their kids, the Scouts have offered you pretty much a blank check of support. Also, you're comped at the bar in the Hi-Score Club. 
+
+* Vir's learned their dad (a) is in fact Betazoid and a Federation citizen, and (b) was an infamous thief of a generaation back, and still of interest to the V'Shar - and the Klingons. Shan doesn't want to know, and neither sibling particularly wants to encounter him. 
 
 7.	**Star's Biz**
 
@@ -34,7 +32,11 @@
 * Star has an exclusive benefit concert coming up on 10 Thatcher, in a month. 
 * The moss surrounding Star's bonsai contains a heavily-encrypted database. 
 
-8.	**Various Enemies**: 
+8.	**Wedding Plans**
+
+* The team's endgame plan is to get Andorian-married in order to claim Federation citizenship through Vir, and to get offplanet. The wedding's going to be at Tratlen Ridge, the Andorian restaurant-bar in Odaiba, with a reception at Aphelion, the naked-Betazoid club in The Spire. Gorn, Sailor Scouts, and the Vulcan Art Cops team are all invited. 
+
+9.	**Various Enemies**: 
 
 * Bai Jie and the Rackhams are on the run, and presumably are even less fond of you than they were.  
 * Bai Wen-Yi is ensconced in Club Fed and gave Star a rather astonishing and cryptic gift. Plus a 400 year old bonsai :P
@@ -50,8 +52,6 @@
 12.    **Ebit's Business**: 
 
 * He's met with Crazy Yoshi the retailer, a high-ranking fixer in the Orion Syndicate who specializes in money laundering, and some powerful exec. 
-
-* He's also tried and failed to hire an arsonist to burn down some pubs he's invested in. You've been hired by LovingHands Insurance to shut down the enterprising businessman squeezing the pubs from the other side: no telling yet what effect that might have on Ebit, not that anybody probably much cares. 
 
 * His paid companion, Zhessa, wants to work with you sometime. You've already worked with his (weirdly) volunteer companion, Isabell. 
 
