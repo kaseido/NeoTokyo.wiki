@@ -36,6 +36,8 @@
 
 * The team's endgame plan is to get Andorian-married in order to claim Federation citizenship through Vir, and to get offplanet. The wedding's going to be at Tratlen Ridge, the Andorian restaurant-bar in Odaiba, with a reception at Aphelion, the naked-Betazoid club in The Spire. Gorn, Sailor Scouts, and the Vulcan Art Cops team are all invited. 
 
+Dastek will handle all the paperwork: reference letters, citizenship-test answers, an officiant and wedding-certification filing, etc. in return for one favor to be mutually agreed upon. 
+
 9.	**Various Enemies**: 
 
 * Bai Jie and the Rackhams are on the run, and presumably are even less fond of you than they were.  
