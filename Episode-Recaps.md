@@ -1,5 +1,7 @@
 ## ACT TWO
 
+[Episode 29: The Jigsaw Jobs](https://github.com/kaseido/4thInterstellar/wiki/Episode-29:-The-Jigsaw-Jobs)
+
 [Episode 28: The Eye In The Sky Job, Part 2](https://github.com/kaseido/4thInterstellar/wiki/Episode-28:-The-Eye-In-The-Sky-Job,-Part-2)
 
 [Episode 28: The Eye In The Sky Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-28:-The-Eye-In-The-Sky-Job,-Part-1)
