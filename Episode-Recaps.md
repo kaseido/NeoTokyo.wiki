@@ -1,4 +1,7 @@
 ## ACT THREE
+
+[Episode 32: The First Rule Of Bryophyte Club](https://github.com/kaseido/4thInterstellar/wiki/Episode-32:-The-First-Rule-Of-Bryophyte-Club)
+
 [Episode 31: What’s Pasta’s Prolog](https://github.com/kaseido/4thInterstellar/wiki/Episode-31:-What%E2%80%99s-Pasta%E2%80%99s-Prolog)
 
 ## ACT TWO
