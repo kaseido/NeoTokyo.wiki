@@ -1,5 +1,7 @@
 ## ACT THREE
 
+[Episode 34: The Stank Meme Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-34:-The-Stank-Meme-Job,-Part-1)
+
 [Episode 33: Sphagnum, P.I. ](https://github.com/kaseido/4thInterstellar/wiki/Episode-33:-Sphagnum,-P.I.)
 
 [Episode 32: The First Rule Of Bryophyte Club](https://github.com/kaseido/4thInterstellar/wiki/Episode-32:-The-First-Rule-Of-Bryophyte-Club)
