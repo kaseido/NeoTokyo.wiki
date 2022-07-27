@@ -2,7 +2,7 @@
 
 [Episode 35: The Festival of Firepower Job, Part One](https://github.com/kaseido/4thInterstellar/wiki/Episode-35:-The-Festival-of-Firepower-Job,-Part-One)
 
-[Episode 34: The Stank Meme Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-34:-The-Stank-Meme-Job,-Part-1)
+[Episode 34: The Stank Meme Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-34:-The-Stank-Meme-Job,-Part-1)
 
 [Episode 33: Sphagnum, P.I. ](https://github.com/kaseido/4thInterstellar/wiki/Episode-33:-Sphagnum,-P.I.)
 
