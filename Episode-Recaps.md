@@ -1,6 +1,6 @@
 ## ACT THREE
 
-[Episode 35: The Festival of Firepower Job, Part One](https://github.com/kaseido/4thInterstellar/wiki/Episode-35:-The-Festival-of-Firepower-Job,-Part-One)
+[Episode 35: The Festival of Firepower Job, Part 1](https://github.com/kaseido/4thInterstellar/wiki/Episode-35:-The-Festival-of-Firepower-Job,-Part-One)
 
 [Episode 34: The Stank Meme Job](https://github.com/kaseido/4thInterstellar/wiki/Episode-34:-The-Stank-Meme-Job,-Part-1)
 
