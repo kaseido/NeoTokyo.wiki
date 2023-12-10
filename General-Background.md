@@ -8,10 +8,10 @@ Days of the week are Fire (ka-youbi), Water (sui-youbi), Wood (moku-youbi), Eart
 
 The calendar begins with the date of planetfall: 1 Rand, Year 1 (Fire 1): June 20, 2077CE, 14 years after [Zephram Cochrane](https://memory-alpha.fandom.com/wiki/Zefram_Cochrane)'s [first warp flight](https://memory-alpha.fandom.com/wiki/First_Contact_Day). 
 
-The months are: Rand, Bezos, Minsky, Ghengis, Moskva, Thatcher, Kirin, Von Braun, Tereshkova, Gye-Lyong, Yamato, and Smith, in order. 
+The months are: Rand, Bezos, Minsky, Ghengis, Moskva, Thatcher, Kirin, Von Braun, Tereshkova, Gye-Lyong, Yamato, and Musk, in order. 
 There was a general consensus to name the months after the ships in the first settler fleet, and the rest of the slots were left to a contest. Netwatch has long been quietly supporting a movement to get Minsky renamed Cochrane.  
 
-We begin on 3 Rand 289, Stardate 43476.4 - June 23, 2366.
+We begin on Rand 3 Water, Stardate 43476.4 - June 23, 2366.
 
 ## History
 
