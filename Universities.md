@@ -11,11 +11,7 @@ Located in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-Cit
 
 Professor Matsuoka Tomiichi, fashion historian.
 
-The Machine Intelligence Research Unit (MIRI): Also [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). frequently raided/assassinated by Netwatch, unabashedly pro-Singularity. No friends of the 4I, but a lot of the 4I’s friends are sympathetic. 
-
-## Kaneko Institute of Fashion and Design
-
-THE school for the visual arts. Located in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
+The Machine Intelligence Research Unit (MIRI): Also [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). frequently raided/assassinated by Netwatch, unabashedly pro-Singularity. No frie#
 
 ## The Pennington School
 
