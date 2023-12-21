@@ -1,8 +1,4 @@
-[People (2365)](https://github.com/kaseido/4thInternational/wiki/People)
-
 [Places](https://github.com/kaseido/4thInternational/wiki/Places)
-
-[Plots](https://github.com/kaseido/4thInterstellar/wiki/Plots)
 
 [Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
 
@@ -15,5 +11,11 @@
 * [Culture & Entertainment](https://github.com/kaseido/4thInterstellar/wiki/Culture-&-Entertainment)
 
 [Meta](https://github.com/kaseido/4thInternational/wiki/Meta)
+
+# 2365
+
+[Plots (2365)](https://github.com/kaseido/4thInterstellar/wiki/Plots)
+
+[People (2365)](https://github.com/kaseido/4thInternational/wiki/People)
 
 [Episode Recaps](https://github.com/kaseido/4thInternational/wiki/Episode-Recaps)
