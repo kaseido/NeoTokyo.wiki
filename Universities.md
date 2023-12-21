@@ -2,6 +2,13 @@
 
 ## [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Shimizu-University) 
 
+## The Kaneko Institute of Fashion and Design
+
+_The_ school for the material arts. More avant-garde than its rival at Shimizu University
+
+Professor Rachel Granger
+Associate Professor Cydonia Wren
+Adjunct Professor Tragic Aspect
 
 ## Ishikawa University
 
@@ -11,7 +18,9 @@ Located in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-Cit
 
 ### Professor Matsuoka Tomiichi, fashion historian.
 
-### The Machine Intelligence Research Unit (MIRI): Also [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). frequently raided/assassinated by Netwatch, unabashedly pro-Singularity. No frie#
+### The Machine Intelligence Research Unit (MIRI)
+
+Also [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). frequently raided/assassinated by Netwatch, unabashedly pro-Singularity. No frie#
 
 ## The Pennington School
 
