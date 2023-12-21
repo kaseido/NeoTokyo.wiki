@@ -1,4 +1,4 @@
-[People](https://github.com/kaseido/4thInternational/wiki/People)
+[People (2365)](https://github.com/kaseido/4thInternational/wiki/People)
 
 [Places](https://github.com/kaseido/4thInternational/wiki/Places)
 
