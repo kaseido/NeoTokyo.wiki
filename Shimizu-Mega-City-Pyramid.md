@@ -8,6 +8,6 @@ Population formerly 1 million, now unknown, mostly squatters.
 
 Survivors evacuated mostly to Old Dome and to the surrounding Sprawl. 
 
-Its sprawl is home to [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University) and a secret (not that there's any other kind) [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch) facility. 
+Its sprawl is home to the relocated [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University).
 
 
