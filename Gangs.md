@@ -1,5 +1,13 @@
 # Gangs
 
+## Triads
+
+### [Wo Shing Wo](https://en.wikipedia.org/wiki/Wo_Shing_Wo)
+
+Tardis Chung-Wing
+
+The Chung-Wing extended family controls the Little Tangshan neighborhood in Koto City. Tardis is - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren. 
+
 ## Sailor Scouts
 
 Still largely unknown to the Team. Vir's sister is a Sailor Jupiter with them. Apparently their kittyborg, Luna, thinks they're being influenced by some outsider to do things some in the gang don't approve of. 
