@@ -1,4 +1,4 @@
-# Odaiba
+# Odaiba Island
 
 The spaceport (and foreigner enclave) is on an artificial island in the Harbor.
 
