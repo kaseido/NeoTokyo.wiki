@@ -7,8 +7,11 @@
 _The_ school for the material arts. More avant-garde than its rival at Shimizu University
 
 Professor Rachel Granger
+
 Associate Professor Cydonia Wren
+
 Adjunct Professor Tragic Aspect
+
 
 ## Ishikawa University
 
