@@ -1,8 +1,13 @@
 # Old Dome
 
-The first city on NeoTokyo, built for 1 million, current population 0.4 million. 
+The first city on NeoTokyo, built for 1 million, current population 0.6 million, up significantly from before the War: refugees from the other bombed arcologies moved in. 
 
-The actual dome around the arcology building was torn down 175 years ago, as construction began on The Spire. 
+Bombed by the Dominion, but the first settlement was built tough: it survived the attack more or less intact. The Dome has been rebuilt, in armor-grade transparisteel. 
+
+Given that the dome and holographic projection of the former Spire look remarkably like a middle finger being given to the cosmos, a lot of locals are calling it The Fist these days. 
+
+
+The original dome around the arcology building was torn down 189 years ago, as construction began on The Spire. 
 
 40 square miles of surface area (population density 25,000/sq mi) (vs Manhattan 22.8 sq mi for 1.632 million people)
 
@@ -44,11 +49,13 @@ Focus of gentrifiers and Reclaimers. The Nook, Inc. Islands are here, as is [Hay
 
 Residential for day-workers in The Spire. Gentrified, not entirely safe: the tiny bits of prosperity are all too visible to Domers with nothing, and the targets a bit too soft. Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school). 
 
-## The Spire 
+## The Spire (until 2372)
 
-Built when the Dome came down: 200 stories, through the center of the original structure, and the tallest building on the planet. All luxury corp living/working, completely sealed off from the arcology. THE prestige address for old money, despite it being relatively old and surrounded by a slum-hive. The parts that cut through Old Dome are sealed, aside from Metro passages. 
+Now a 200 story holographic projection, over a memorial park in the center of Old Dome. 
 
-Unlike other buildings on the planet, floors are numbered from the top down. Just so it's clear where you rank. 
+Built when the Dome came down: 200 stories, through the center of the original structure, and was the tallest building on the planet. All luxury corp living/working, completely sealed off from the arcology. THE prestige address for old money, despite it being relatively old and surrounded by a slum-hive. The parts that cut through Old Dome were sealed, aside from Metro passages. 
+
+Unlike other buildings on the planet, floors were numbered from the top down. Just so it's clear where you rank. 
 
 ## Dome Ops
 
