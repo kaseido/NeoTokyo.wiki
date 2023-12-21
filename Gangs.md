@@ -6,13 +6,13 @@
 
 Tardis Chung-Wing
 
-The Chung-Wing extended family controls the Little Tangshan neighborhood in Koto City. Tardis is - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren. 
+The Chung-Wing extended family controls the Little Tangshan neighborhood in [Koto City](https://github.com/kaseido/4thInterstellar/wiki/Koto-City). Tardis is - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren. 
 
-## Sailor Scouts
+## Sailor Scouts (2363)
 
 Still largely unknown to the Team. Vir's sister is a Sailor Jupiter with them. Apparently their kittyborg, Luna, thinks they're being influenced by some outsider to do things some in the gang don't approve of. 
 
-## Princesses
+## Princesses (2363)
 
 "Snow" is [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre)'s agent, and in command of a squad, both combat and support. They've got "Mandalorian" combat kit - a lot heavier than the usual street gang knives and cheap SMGs. Interesting. 
 
@@ -22,7 +22,7 @@ The Street Queens (and Kings, and Monarchs) are a gang of non-gender-conforming 
 
 Carbide did a solid for a member (Glory) on the Metro, who offered up contact information and a favor. 
 
-## The Napalm Freaks
+## The Napalm Freaks (2363)
 
 Boostergang. 
 
@@ -38,7 +38,7 @@ Tsveta Vecherniy, Old Dome Fixer
 
 Mina Sinchaloy, sniper
 
-## ~~Blue 12~~
+## ~~Blue 12 (2363)
 A "gang" that was basically a plausibly-deniable corporate-enforcer squad. Usually do kneecaps, collections, and minor arson. Not who you want in a standup fight. Wiped out in the Battle of Tentacle Temple by Church forces backed with the Gorn. 
 
 Suntory Mace, "Fixer" - or corp stooge, since his contracts basically come to him. Non-combatant. 
