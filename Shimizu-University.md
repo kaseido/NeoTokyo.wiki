@@ -4,6 +4,10 @@ Overall the best university on NeoTokyo, though Ishikawa University begs to diff
 
 Located in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
+## The Yang Shi-Ja School For Personal Design
+
+Traditionalists. Too influenced by the Earth parent cultures and suspicious of anything designed after 2265. 
+
 ## The Land School/Cybernetic Culture Research Unit
 
 Ground zero of [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). Chance held her nose and got a Masters in Accelerationist Studies from them. [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi)) is currently in the Masters program in Synthetic Computing ("we can't say AI, but AI"). 
