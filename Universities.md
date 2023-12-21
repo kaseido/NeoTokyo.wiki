@@ -9,9 +9,9 @@ Rivals of SU: open warfare is a popular student pastime. Tends to draw more offw
 
 Located in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
 
-Professor Matsuoka Tomiichi, fashion historian.
+### Professor Matsuoka Tomiichi, fashion historian.
 
-The Machine Intelligence Research Unit (MIRI): Also [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). frequently raided/assassinated by Netwatch, unabashedly pro-Singularity. No frie#
+### The Machine Intelligence Research Unit (MIRI): Also [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). frequently raided/assassinated by Netwatch, unabashedly pro-Singularity. No frie#
 
 ## The Pennington School
 
