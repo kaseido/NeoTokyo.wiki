@@ -1,5 +1,7 @@
-# Yamato Station
+# Yamato Station (2365)
 ![](https://github.com/kaseido/4thInterstellar/blob/main/Yamato%20Station.jpg)
+
+Destroyed in Dominion attack, 2372. 
 
 NeoTokyo's gateway to the stars, built at the same time as landfall and substantially cannibalized from the transport ships. It's 250 years old, but the customer-facing parts are state of the art, and utterly luxurious. The parts the paying customers don't see, not so much. 
 
