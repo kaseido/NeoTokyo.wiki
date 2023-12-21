@@ -1,6 +1,6 @@
-# People
+# People (2365)
 
-## Player Characters (2365)
+## Player Characters
 
 ### [Carbide](https://github.com/kaseido/4thInternational/wiki/Carbide)
 
