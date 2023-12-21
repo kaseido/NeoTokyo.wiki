@@ -1,4 +1,4 @@
-# Lavigne Arcology
+# Lavigne Arcology (destroyed)
 
 Destroyed in the Dominion bombing, 2372. 
 
