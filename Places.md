@@ -6,13 +6,13 @@
 
 ## [Odaiba Island ](https://github.com/kaseido/4thInternational/wiki/Odaiba-Island)
 
-## [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
+## [Shimizu Mega-City Pyramid (ruins)](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
 ## [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
 
-## [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
+## [Lavigne Arcology (destroyed)](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
 
-## [Yamato Station](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station)
+## [Yamato Station (destroyed)](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station)
 
 ## [Baikonur Industrial Zone](https://github.com/kaseido/4thInterstellar/wiki/Baikonur-Industrial-Zone)
 
