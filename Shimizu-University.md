@@ -8,6 +8,8 @@ Located in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInterna
 
 Traditionalists. Too influenced by the Earth parent cultures and suspicious of anything designed after 2265. 
 
+Professor Fan Feng-Rong
+
 ## The Land School/Cybernetic Culture Research Unit
 
 Ground zero of [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). Chance held her nose and got a Masters in Accelerationist Studies from them. [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi)) is currently in the Masters program in Synthetic Computing ("we can't say AI, but AI"). 
