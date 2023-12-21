@@ -1,6 +1,6 @@
 # People
 
-## Player Characters
+## Player Characters (2365)
 
 ### [Carbide](https://github.com/kaseido/4thInternational/wiki/Carbide)
 
@@ -36,8 +36,3 @@ Holonovela writer/director, holographic event designer.
 ### Mango
 
 Kittyborg, in charge of a litter of augmented kittens and another litter of augmented humans. The kittens can mostly take care of themselves; the humans are hapless. And their garden is ass. 
-
-
-## [Enemies](https://github.com/kaseido/4thInternational/wiki/Enemies#personal)
-
-## [Recurring Minor NPCs](https://github.com/kaseido/4thInterstellar/wiki/Recurring-Minor-NPCs)
