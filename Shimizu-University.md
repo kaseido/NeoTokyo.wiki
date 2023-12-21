@@ -8,7 +8,7 @@ Located in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInterna
 
 Traditionalists. Too influenced by the Earth parent cultures and suspicious of anything designed after 2265. 
 
-Professor Fan Feng-Rong
+Song Ah-Kai Professor of Cultural Design Fan Feng-Rong
 
 ## The Land School/Cybernetic Culture Research Unit
 
