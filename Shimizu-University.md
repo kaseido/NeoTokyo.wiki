@@ -4,11 +4,11 @@ Overall the best university on NeoTokyo, though Ishikawa University begs to diff
 
 Located in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
-## The Yang Shi-Ja School For Personal Design
+## The Yang Shi-Ja School For Cultural Design
 
 Traditionalists. Too influenced by the Earth parent cultures and suspicious of anything designed after 2265. 
 
-Song Ah-Kai Professor of Cultural Design Fan Feng-Rong
+Song Ah-Kai Professor of Personal Design Fan Feng-Rong
 
 ## The Land School/Cybernetic Culture Research Unit
 
