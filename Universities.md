@@ -4,7 +4,7 @@
 
 ## The Kaneko Institute of Fashion and Design
 
-_The_ school for the material arts. More avant-garde than its rival at Shimizu University
+_The_ school for the material arts. More avant-garde than its rival at Shimizu University.
 
 Professor Rachel Granger
 
