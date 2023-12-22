@@ -1,6 +1,6 @@
 # Koto City
 
-A super dense skyscraper development filling the rest of the peninsula and spilling out into Neo Harbor, Southeast of [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome).
+A super dense, skyscraper-heavy, city of 3.2 million people, filling the rest of the peninsula south of [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome) and spilling out into the harbor. 
 
 Currently what passes for a capital city, after [the fall of The Spire](https://github.com/kaseido/NeoTokyo/wiki/History#the-dominion-warthe-last-uprising). All the [Continuing Committee corps](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)) have headquarters here, with maximum-security covert "governance" facilities all over town. 
 
@@ -9,8 +9,6 @@ A combination of gradually-improved favela snaking around corporate high-rises, 
 The local Google Maps equivalent is iffy: there are plenty of neighborhoods that don't want to be found. And more than a few corporate black sites. If you don't have GPS coordinates, good luck ever finding them. 
 
 Extensive network of [the Metro](https://github.com/kaseido/4thInternational/wiki/Old-Dome#the-metro)
-
-3.2 million people. 
 
 
 ## Neighborhoods
