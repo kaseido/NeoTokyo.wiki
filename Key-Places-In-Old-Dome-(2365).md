@@ -2,6 +2,10 @@
 
 ## [Heywood Heights](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights)
 
+## New Leaf
+
+Newly-built, secure, planned community for plushie synths. Owned by Nook, Inc., managed by the Happy Home Academy (their Heavy Weapons Squad is a force to be reckoned with). As of 2365, Isabelle, VP of Resident Services for Nook, Inc., was dating Ebit, and a recurring client of The Team. 
+
 # Businesses
 
 ## [Sapphire Harmony Healing](https://github.com/kaseido/NeoTokyo/wiki/Sapphire-Harmony-Healing)
