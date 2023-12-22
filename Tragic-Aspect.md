@@ -14,7 +14,7 @@ Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4
 
 Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
 
-### Chance Aspect
+### [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
 
 Older sister, heavy-hitting academic. They don't really travel in the same circles.  
 
