@@ -19,6 +19,7 @@ Welcome to the NeoTokyo wiki!
 
 ### [The Continuing Committee (the mega-corps)](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps))
 
+## [General Background](https://github.com/kaseido/NeoTokyo/wiki/General-Background)
 
 # 2365
 
