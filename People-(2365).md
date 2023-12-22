@@ -36,4 +36,6 @@ Holonovela writer/director, holographic event designer.
 
 Kittyborg, in charge of a litter of augmented kittens and another litter of augmented humans. The kittens can mostly take care of themselves; the humans are hapless. And their garden is ass. 
 
+## [Recurring Minor NPCs (2365(](https://github.com/kaseido/NeoTokyo/wiki/Recurring-Minor-NPCs-(2365))
+
 ## [Enemies](https://github.com/kaseido/NeoTokyo/wiki/Enemies)
