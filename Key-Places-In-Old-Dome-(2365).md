@@ -4,7 +4,7 @@
 
 ## New Leaf
 
-Newly-built, secure, planned community for plushie synths. Owned by Nook, Inc., managed by the Happy Home Academy (their Heavy Weapons Squad is a force to be reckoned with). As of 2365, Isabelle, VP of Resident Services for Nook, Inc., was dating Ebit, and a recurring client of The Team. 
+Newly-built, secure, planned community for plushie synths. Owned by Nook, Inc., managed by the Happy Home Academy.
 
 # Businesses
 
@@ -14,7 +14,13 @@ Newly-built, secure, planned community for plushie synths. Owned by Nook, Inc., 
 
 His prices are so low, they're INSANE!!!!
 
+## Nook, Inc. 
 
+Reclaiming property in Old Dome, turning it into gated communities for plushie synths, expanding into communities catering to other synths and discriinated-against-but-wealthy populations. 
+
+Management subsidiary, The Happy Home Academy (their Heavy Weapons Squad is a force to be reckoned with).
+
+As of 2365, Isabelle, VP of Resident Services for Nook, Inc., was dating Ebit, and a recurring client of The Team. 
 
 # Nightclubs
 
