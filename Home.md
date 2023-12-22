@@ -1,12 +1,13 @@
 Welcome to the NeoTokyo wiki!
 
-# 2380
+# 2380 
+
 
 ## People
 
 ## Places
 
-### Institutions
+## Institutions
 
 
 # 2365
