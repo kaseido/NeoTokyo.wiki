@@ -2,6 +2,12 @@
 
 ## [Heywood Heights](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights)
 
+# Businesses
+
+## [Sapphire Harmony Healing](https://github.com/kaseido/NeoTokyo/wiki/Sapphire-Harmony-Healing)
+
+
+
 # Nightclubs
 
 ## The Asylum
