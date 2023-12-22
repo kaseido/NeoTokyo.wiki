@@ -1,3 +1,7 @@
+## [Antione le Tellier-St. Pierre](https://github.com/kaseido/NeoTokyo/wiki/Antoine-le-Tellier-St.-Pierre)
+
+## [Bai Wen-Yi](https://github.com/kaseido/NeoTokyo/wiki/Bai-Wen-Yi)
+
 ## [Dr. Goodbytes](https://github.com/kaseido/4thInternational/wiki/Dr.-Goodbytes)
 
 ## [Ebit](https://github.com/kaseido/4thInternational/wiki/Ebit)
@@ -12,9 +16,11 @@
 
 VP of Resident Services for Nook, Inc. A plush anthro shih tzu. Another satisfied client. 
 
+## Isolde Foxwell
+
+Up and coming young exec (age 28) at [TFS Specialized Defense](https://github.com/kaseido/4thInternational/wiki/Corps#tfs-specialized-defense). Loves her borrowed Gorn shocktroopers, sent over a basket of live choolate covered crickets as a get-well gift. Had an, er, blast at the Battle of Tentacle Temple. Got all her people safely to Trauma Team.
 
 ## [Kenji Kirilenko](https://github.com/kaseido/4thInternational/wiki/Kenji-Kirilenko)
-
 
 ## Mister Snuggles
 House doctor for the kittyborg. Dropout from the [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University). cybernetics Masters program, ages ago. Installed Paragons internal catbrain emulator. Currently working with [NeuralNymph](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)) on.... something. 
@@ -33,29 +39,13 @@ VP, Real Assets Group, [Odaiba Securities](https://github.com/kaseido/4thInterna
 
 Member of the [Princesses](https://github.com/kaseido/4thInterstellar/wiki/Gangs#princesses) posergang. Apparently in the employ of someone at [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals) who's presenting themselves as an ally to Paragon. 
 
+## [Stephane-Louis St. Pierre](https://github.com/kaseido/NeoTokyo/wiki/Stephane-Louis-St.-Pierre)
+
 ## [Thieu Linvaa (Netwatch)](https://github.com/kaseido/4thInterstellar/wiki/Thieu-Linvaa)
 
-## Isolde Foxwell
+## [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#ceo-tiffany-nguyen)
 
-Up and coming young exec (age 28) at [TFS Specialized Defense](https://github.com/kaseido/4thInternational/wiki/Corps#tfs-specialized-defense). Loves her borrowed Gorn shocktroopers, sent over a basket of live choolate covered crickets as a get-well gift. Had an, er, blast at the Battle of Tentacle Temple. Got all her people safely to Trauma Team.
+## [Zhessa](https://github.com/kaseido/NeoTokyo/wiki/Zhessa)
 
-# Deceased
 
-## Arik Moneaux
-
-"Deceased." Nanotech designer for [MureNano](https://github.com/kaseido/4thInternational/wiki/Corps#murenano). Married to Lachlan Waring. 
-
-## Lachlan Waring
-
-"Deceased." Sculptor, well-known in corporate circles for intriguing but innocuous executive-office pieces. Married to Arik Moneaux.
-
-## Marcus Ashworth
-
-Deceased. Former VP of Client Services for [The Horizon Group](https://github.com/kaseido/4thInternational/wiki/Corps#the-horizon-group). Blackmailer, sex-slaver - run of the mill corp VP in other words. Terminated with extreme prejudice due to bad PR over blackmailing clients. 
-
-# Unmet
-
-## Minerva Hartjen, MD, Phd
-
-In 2366, sugeon and biomedical researcher (age 44) at [CranioSys Integrated Services](https://github.com/kaseido/4thInternational/wiki/Corps#craniosys-integrated-services)
 
