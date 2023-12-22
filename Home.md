@@ -2,6 +2,8 @@
 
 [Institutions](https://github.com/kaseido/4thInternational/wiki/Institutions)
 
+* [Universities](https://github.com/kaseido/4thInterstellar/wiki/Universities)
+
 * [MegaCorps](https://github.com/kaseido/4thInterstellar/wiki/The-Temporary-Committee-(the-MegaCorps))
 
 * [Gangs](https://github.com/kaseido/4thInternational/wiki/Gangs)
