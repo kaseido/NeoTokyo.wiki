@@ -18,6 +18,6 @@ Welcome to the NeoTokyo wiki!
 
 ## People
 
-## Episode Recaps
+## [Episode Recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps)
 
 # [Meta](https://github.com/kaseido/NeoTokyo/wiki/Meta)
