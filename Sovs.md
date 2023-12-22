@@ -1,12 +1,12 @@
 # Sovs
 
-Everybody needs a sov, and a sov passport. If you don’t have one paid-up when you’re stopped, you can be conscripted for a work gang. Or just shot. And you can’t get an immigration visa from an offworld government like the Federation without an exit visa from your sov. 
+You don't _have_ to have a sov ID. I't just that if you don’t have one paid-up when you’re stopped, you can be conscripted for a work gang. Or just shot. 
 
 Some sovs are territorial, and you need a visa to enter/exit. Most, like the corp sovs, are distributed, but you’ll want to keep up on who your sov is fighting with this afternoon: your Agent gives you realtime bulletins. 
 
 ### DA: Dome Administration
 
-By default, Domers are DA Sov. Brown is the lowest level of citizen: that gets you the right to breathe the air, drink the water, crap in the toilets. 
+By default, Old Dome residents are DA Sov. Brown is the lowest level of citizen: that gets you the right to breathe the air, drink the water, crap in the toilets. 
 
 ((DA Brown pricing is the RED manual container pricing.)) 
 
@@ -14,11 +14,7 @@ Green gets you some emergency services calls, Blue more, Gold a Trauma Team. Any
 
 ### The Fourth Interstellar 
 
-A recognized Sov, one of the oldest non-corp sovs. It gets you a really pretty good disability and pension plan, and you can call on teams for anti-strike breaking, picket protection, that sort of thing. It’s pretty sorry-ass coverage for day to day. You get all the benefits as a Party member anyway, so most people go that route and pick a sov for geographic reasons or better benefits plans. Lots of the 30s oldtimers carry the passport, though, just for show, and supplement with insurance. Night and Chance are 4I sov, no way for Friction (she’s Shimizu University alumni sov). 
-
-### Netwatch 
-
-Recognized and backchannel-supported by the Federation, who sees them as the first line of defense against rogue AI. Netwatch citizens may live among you, but they’ve got latinum-plated coverage for everything. 
+A recognized Sov, one of the oldest non-corp sovs. It gets you a really pretty good disability and pension plan, and you can call on teams for anti-strike breaking, picket protection, that sort of thing. They don't contract with TraumaTeam, but with a network of independent medical providers. Of course. 
 
 ### The Ummat al-Nujum
 
@@ -28,7 +24,7 @@ Recognized and backchannel-supported by the Federation, who sees them as the fir
 
 ### The Crown-in-Exile 
 
-Available as a sov for anyone willing to swear allegiance to the Dear Mother Tsarina, Eudoxia Vasilievna, By The Grace of God Autocrat of All The Russias – and pay an entirely negligible tithe, truly, it is beneath us even to speak of such things. 
+Available as a sov for anyone willing to swear allegiance to the Tsar In Exile Alexander IX, By The Grace of God Autocrat of All The Russias – and pay an entirely negligible tithe, truly, it is beneath us even to speak of such things. 
 
 ### The Accelerationist Collective
 
@@ -36,5 +32,5 @@ Most of your taxes go to the endless war against Netwatch. Great data plan, thou
 
 ### The Traditional Workers Party
 
-the main fashy sov. Officially been at war with the 4I for centuries. 
+The main fashy sov. Officially been at war with the 4I for centuries. 
 
