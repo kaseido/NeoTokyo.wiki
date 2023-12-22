@@ -26,4 +26,12 @@ When the Dominion invaded the Federation, unsurprisingly, the Federation felt no
 
 The bombardment led to general strikes and an attempt, led by the 4I, to re-establish civilian government. It was ruthlessly repressed by the Temporary Committee, which refashioned itself as the [Continuing Committee](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)). 
 
-Where NeoTokyo attitudes toward the Federation before were mostly casual contempt, now there's a fiery loathing. There's a reason that the Spire Memorial Hologram looks like a middle finger raised to the skies. 
+Where NeoTokyo attitudes toward the Federation before were mostly casual contempt, now there's a fiery loathing. There's a reason that the Spire Memorial Hologram looks like a middle finger raised to the skies
+
+# Now
+
+The 300th Anniversary celebrations in 2376 were almost entirely a corporate show for the media, under maximum security. No actual fun was had. 
+
+Things have been picking up since then: the abandonment of the arcologies led to a construction boom and nearly full employment for the first time in centuries. It's still going on, especially in Koto City and the Sprawl around the ruins of the Shimizu Mega-City Pyramid. 
+
+Ordinary folks have money to spend, and the bars and clubs have been full. New Years Day 304 is promising to be a genuine celebration - which, in NeoTokyo fashion, means a good bit of old-school rioting and firing guns in the air.  
