@@ -1,6 +1,6 @@
 # Chance Aspect
 
-![](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
+![](https://github.com/kaseido/NeoTokyo/wiki/new chance aspect.jpeg
 
 Chance is barely scraping out a living as a blogger, but that’s okay. Even when she’s got a lease somewhere, she’s usually sleeping on the floor of a 4I hangout, or on [Night's](https://github.com/kaseido/4thInternational/wiki/Night) sofa. Mostly Night’s sofa. Well, nearly entirely.
 
