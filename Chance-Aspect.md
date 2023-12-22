@@ -13,6 +13,8 @@ Distance PhD from the London School of Economics, on top of two Masters degrees 
 
 Her most recent book, an analysis of galactic economic trends after the Dominion War, predicted a Federation descent into isolationism and crypto-fascism, and the rise of the Ferengi Alliance as the galaxy's dominant power. The Ferengi expressed their gratitude quite materially, but she's even less welcome at Earth universities than she was before. 
 
+Formerly chief ideologist for [the Fourth Interstellar](https://github.com/kaseido/NeoTokyo/wiki/The-Fourth-Interstellar), broke ties after the death of her longtime partner [Night](https://github.com/kaseido/NeoTokyo/wiki/Night) in the 2373 Uprising. 
+
 
 ## 2365
 
