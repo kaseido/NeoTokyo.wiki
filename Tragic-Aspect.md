@@ -1,7 +1,7 @@
 
 Age 32. 
 
-Owner of Tragic, a high-end jewelry and body art boutique in [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City). , featuring quite a bit of her own work. 
+Owner of Tragic, a high-end jewelry and body art boutique in [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City), featuring quite a bit of her own work. 
 
 [KIFD](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design) alum and adjunct instructor in entrepreneurship, a protege of Professor Granger.
 
