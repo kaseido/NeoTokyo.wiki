@@ -28,7 +28,7 @@ The bombardment led to general strikes and an attempt, led by the 4I, to re-esta
 
 Where NeoTokyo attitudes toward the Federation before were mostly casual contempt, now there's a fiery loathing. There's a reason that the Spire Memorial Hologram looks like a middle finger raised to the skies
 
-# Now
+# Now (2380)
 
 The 300th Anniversary celebrations in 2376 were almost entirely a corporate show for the media, under maximum security. No actual fun was had. 
 
