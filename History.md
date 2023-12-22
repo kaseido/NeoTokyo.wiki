@@ -30,7 +30,7 @@ Where NeoTokyo attitudes toward the Federation before were mostly casual contemp
 
 # Now (2380)
 
-The 300th Anniversary celebrations in 2376 were almost entirely a corporate show for the media, under maximum security. No actual fun was had. 
+The 300th anniversary of the planet's founding in 2377 took place in the aftermath of The Last Uprising and the corporate cleansing of rebels. The commemorative celebrations were almost entirely a corporate show for the media, under maximum security. No actual fun was had. 
 
 Things have been picking up since then: the abandonment of the arcologies led to a construction boom and nearly full employment for the first time in centuries. It's still going on, especially in Koto City and the Sprawl around the ruins of the Shimizu Mega-City Pyramid. 
 
