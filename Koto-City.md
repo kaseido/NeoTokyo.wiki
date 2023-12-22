@@ -22,3 +22,9 @@ Little Parnassus: the [Gorn](https://github.com/kaseido/4thInternational/wiki/Al
 [Singularity University](https://github.com/kaseido/4thInternational/wiki/Universities#singularity-university)
 
 [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design).
+
+## Businesses
+
+## [Ryokan Tarawaya](https://www.insidekyoto.com/a-night-at-tawaraya-japans-finest-ryokan)
+
+Tucked away in a residential neighborhood in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)
