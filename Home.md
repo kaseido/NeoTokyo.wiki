@@ -20,4 +20,4 @@ Welcome to the NeoTokyo wiki!
 
 ## Episode Recaps
 
-# Meta
+[Meta](https://github.com/kaseido/NeoTokyo/wiki/Meta)
