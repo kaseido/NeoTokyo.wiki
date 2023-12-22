@@ -1,6 +1,6 @@
 # Meta
 
-## House Rules and Addenda
+## House Rules
 
 1. There are no Night Markets: there are stores.  
 
