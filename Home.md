@@ -5,6 +5,10 @@ Welcome to the NeoTokyo wiki!
 
 ## People
 
+### Player Characters
+
+### Major NPCs
+
 ## Places
 
 ## Institutions
