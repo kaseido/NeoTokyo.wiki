@@ -12,7 +12,7 @@
 
 6. [Spreadsheet of Drugs](https://docs.google.com/spreadsheets/d/1blUJlTZC3t8Z7RUF2MAyTqINfwZTg1_u7jxLI3yyLCo/edit#gid=0)
 
-# Addenda
+## Addenda
 
 ### Painstik
 
@@ -30,13 +30,13 @@ Very Heavy Pistol, plus [effects TBD]
 
 Automatic Rifle, plus [effects TBD]
 
-## Random Bits
+# Random Bits
 
 * OOC’ly, NeoBucks are Eurobucks for pricing per the Cyberpunk Red manual.
 
 * Pretty much any tech in the Cyberpunk RED manual works, with the addition of legitimate stun-phasers and expensive black market Federation and Klingon military gear, much of it ancient surplus. 
 
-## Resources
+# Resources
 
 [Cyberpunk Name Generator: ethnic, corps, screennames](https://donjon.bin.sh/scifi/name/#type=cp;cp=modern_female)
 
@@ -48,7 +48,7 @@ Automatic Rifle, plus [effects TBD]
 
 [Ocelot's Drug Generation Rules For Cyberpunk 2020](https://www.cyberpunk2020.de/2007/10/16/drug-lab-101-ocelots-drug-generation-rule-for-cyberpunk-2020/)
 
-## Roleplaying Cyberpsychosis
+# Roleplaying Cyberpsychosis
  
 ### Empathy 2
 
