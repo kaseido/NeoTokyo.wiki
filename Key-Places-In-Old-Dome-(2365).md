@@ -4,7 +4,7 @@
 
 ## New Leaf
 
-Newly-built, secure, planned community for plushie synths. Owned by Nook, Inc., managed by the Happy Home Academy.
+Newly-built (as of 2365), secure, planned community for plushie synths. Owned by Nook, Inc., managed by the Happy Home Academy.
 
 # Businesses
 
