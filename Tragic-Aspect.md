@@ -8,11 +8,11 @@ Age 32. [KIFD](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-
 
 ### Cryptic Aspect
 
-Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
+Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2373)
 
 ### MaryLou Aspect
 
-Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
+Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2373)
 
 ### [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
 
