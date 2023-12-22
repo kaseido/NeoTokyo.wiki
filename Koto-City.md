@@ -17,14 +17,14 @@ Little Parnassus: the [Gorn](https://github.com/kaseido/4thInternational/wiki/Al
 
 ## Universities
 
-[Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university) 
+### [Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university) 
 
-[Singularity University](https://github.com/kaseido/4thInternational/wiki/Universities#singularity-university)
+### [Singularity University](https://github.com/kaseido/4thInternational/wiki/Universities#singularity-university)
 
-[Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design).
+### [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design).
 
 ## Businesses
 
-## [Ryokan Tarawaya](https://www.insidekyoto.com/a-night-at-tawaraya-japans-finest-ryokan)
+### [Ryokan Tarawaya](https://www.insidekyoto.com/a-night-at-tawaraya-japans-finest-ryokan)
 
 Tucked away in a residential neighborhood in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City)
