@@ -5,9 +5,11 @@
 
 Age 40. 
 
-Political economist – and actually one of the leading anarcho-socialist theoreticians in known space.
+Political economist – and actually one of the leading anarcho-socialist theoreticians in known space. 
 
-Will never admit to her distance PhD from the London School of Economics, on top of two Masters degrees from Shimizu University, in Corporate Management and Accelerationist Studies (as part of her Know Your Enemy program).
+Holds the Ebit Chair of Political Economy at Shimizu University, and is a regular talking head on the more daring economic news vids. 
+
+Distance PhD from the London School of Economics, on top of two Masters degrees from Shimizu University, in Corporate Management and Accelerationist Studies (as part of her Know Your Enemy program).
 
 Her most recent book, an analysis of galactic economic trends after the Dominion War, predicted a Federation descent into isolationism and crypto-fascism, and the rise of the Ferengi Alliance as the galaxy's dominant power. The Ferengi expressed their gratitude quite materially, but she's even less welcome at Earth universities than she was before. 
 
