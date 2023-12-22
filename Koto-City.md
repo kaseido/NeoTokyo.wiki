@@ -13,7 +13,9 @@ Extensive network of [the Metro](https://github.com/kaseido/4thInternational/wik
 
 ## Neighborhoods
 
-Little Parnassus: the [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, including substantial docklands: the Gorn run a lot of the fishing industry. 
+Little Harbin: Working class neighborhood, small shops and bars. Under the protection of [Wo Shing Wo](https://github.com/kaseido/NeoTokyo/wiki/Gangs#wo-shing-wo).
+
+Parnassus: the [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, including substantial docklands: the Gorn run a lot of the fishing industry. 
 
 ## Universities
 
