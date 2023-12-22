@@ -27,10 +27,8 @@ Welcome to the NeoTokyo wiki!
 
 # 2365
 
-## [People (2365)](https://github.com/kaseido/NeoTokyo/wiki/People-(2365))
+### [People (2365)](https://github.com/kaseido/NeoTokyo/wiki/People-(2365))
 
-## [Plots](https://github.com/kaseido/NeoTokyo/wiki/Plots)
+### [Plots](https://github.com/kaseido/NeoTokyo/wiki/Plots)
 
-## [Episode Recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps)
-
-## [Culture & Entertainment](https://github.com/kaseido/NeoTokyo/wiki/Culture-&-Entertainment)
+### [Episode Recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps)
