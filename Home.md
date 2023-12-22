@@ -11,11 +11,13 @@ Welcome to the NeoTokyo wiki!
 
 ## [Places](https://github.com/kaseido/NeoTokyo/wiki/Places)
 
-### [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City)
+[Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City)
 
 ## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
 
 ### [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities)
+
+[The Kaneko Institute of Fashion and Design](https://github.com/kaseido/NeoTokyo/wiki/The-Kaneko-Institute-of-Fashion-and-Design)
 
 ### [Gangs](https://github.com/kaseido/NeoTokyo/wiki/Gangs)
 
