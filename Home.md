@@ -13,6 +13,12 @@ Welcome to the NeoTokyo wiki!
 
 ## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
 
+### [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities)
+
+### [Gangs](https://github.com/kaseido/NeoTokyo/wiki/Gangs)
+
+### [The Continuing Committee (the mega-corps)](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps))
+
 
 # 2365
 
