@@ -11,7 +11,7 @@ Welcome to the NeoTokyo wiki!
 
 ## Places
 
-## Institutions
+## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
 
 
 # 2365
