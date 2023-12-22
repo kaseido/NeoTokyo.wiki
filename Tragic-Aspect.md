@@ -1,4 +1,4 @@
-
+![](https://github.com/kaseido/NeoTokyo/blob/main/Tragic%20Aspect.jpeg)
 Age 32. 
 
 Owner of Tragic, a high-end jewelry and body art boutique in [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City), featuring quite a bit of her own work. 
