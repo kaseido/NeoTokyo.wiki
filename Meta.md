@@ -1,41 +1,16 @@
 # Meta
 
-## Team skills at Level 5+
-
-•	Vir: deduction, perception, education, biochemistry, evasion, shoulder arms, basic tech, paramedic
-
-•	Carbide: education, street culture, metallurgy, evasion, shoulder arms, basic tech, cyber tech, electronics-security tech, first aid, land vehicle tech, pick lock, weapons tech
-
-•	Paragon: conceal/reveal object, stealth, cryptography, education, library search, corp culture, basic tech, cyber tech, electronics-security tech, forgery, pick pocket
-
-•	Star: composition, guitar, voice, human perception, personal grooming, persuasion, streetwise
-
-•	Birdseye: perception, composition, deduction, local expert Old Dome, evasion, handgun, bribery, conversation, human perception, persuasion
-
-•	Allspice: perception, brawling, evasion, melee weapon, martial arts, handgun, percussion, conversation, persuasion
-
-
 ## House Rules and Addenda
 
-1. Anything priced up to Expensive (NB500) you can just buy readily in Old Dome
+1. There are no Night Markets: there are stores.  
 
-2. Anything above that level, you can also buy readily - if you can get into The Spire, avoid security, pass shop clerk plausibility test, and get back out, or once Night has hit Level 5, arrange through her at some chance of failure and/or markup over retail, for her arranging to fall off a truck somewhere in The Spire
+2. Luck **_can_** be used on death saves
 
-3. Luck **_can_** be used on death saves
-
-4. During downtime, if you spend the week with your mentor instead of taking a side job, you can buy skill upgrades for -25%. 
+3. During downtime, if you spend the week with your mentor instead of taking a side job, you can buy skill upgrades for -25%. 
 
 5. Medtechs roll 1d10+role ability+skill.
 
 6. [Spreadsheet of Drugs](https://docs.google.com/spreadsheets/d/1blUJlTZC3t8Z7RUF2MAyTqINfwZTg1_u7jxLI3yyLCo/edit#gid=0)
-
-7. Monthly expenses: NB950 unless otherwise negotiated (see 3rd item below)
-
-	* every building pays their own DomeOps utilities bill. Since you all are sucking down power like whoa, let’s call that NB250/month each. 
-
-	* figure out your food expenses per p.377 – I figure most of you are on Good Prepak at 600/month
-
- 	* there’s a co-op fee for security, landscaping, and whatnot, per building, of NB100/month. You can pay in cash or labor. Carbide’s easily generating enough credit for all of you, and Vir’s running a bit of a surplus as well. Firebrand told Star quietly that if she hangs out with the synths at the Electric Sheeple a couple times a week, he won’t notice she’s a filthy capitalist and charge her a premium :)
 
 
 ## Random Bits
