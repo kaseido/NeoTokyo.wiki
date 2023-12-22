@@ -6,6 +6,10 @@
 
 ## [Sapphire Harmony Healing](https://github.com/kaseido/NeoTokyo/wiki/Sapphire-Harmony-Healing)
 
+## Crazy Yoshi's World of Bargains
+
+His prices are so low, they're INSANE!!!!
+
 
 
 # Nightclubs
