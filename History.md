@@ -8,7 +8,7 @@ Four ships made landfall: Moskva, Kirin, Gye-Long, and Yamato. The Von Braun and
 
 # The Liberation (2335-38)
 
-The 2330s saw numerous general strikes, in which the Fourth Interstellar played a major part. However, the mega-corporations struck back, not only crushing the worker uprisings, but completely overthrowing the civilian government, such as it was. The era is presented in "public" education as The Liberation, in which governmental tyranny was overthrown, leading to liberty for all. 
+The 2330s saw numerous general strikes, in which the [Fourth Interstellar](https://github.com/kaseido/NeoTokyo/wiki/The-Fourth-Interstellar) played a major part. However, the mega-corporations struck back, not only crushing the worker uprisings, but completely overthrowing the civilian government, such as it was. The era is presented in "public" education as The Liberation, in which governmental tyranny was overthrown, leading to liberty for all. 
 
 A consortium of the largest corporations formed an executive board, "The Temporary Committee," to coordinate global affairs - much more the [Concert of Europe](https://en.wikipedia.org/wiki/Concert_of_Europe) than the [United Nations](https://en.wikipedia.org/wiki/United_Nations). 
 
