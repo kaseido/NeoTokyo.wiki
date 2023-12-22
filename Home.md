@@ -21,8 +21,9 @@ Welcome to the NeoTokyo wiki!
 
 ### [The Continuing Committee (the mega-corps)](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps))
 
-
 ## [General Background](https://github.com/kaseido/NeoTokyo/wiki/General-Background)
+
+## [House Rules and Addenda](https://github.com/kaseido/NeoTokyo/wiki/House-Rules-and-Addenda)
 
 # 2365
 
@@ -33,5 +34,3 @@ Welcome to the NeoTokyo wiki!
 ## [Episode Recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps)
 
 ## [Culture & Entertainment](https://github.com/kaseido/NeoTokyo/wiki/Culture-&-Entertainment)
-
-# [Meta](https://github.com/kaseido/NeoTokyo/wiki/Meta)
