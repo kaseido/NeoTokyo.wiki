@@ -3,3 +3,21 @@
 Owner of Tragic, a high-end jewelry and body art boutique in Koto City, featuring quite a bit of her own work. 
 
 Age 32. [KIFD](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design) alum and adjunct instructor in entrepreneurship, a protege of Professor Granger. Has a successful boutique in [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City). 
+
+## Connections
+
+### Cryptic Aspect
+
+Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
+
+### MaryLou Aspect
+
+Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
+
+### Chance Aspect
+
+Older sister, heavy-hitting academic. They don't really travel in the same circles.  
+
+### Severe Aspect
+
+a [Whitebread](https://github.com/kaseido/4thInternational/wiki/Whitebreads) aerospace engineer working for [Lavigne Aerospace Group](https://github.com/kaseido/4thInternational/wiki/Corps#lavigne-aerospace-group).
