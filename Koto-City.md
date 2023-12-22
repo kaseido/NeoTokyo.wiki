@@ -12,4 +12,10 @@ Extensive network of [the Metro](https://github.com/kaseido/4thInternational/wik
 
 Popular with [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn), especially the beaches. 
 
-Home to [Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university), [Singularity University](https://github.com/kaseido/4thInternational/wiki/Universities#singularity-university), and the [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design).
+## Universities
+
+[Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university) 
+
+[Singularity University](https://github.com/kaseido/4thInternational/wiki/Universities#singularity-university)
+
+The [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design).
