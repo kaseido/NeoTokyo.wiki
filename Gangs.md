@@ -8,6 +8,10 @@ Tardis Chung-Wing
 
 The Chung-Wing extended family controls the Little Tangshan neighborhood in [Koto City](https://github.com/kaseido/4thInterstellar/wiki/Koto-City). Tardis is - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren. 
 
+## The Orion Syndicate
+
+Operates largely though human and human-passing intermediaries. Casemod (Cordell Wakeman) is their head frontman, if you can find him. 
+
 ## Sailor Scouts (2363)
 
 Still largely unknown to the Team. Vir's sister is a Sailor Jupiter with them. Apparently their kittyborg, Luna, thinks they're being influenced by some outsider to do things some in the gang don't approve of. 
