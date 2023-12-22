@@ -6,10 +6,18 @@ It has been conclusively disproven by NeoTokyo historians that any family member
 
 Four ships made landfall: Moskva, Kirin, Gye-Long, and Yamato. The Von Braun and Tereshkova were lost en rote, the former with all hands, the second able to evacuate before being scuttled. 
 
-# The Dominion War/The Last Uprising
+# The Liberation (2335-38)
 
-Unsurprisingly, the Federation felt no obligation to protect a world that continued to adamantly reject both membership and its values. The Dominion just passed through, destroying the orbital infrastructure, and delivering a round of orbital bombardment just to make a point. The old arcologies were hit the hardest: Lavigne was destroyed outright, Shimizu reduced to its foundations, the Spire destroyed, Old Dome largely weathered the beating. 
+The 2330s saw numerous general strikes, in which the Fourth Interstellar played a major part. However, the mega-corporations struck back, not only crushing the worker uprisings, but completely overthrowing the civilian government, such as it was. The era is presented in "public" education as The Liberation, in which governmental tyranny was overthrown, leading to liberty for all. 
 
-The bombardment led to general strikes and an attempt, led by the 4I, to re-establish civilian government. It was ruthlessly repressed by the Temporary Committee, which refashioned itself as the Permanent Committee. 
+A consortium of the largest corporations formed an executive board, "The Temporary Committee," to coordinate global affairs - much more the [Concert of Europe](https://en.wikipedia.org/wiki/Concert_of_Europe) than the [United Nations](https://en.wikipedia.org/wiki/United_Nations). 
+
+The Old Thirties, the surviving revolutionaries, remember it differently. 
+
+# The Dominion War/The Last Uprising (2374-75)
+
+Unsurprisingly, the Federation felt no obligation to protect a world that continued to adamantly reject both membership and its values. The Dominion just passed through, destroying the orbital infrastructure, and delivering a round of orbital bombardment just to make a point. The old arcologies were hit the hardest: Lavigne was destroyed outright, Shimizu reduced to its foundations, the Spire destroyed, Old Dome largely weathering the beating. 
+
+The bombardment led to general strikes and an attempt, led by the 4I, to re-establish civilian government. It was ruthlessly repressed by the Temporary Committee, which refashioned itself as the [Continuing Committee](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)). 
 
 Where NeoTokyo attitudes toward the Federation before were mostly casual contempt, now there's a fiery loathing. 
