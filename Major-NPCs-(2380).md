@@ -1,1 +1,11 @@
-dfdfs
+# KIFD
+
+## Professor Evelyn Granger
+
+## Cydonia Wren
+
+## Tragic Aspect
+
+# Connections
+
+## [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect/2b0df6b67fd987c564219f28d0e908157b873f00)
