@@ -1,6 +1,19 @@
 # Chance Aspect
 4![](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/new%20chance%20aspect.jpeg)
 
+## 2380
+
+Age 40. 
+
+Political economist – and actually one of the leading anarcho-socialist theoreticians in known space.
+
+Will never admit to her distance PhD from the London School of Economics, on top of two Masters degrees from Shimizu University, in Corporate Management and Accelerationist Studies (as part of her Know Your Enemy program).
+
+Her most recent book, an analysis of galactic economic trends after the Dominion War, predicted a Federation descent into isolationism and crypto-fascism, and the rise of the Ferengi Alliance as the galaxy's dominant power. The Ferengi expressed their gratitude quite materially, but she's even less welcome at Earth universities than she was before. 
+
+
+## 2365
+
 Chance is barely scraping out a living as a blogger, but that’s okay. Even when she’s got a lease somewhere, she’s usually sleeping on the floor of a 4I hangout, or on [Night's](https://github.com/kaseido/4thInternational/wiki/Night) sofa. Mostly Night’s sofa. Well, nearly entirely.
 
 Grew up on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology), where her parents still work as aerospace engineers. MNDA is a tech enclave, without the extremes of wealth and poverty that are the NeoTokyo norm. Her parents, like most MNDAnes, are corpier-than-thou and a bit fashy, of the “those people should just get off their drugs and their media and get a job” sort. 
