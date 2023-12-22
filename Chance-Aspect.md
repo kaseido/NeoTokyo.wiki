@@ -34,11 +34,11 @@ Will never admit to her distance PhD from the London School of Economics, on top
 
 ### Cryptic Aspect
 
-Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
+Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2373)
 
 ### MaryLou Aspect
 
-Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering)
+Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2373)
 
 ### Tragic Aspect
 
