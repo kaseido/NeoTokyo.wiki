@@ -18,4 +18,4 @@ Popular with [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn
 
 [Singularity University](https://github.com/kaseido/4thInternational/wiki/Universities#singularity-university)
 
-The [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design).
+[Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design).
