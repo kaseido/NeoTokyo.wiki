@@ -33,7 +33,7 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 
 ### Tragic
 
-[Tragic ](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)'s jewelry and body art gallery, in a very ritzy neighborhood not far from [KFID](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design). 
+[Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)'s jewelry and body art gallery, in a very ritzy neighborhood not far from [KFID](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design). 
 
 ### [Ryokan Tarawaya](https://www.insidekyoto.com/a-night-at-tawaraya-japans-finest-ryokan)
 
