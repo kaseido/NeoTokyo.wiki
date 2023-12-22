@@ -16,8 +16,8 @@ The Old Thirties, the surviving revolutionaries, remember it differently.
 
 # The Dominion War/The Last Uprising (2374-75)
 
-Unsurprisingly, the Federation felt no obligation to protect a world that continued to adamantly reject both membership and its values. The Dominion just passed through, destroying the orbital infrastructure, and delivering a round of orbital bombardment just to make a point. The old arcologies were hit the hardest: Lavigne was destroyed outright, Shimizu reduced to its foundations, the Spire destroyed, Old Dome largely weathering the beating. 
+When the Dominion invaded the Federation, unsurprisingly, the Federation felt no obligation to protect a world that continued to adamantly reject both membership and its values. The Dominion just passed through, destroying the orbital infrastructure, and delivering a round of orbital bombardment just to make a point. The old arcologies were hit the hardest: Lavigne was destroyed outright, Shimizu reduced to its foundations, the Spire destroyed, Old Dome largely weathering the beating. 
 
 The bombardment led to general strikes and an attempt, led by the 4I, to re-establish civilian government. It was ruthlessly repressed by the Temporary Committee, which refashioned itself as the [Continuing Committee](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)). 
 
-Where NeoTokyo attitudes toward the Federation before were mostly casual contempt, now there's a fiery loathing. 
+Where NeoTokyo attitudes toward the Federation before were mostly casual contempt, now there's a fiery loathing. There's a reason that the Spire Memorial Hologram looks like a middle finger raised to the skies. 
