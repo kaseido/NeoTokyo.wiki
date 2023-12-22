@@ -2,6 +2,8 @@
 
 A super dense skyscraper development filling the rest of the peninsula and spilling out into Neo Harbor, Southeast of [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome).
 
+Currently what passes for a capital city, after [the fall of The Spire](https://github.com/kaseido/NeoTokyo/wiki/History#the-dominion-warthe-last-uprising) all the [Continuing Committee corps](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps))have headquarters here. 
+
 A combination of gradually-improved favela snaking around corporate high-rises, Koto City never had a trace of urban planning. Perhaps coincidentally, it uses something like the traditional Japanese address system of regions, sub-regions, sub-sub-regions, blocks, and building numbers assigned by date of construction, not location. 
 
 The local Google Maps equivalent is iffy: there are plenty of neighborhoods that don't want to be found. And more than a few corporate black sites. If you don't have GPS coordinates, good luck ever finding them. 
