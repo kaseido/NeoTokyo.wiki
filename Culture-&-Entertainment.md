@@ -1,3 +1,13 @@
+# [Rollerball](https://en.wikipedia.org/wiki/Rollerball_(1975_film))
+
+## The Dome Demons
+Part-owned by a player cooperative, majority-owned by Nguyen Acquisitions.
+
+## The Spire Samurai
+Old franchise, owned by Big Time Sports, a subsidiary of Cheerful Rodent Empire. Popular with the wealthier classes.
+
+
+
 
 # Bands
 ## [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
