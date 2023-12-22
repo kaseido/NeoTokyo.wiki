@@ -9,7 +9,7 @@ Welcome to the NeoTokyo wiki!
 
 ### Major NPCs
 
-## Places
+##[Placse](https://github.com/kaseido/NeoTokyo/wiki/Places)
 
 ## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
 
