@@ -16,7 +16,7 @@ Welcome to the NeoTokyo wiki!
 
 # 2365
 
-## People
+## [People (2365)](https://github.com/kaseido/NeoTokyo/wiki/People-(2365))
 
 ## [Episode Recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps)
 
