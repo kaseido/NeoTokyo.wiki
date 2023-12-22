@@ -4,7 +4,7 @@
 
 ## [Cydonia Wren](https://github.com/kaseido/NeoTokyo/wiki/Cydonia-Wren)
 
-## Tragic Aspect
+## [Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)
 
 # Connections
 
