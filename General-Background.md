@@ -15,7 +15,7 @@ We begin on 289 Rand 3 Water, Stardate 43476.4 - June 23, 2366.
 
 ## [Culture & Entertainment](https://github.com/kaseido/NeoTokyo/wiki/Culture-&-Entertainment)
 
-## [History](https://github.com/kaseido/NeoTokyo/wiki/History)
+## [History & Governance](https://github.com/kaseido/NeoTokyo/wiki/History)
 
 ## Planetary System
 
