@@ -38,3 +38,7 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 ### [Ryokan Tarawaya](https://www.insidekyoto.com/a-night-at-tawaraya-japans-finest-ryokan)
 
 Tucked away in a residential neighborhood.
+
+### Softshell Productions
+
+Braindance studio specializing in synth-on-sqishie porn. 
