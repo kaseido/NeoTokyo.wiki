@@ -14,7 +14,7 @@ The Old Thirties, the surviving revolutionaries, remember it differently.
 
 A consortium of the largest corporations formed an executive board, "The Temporary Committee," to coordinate global affairs - much more the [Concert of Europe](https://en.wikipedia.org/wiki/Concert_of_Europe) than the [United Nations](https://en.wikipedia.org/wiki/United_Nations). 
 
-As the Temporary Committee consolidated power, it abolished most of the public institutions previously run by the central government. The sov system arose as a bottom-up replacement for basic services for non-corp employees, offering mutual-benefit services, security, basic education, TraumaTeam discounts, and the like. A sov ID isn't required, but you've got to be either very foolhardy or very broke not to have one: without, nobody's got your back. Of course, a corp benefit package is generally, but not always, superior. 
+As the Temporary Committee consolidated power, it abolished most of the public institutions previously run by the central government. [The sov system](https://github.com/kaseido/NeoTokyo/wiki/Sovs) arose as a bottom-up replacement for basic services, offering mutual-benefit services, security, basic education, TraumaTeam discounts, and the like. A sov ID isn't required, but you've got to be either very foolhardy or very broke not to have one: without, nobody's got your back. 
 
 The Temporary Committee did continue to run and maintain The Metro in excellent condition, as it connected the centers of power around NeoTokyo Bay. The maglev train network leading into the interior was turned over to a nonprofit, which has mostly kept it running. 
 
