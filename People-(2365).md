@@ -32,7 +32,8 @@ Fashion model, client recruiter, AI researcher, 4I
 
 Holonovela writer/director, holographic event designer. 
 
-
 ### Mango
 
 Kittyborg, in charge of a litter of augmented kittens and another litter of augmented humans. The kittens can mostly take care of themselves; the humans are hapless. And their garden is ass. 
+
+## [Enemies](https://github.com/kaseido/NeoTokyo/wiki/Enemies)
