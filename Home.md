@@ -11,6 +11,8 @@ Welcome to the NeoTokyo wiki!
 
 ## [Places](https://github.com/kaseido/NeoTokyo/wiki/Places)
 
+### [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City)
+
 ## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
 
 ### [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities)
