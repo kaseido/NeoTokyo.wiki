@@ -2,7 +2,7 @@
 
 ## Professor Evelyn Granger
 
-## Cydonia Wren
+## [Cydonia Wren](https://github.com/kaseido/NeoTokyo/wiki/Cydonia-Wren)
 
 ## Tragic Aspect
 
