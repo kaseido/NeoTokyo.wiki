@@ -19,7 +19,7 @@ Welcome to the NeoTokyo wiki!
 
 ### [Gangs](https://github.com/kaseido/NeoTokyo/wiki/Gangs)
 
-### [The Continuing Committee (the mega-corps)](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps))
+### [The Continuing Committee](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)) (the mega-corps)
 
 ## [General Background](https://github.com/kaseido/NeoTokyo/wiki/General-Background)
 
