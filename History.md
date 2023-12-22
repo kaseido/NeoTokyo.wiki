@@ -10,9 +10,13 @@ Four ships made landfall: Moskva, Kirin, Gye-Long, and Yamato. The Von Braun and
 
 The 2330s saw numerous general strikes, in which the [Fourth Interstellar](https://github.com/kaseido/NeoTokyo/wiki/The-Fourth-Interstellar) played a major part. However, the mega-corporations struck back, not only crushing the worker uprisings, but completely overthrowing the civilian government, such as it was. The era is presented in "public" education as The Liberation, in which governmental tyranny was overthrown, leading to liberty for all. 
 
+The Old Thirties, the surviving revolutionaries, remember it differently. 
+
 A consortium of the largest corporations formed an executive board, "The Temporary Committee," to coordinate global affairs - much more the [Concert of Europe](https://en.wikipedia.org/wiki/Concert_of_Europe) than the [United Nations](https://en.wikipedia.org/wiki/United_Nations). 
 
-The Old Thirties, the surviving revolutionaries, remember it differently. 
+As the Temporary Committee consolidated power, it abolished most of the public institutions previously run by the central government. The sov system arose as a bottom-up replacement for basic services for non-corp employees, offering mutual-benefit services, security, basic education, TraumaTeam discounts, and the like. A sov ID isn't required, but you've got to be either very foolhardy or very broke not to have one: without, nobody's got your back. Of course, a corp benefit package is generally, but not always, superior. 
+
+The Temporary Committee did continue to run and maintain The Metro in excellent condition, as it connected the centers of power around NeoTokyo Bay. The maglev train network leading into the interior was turned over to a nonprofit, which has mostly kept it running. 
 
 # The Dominion War/The Last Uprising (2374-75)
 
