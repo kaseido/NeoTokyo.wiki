@@ -2,6 +2,10 @@
 
 ![](https://github.com/kaseido/4thInternational/blob/main/f02d6621804de6492df63b6a553e4747.jpg)
 
+Deceased 2375, in the Last Uprising. Recruitment Secretary of the Fourth Interstellar and champion of the General Strike. 
+
+## 2365
+
 Age 23. Ace. 
 
 Her Agent is named Maria, after the socialist revolutionary gynoid from _Metropolis._
