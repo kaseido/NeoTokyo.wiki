@@ -9,11 +9,11 @@ Owner of Tragic, a high-end jewelry and body art boutique in [Koto City](https:/
 
 ### Cryptic Aspect
 
-Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2373)
+Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2374)
 
 ### MaryLou Aspect
 
-Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2373)
+Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2374)
 
 ### [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
 
