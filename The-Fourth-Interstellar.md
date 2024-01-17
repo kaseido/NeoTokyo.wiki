@@ -1,4 +1,4 @@
-# The Fourth Interstellar
+# The Fourth Interstellar (defunct as of 2380)
 
 NeoTokyo breeds factions like dogs breed fleas. Nobody’s heard of most of them. That said, the 4I has been around for ages, maybe as long as NeoTokyo itself. Generally, they’re known as folks you can go to for help if you’ve been targeted by fashies, if you’ve got word of a corp doing something egregious, or for muscle to back up a picket line. 
 
