@@ -20,7 +20,7 @@ As the Temporary Committee consolidated power, it abolished most of the public i
 
 The Temporary Committee did continue to run and maintain The Metro in excellent condition, as it connected the centers of power around NeoTokyo Bay. The maglev train network leading into the interior was turned over to a nonprofit, which has mostly kept it running. 
 
-# The Dominion War/The Last Uprising (2374-75)
+# The Dominion War/The Last Uprising (2374-76)
 
 When the Dominion invaded the Federation, unsurprisingly, the Federation felt no obligation to protect a world that continued to adamantly reject both membership and its values. The Dominion just passed through, destroying the orbital infrastructure, and delivering a round of orbital bombardment just to make a point. The old arcologies were hit the hardest: Lavigne was destroyed outright, Shimizu reduced to its foundations, the Spire destroyed, Old Dome largely weathering the beating. 
 
