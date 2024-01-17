@@ -1,6 +1,6 @@
 # The Continuing Committee
 
-The ruling council of NeoTokyo since the wars of the 2330s.
+Formerly the Temporary Committee. The ruling council of NeoTokyo since the wars of the 2330s.
 Composed of the CEOS of
 * BADI - military
 * ConBrands - food
