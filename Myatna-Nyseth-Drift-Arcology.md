@@ -8,4 +8,4 @@ neutral ground for all corps with a presence there, quite safe, engineer-level m
 
 Exanic Engineering is an aerospace subsidiary of Lavigne Aerospace Group
 
-Chance Aspect grew up here, and her parents still live there. 
+The Aspect children grew up here, and their parents still live there. 
