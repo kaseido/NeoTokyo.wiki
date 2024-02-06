@@ -15,7 +15,7 @@ Extensive network of [the Metro](https://github.com/kaseido/4thInternational/wik
 
 ## Neighborhoods
 
-### Little Harbin 
+### Little Tangshan
 
 Working class neighborhood, small shops and bars. Under the protection of [Wo Shing Wo](https://github.com/kaseido/NeoTokyo/wiki/Gangs#wo-shing-wo).
 
