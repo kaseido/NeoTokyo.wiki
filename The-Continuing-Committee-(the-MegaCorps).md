@@ -1,6 +1,8 @@
 # The Continuing Committee
 
-Formerly the Temporary Committee. The ruling council of NeoTokyo since the wars of the 2330s.
+Formerly the ruling council of NeoTokyo since the wars of the 2330s. Disbanded by the Planetary COO on New Years Day 304. 
+This doesnt' mean the corps have lost all influence, though- 
+
 Composed of the CEOS of
 * BADI - military
 * ConBrands - food
