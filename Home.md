@@ -17,8 +17,6 @@ Welcome to the NeoTokyo wiki!
 
 ### [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities)
 
-[The Kaneko Institute of Fashion and Design](https://github.com/kaseido/NeoTokyo/wiki/The-Kaneko-Institute-of-Fashion-and-Design)
-
 ### [Gangs](https://github.com/kaseido/NeoTokyo/wiki/Gangs)
 
 ### [The Continuing Committee](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)) (the mega-corps)
