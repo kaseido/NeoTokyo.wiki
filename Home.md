@@ -20,6 +20,8 @@ Welcome to the NeoTokyo wiki!
 
 ## [The Continuing Committee](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)) (the mega-corps)
 
+## [Cats](https://github.com/kaseido/NeoTokyo/wiki/Cats)
+
 ## [General Background](https://github.com/kaseido/NeoTokyo/wiki/General-Background)
 
 ## [House Rules and Addenda](https://github.com/kaseido/NeoTokyo/wiki/House-Rules-and-Addenda)
