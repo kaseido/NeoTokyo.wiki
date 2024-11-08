@@ -5,6 +5,12 @@
 
 Age 40. 
 
+As of New Year's Day, Chief Operations Officer of NeoTokyo, under Ferengi jurisdiction, perhaps as the culmination of a revenge plot over the death of her one true love in 2375 General Strike. 
+
+Rescued her idiot sister Tragic from a life of indentured servitude over an insurance scam. 
+
+
+
 Political economist – and actually one of the leading anarcho-socialist theoreticians in known space. 
 
 Holds the Ebit Chair of Political Economy at Shimizu University, and is a regular talking head on the more daring economic news vids. 
