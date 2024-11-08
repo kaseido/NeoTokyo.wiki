@@ -15,7 +15,9 @@ Professor Matsuoka Tomiichi, fashion historian.
 
 ### The Machine Intelligence Research Unit (MIRI)
 
-Also [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). frequently raided/assassinated by Netwatch, unabashedly pro-Singularity. No frie#
+Also [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). frequently raided/assassinated by Netwatch, unabashedly pro-Singularity.
+
+Maddox Allers, Senior Researcher
 
 ## The Pennington School
 
