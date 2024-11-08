@@ -2,9 +2,6 @@ Welcome to the NeoTokyo wiki!
 
 # 2380 
 
-
-## People
-
 ## [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
 
 ## [Major NPCs](https://github.com/kaseido/NeoTokyo/wiki/Major-NPCs-(2380))
