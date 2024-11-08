@@ -48,7 +48,9 @@ Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4
 
 ### Tragic Aspect
 
-Youger sister. Jewelry boutique owner, with a side gig teaching at the [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design). 
+Youger sister. Currently owning her indenture to Chance for bailing her out from the consequences of an insurance scam. Will be starting a PhD in applied ethics as a condition of her probation. 
+
+Formerly jewelry boutique owner, with a side gig teaching at the [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design). 
 
 ### Severe Aspect
 
