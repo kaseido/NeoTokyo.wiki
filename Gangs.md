@@ -2,6 +2,14 @@
 
 ## Triads
 
+Structure:
+
+![](https://github.com/kaseido/NeoTokyo/blob/main/triad%20structure.png)
+
+### The Yellow Sand Society
+
+The very black ops branch of the Triads: their cover is a standard Sov: insurance + security. 
+
 ### [Wo Shing Wo](https://en.wikipedia.org/wiki/Wo_Shing_Wo)
 
 Tardis Chung-Wing
