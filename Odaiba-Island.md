@@ -8,7 +8,8 @@ The Federation had been slow-walking permits for the construction of a new stati
 
 Currently the extensive Federation embassy complex lies vacant. Entire neighborhoods are empty - for the moment, as Ferengi are moving in and seizing houses and offices. 
 
-## [The Metro](https://github.com/kaseido/4thInternational/wiki/Old-Dome#the-metro) runs through here, but the station is currently shut down, pending removal of the border crossing infrastructure. 
+## [The Metro](https://github.com/kaseido/4thInternational/wiki/Old-Dome#the-metro)
+ runs through here, but the station is currently shut down, pending removal of the border crossing infrastructure. 
 
 Transport between Odaiba and the Mainland is currently by corporate aircraft - or enterprising Gorn fisherfolk. 
 
