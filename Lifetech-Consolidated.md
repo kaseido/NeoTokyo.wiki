@@ -2,6 +2,8 @@
 
 The major corporate owner of hospitals, biomedical research, and pharmaceutical firms. 
 
+2380 CEO, Tiffany Nguyen
+
 ## [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals)
 
 ## True Calling Counseling Associates
