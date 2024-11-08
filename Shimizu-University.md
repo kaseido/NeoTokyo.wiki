@@ -1,4 +1,4 @@
-# Shimizu University 
+# Shimizu University (DESTROYED 2374)
 
 Overall the best university on NeoTokyo, though Ishikawa University begs to differ, ocasionally with artillery. 
 
