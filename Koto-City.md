@@ -19,7 +19,7 @@ Extensive network of [the Metro](https://github.com/kaseido/4thInternational/wik
 
 Working class neighborhood, small shops and bars, blending into middle class, then luxury housing - mostly owned by ethnic Chinese "entrepreneurs." Under the protection of [Wo Shing Wo](https://github.com/kaseido/NeoTokyo/wiki/Gangs#wo-shing-wo).
 
-## Parnassus 
+### Parnassus 
 
 The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, including substantial docklands: the Gorn run a lot of the fishing industry. 
 
