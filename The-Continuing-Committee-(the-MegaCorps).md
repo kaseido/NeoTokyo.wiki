@@ -13,7 +13,6 @@ Composed of the CEOS of
 * [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) - diversified conglomerate
 * [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group) - finance
 * [Wu Media Global](https://github.com/kaseido/4thInterstellar/wiki/Wu-Media-Global) - entertainment
-* [Zephyr-Wildner Services Unlimited](https://github.com/kaseido/4thInterstellar/wiki/Zephyr-Wildner-Services-Unlimited)- services
 
 # Bondarenko Amalgamated Defense Industries (BADI)
 
