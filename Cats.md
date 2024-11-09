@@ -40,3 +40,5 @@ The most recent clowder was four days ago, in response to the expulsion of Netwa
 
 ### Mister Snuggles
 Substantially modded with cat-emulation hardware, software, and fashionware. House doctor for the kittyborg. Dropout from the [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University). cybernetics Masters program, ages ago. Installed Paragon's internal catbrain emulator in 2365. At least at one time collaborating with [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie). 
+
+### [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev)
