@@ -10,7 +10,7 @@ Composed of the CEOS of
 * [Izanami](https://github.com/kaseido/4thInterstellar/wiki/Izanami) - terraforming
 * [Lavigne Aerospace Group](https://github.com/kaseido/4thInterstellar/wiki/Lavigne-Aerospace-Group) - aerospace (dissolved 2374)
 * [Lifetech Consolidated](https://github.com/kaseido/4thInterstellar/wiki/Lifetech-Consolidated) - biomedical
-* [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions)
+* [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) - diversified conglomerate
 * [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group) - finance
 * [Wu Media Global](https://github.com/kaseido/4thInterstellar/wiki/Wu-Media-Global) - entertainment
 * [Zephyr-Wildner Services Unlimited](https://github.com/kaseido/4thInterstellar/wiki/Zephyr-Wildner-Services-Unlimited)- services
