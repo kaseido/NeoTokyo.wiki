@@ -44,3 +44,7 @@ Tucked away in a residential neighborhood.
 ### Softshell Productions
 
 Braindance studio specializing in synth-on-sqishie porn. 
+
+### St. Stalin's Takoyaki
+
+Japanese/Mexican fusion, owned and operated by the [Crown In Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown-In-Exile)
