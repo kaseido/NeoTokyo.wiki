@@ -5,7 +5,6 @@ This doesn't mean the corps have lost all influence, though - or aren't plotting
 
 After the dissolution of the Continuing Committee and associated early fallout, the major corps are: 
 
-* [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) - military
 * [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) - entertainment
 * ConBrands - food
 * [Exacorp](https://github.com/kaseido/4thInterstellar/wiki/Exacorp) - information technologies
@@ -14,7 +13,12 @@ After the dissolution of the Continuing Committee and associated early fallout, 
 * [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) - diversified conglomerate
 * [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group) - finance
 
+Gone from the 2365 membership:
 
+
+* [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) - dismembered immediately after the dissolution of the Continuing Committee
+* Lavigne Aerospace Group - destroyed in the Breen bombardment of the Lavigne Arcology
+* Wu Entertainment Group - consumed by Cheerful Rodent Empire in a leveraged buyout
 
 
 # Continental Brands
