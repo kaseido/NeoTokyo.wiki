@@ -1,6 +1,9 @@
-# Wu Media Global
+# Cheerful Rodent Empire
 
-The major entertainment conglomerate.
+Everything to separate tweens from money under one corporate roof. Continuity of ownership with any pre-WW3 Earth corporations strictly denied. Ownership of certain pre-WW3 media libraries claimed under rights of salvage, not authorship. Penalties for infringement may include, but not be limited to, significant kinetic enforcement. Smile! It's a Cheerful Rodent day!
+
+## Wu Media Global 
+Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
 
 ## Big Time Sports
 
@@ -39,12 +42,6 @@ Owned by Nguyen Acquisitions.
 Yes, that's the official team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
  
 Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
-
-## Cheerful Rodent Empire
-
-Everything to separate tweens from money under one corporate roof. Continuity of ownership with any pre-WW3 Earth corporations strictly denied. Ownership of certain pre-WW3 media libraries claimed under rights of salvage, not authorship. Penalties for infringement may include, but not be limited to, significant kinetic enforcement. Smile! It's a Cheerful Rodent day!
-
-Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
 
 ## Goody!
 
