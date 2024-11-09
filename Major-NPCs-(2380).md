@@ -12,4 +12,6 @@
 
 ## [Da Tsui](https://github.com/kaseido/NeoTokyo/wiki/Da-Tsui)
 
+## [Deadman](https://github.com/kaseido/NeoTokyo/wiki/Deadman)
+
 ## [Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/Hua-Tsui)
