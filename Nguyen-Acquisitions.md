@@ -28,6 +28,10 @@ Specialists in legitmate, non-augmented full-body replacements. Did the work for
 
 ### [Sekushīna Meido!](https://github.com/kaseido/4thInterstellar/wiki/Sekush%C4%ABna-Meido!)
 
+### Zonda-Suzuki Cycles
+
+Maker of high-end and bespoke motorbikes. Miss Nguyen spent so much on their products she decided it was cheaper to buy the company. 
+
 ### SynthSense
 
 Began with artificial digestive systems, expanded into artificial olfactory sensoriums. 
