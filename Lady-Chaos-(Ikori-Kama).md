@@ -2,7 +2,7 @@
 
 ![](https://github.com/kaseido/4thInternational/blob/main/lady%20chaos%20ikori%20kama.png)
 
-Reputation 5.
+Mindwiped by Starscream, replaced with an even lamer synthetic personality. 
 
 Lead singer and front person for the [Monsters of Malice](https://github.com/kaseido/4thInternational/wiki/Monsters-of-Malice). 
 
