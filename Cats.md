@@ -18,15 +18,15 @@ But with Netwatch gone, that might be about to change...
 
 ### Cat
 
-The basic unit of cats is one (1) cat. Onboard cybernetics enable short-range communication with a server linking the minds of all cats in range. The cat is of human-level, but quite alien, intelligence when networked.
+The basic unit of cats is one (1) cat. Onboard cybernetics enable short-range communication with a server linking the minds of all cats in range. Individual cognitively uplifted cats may approximate advanced-primate level. 
 
 ### Pounce
 
-A pounce is an extended family of cats, largely biologically related, in a limited area, generally not more than several blocks.
+A pounce is an extended family of cats, largely biologically related, in a limited area, generally not more than several blocks. Networked members of a pounce are of high-end human level intelligence. 
 
 ### Colony
 
-A colony is made up of multiple pounces able to access the same server node, generally within the radius of a neighborhood. 
+A colony is made up of multiple pounces able to access the same server node, generally within the radius of a neighborhood. Colonies are collectively of comfortably superhuman intelligence, superior to that of a Soong android. To avoid Netwatch intervention, colonies are not super-networked. Right? Right. 
 
 ### Clowder
 
