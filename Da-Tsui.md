@@ -1,4 +1,4 @@
-# Taliesin Rackham
+
 
 ![](https://github.com/kaseido/NeoTokyo/blob/main/hua%20and%20da%20tsui%20rackhams%20closeup.png)
 
