@@ -26,8 +26,6 @@ Superstore on Level 8 of Old Dome. Crazy Yoshi also has the contract to auction 
 
 ## [The Happy Aura Fan Club (Gorn)](https://github.com/kaseido/4thInterstellar/wiki/The-Happy-Aura-Fan-Club-(Gorn))
 
-## [Nguyen Acquisitions](https://github.com/kaseido/4thInterstellar/wiki/Nguyen-Acquisitions)
-
 ## Nook, Inc.
 
 Real estate developers of "The Islands," communities for anthropomorphic-animal synths. 
