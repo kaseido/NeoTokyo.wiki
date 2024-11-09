@@ -24,7 +24,3 @@ Maddox Allers, Senior Researcher
 Highly respected programs in media and creative writing, with a substantial offworlder population. Located in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). It's some arcane legal thing that's been in dispute for a century. 
 
 The original; the [Earth campus](https://memory-alpha.fandom.com/wiki/Pennington_School) is a lamestream branch. 
-
-## Singularity University
-
-Located in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). Owned and operated by the [Accelerationist](https://github.com/kaseido/4thInternational/wiki/Accelerationists) Collective [sov](https://github.com/kaseido/4thInternational/wiki/Sovs). Kind of the Falwell University of NeoTokyo. 
