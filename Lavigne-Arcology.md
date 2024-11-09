@@ -1,8 +1,8 @@
 # Lavigne Arcology (destroyed)
 
-Destroyed in the Dominion bombing, 2372. 
+Destroyed in the Dominion bombing, 2374. 
 
-Former HQ of [Lavigne Aerospace Group](https://github.com/kaseido/4thInternational/wiki/Corps#lavigne-aerospace-group)
+Former HQ of Lavigne Aerospace Group
 
 about 1000 km inland from [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome)
 
