@@ -6,6 +6,20 @@
 
 Operates largely though human and human-passing intermediaries. Casemod (Cordell Wakeman) is their head frontman, if you can find him. 
 
+## The Street Queens
+
+The Street Queens (and Kings, and Monarchs) are a gang of non-gender-conforming individuals who provide protection to LGBTQIA street kids. Their organization is largely anarchic, with the gang leader chosen by member vote after a yearly fête. This year's current Queen of Queens is a 6ft tall drag queen named Maxime Raunche, famous for her love of sparkle and glitter. Insiders who have seen the inside of her wardrobe describe it as "if a grenade had a baby with a disco ball". Edgerunners who know a Street Queen can tap into their network of crash space, sleeping on the couches and floors of various queer folks in the city, but that flexibility comes at a price. The Street Queens expect favors in return, and they are stringent about calling their markers in, say, when their charges are being threatened by neo neo-Nazis.
+
+Carbide did a solid for a member (Glory) on the Metro, who offered up contact information and a favor. 
+
+## Night Witches (Nochny Vedni)
+
+Russian antifa strike groups, all female
+
+Tsveta Vecherniy, Old Dome Fixer
+
+Mina Sinchaloy, sniper
+
 ## Sailor Scouts (2363)
 
 Still largely unknown to the Team. Vir's sister is a Sailor Jupiter with them. Apparently their kittyborg, Luna, thinks they're being influenced by some outsider to do things some in the gang don't approve of. 
@@ -13,12 +27,6 @@ Still largely unknown to the Team. Vir's sister is a Sailor Jupiter with them. A
 ## Princesses (2363)
 
 "Snow" is [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre)'s agent, and in command of a squad, both combat and support. They've got "Mandalorian" combat kit - a lot heavier than the usual street gang knives and cheap SMGs. Interesting. 
-
-## The Street Queens
-
-The Street Queens (and Kings, and Monarchs) are a gang of non-gender-conforming individuals who provide protection to LGBTQIA street kids. Their organization is largely anarchic, with the gang leader chosen by member vote after a yearly fête. This year's current Queen of Queens is a 6ft tall drag queen named Maxime Raunche, famous for her love of sparkle and glitter. Insiders who have seen the inside of her wardrobe describe it as "if a grenade had a baby with a disco ball". Edgerunners who know a Street Queen can tap into their network of crash space, sleeping on the couches and floors of various queer folks in the city, but that flexibility comes at a price. The Street Queens expect favors in return, and they are stringent about calling their markers in, say, when their charges are being threatened by neo neo-Nazis.
-
-Carbide did a solid for a member (Glory) on the Metro, who offered up contact information and a favor. 
 
 ## The Napalm Freaks (2363)
 
@@ -28,13 +36,6 @@ Their fixer is Agent Orange, who's taken jobs from Night a number of times.
 
 The gang owed the 4I NB185,000 worth of favors for the M984A HEMTT Heavy Truck Night gave them after the Vial Job. Pretty much even after kamikaze-ing it into a ConBrands APC at Haywood Heights. 
 
-## Night Witches (Nochny Vedni)
-
-Russian antifa strike groups, all female
-
-Tsveta Vecherniy, Old Dome Fixer
-
-Mina Sinchaloy, sniper
 
 ## ~~Blue 12 (2363)
 A "gang" that was basically a plausibly-deniable corporate-enforcer squad. Usually do kneecaps, collections, and minor arson. Not who you want in a standup fight. Wiped out in the Battle of Tentacle Temple by Church forces backed with the Gorn. 
