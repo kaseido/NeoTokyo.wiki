@@ -44,6 +44,8 @@ Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wik
 
 IP enforcement arm: mostly they bust up unlicensed music stalls and braindance parlors, but they've got some heavy capacity. You never know when you might need a suborbital strike against movie pirates. 
 
+## [Sekushīna Meido!](https://github.com/kaseido/4thInterstellar/wiki/Sekush%C4%ABna-Meido!)
+
 ## Tsakai Design
 
 Want your fashion licensed for replicators? You go through them. Don't worry, you'll probably still see a few NB in royalties even if you're not a major player. You could probably even count on covering your kibble budget. 
