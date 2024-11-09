@@ -12,7 +12,18 @@ The Street Queens (and Kings, and Monarchs) are a gang of non-gender-conforming 
 
 Carbide did a solid for a member (Glory) on the Metro, who offered up contact information and a favor. 
 
-## Night Witches (Nochny Vedni)
+## Fashies
+* > [Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
+* > [Whitebreads](https://github.com/kaseido/4thInternational/wiki/Whitebreads)
+* > [Identity](https://github.com/kaseido/4thInternational/wiki/Identity)
+* > [Purity/Leviticans](https://github.com/kaseido/4thInternational/wiki/Purity-Leviticans)
+* > [Republic of Gilead](https://github.com/kaseido/4thInternational/wiki/Republic-of-Gilead)
+* > [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
+* > [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists)
+* > [Crown-In-Exile](https://github.com/kaseido/4thInternational/wiki/Crown-In-Exile)
+* > [Traditional Workers Party](https://github.com/kaseido/4thInternational/wiki/Traditional-Workers-Party)
+
+## Night Witches (Nochny Vedni) (2363)
 
 Russian antifa strike groups, all female
 
@@ -41,14 +52,3 @@ The gang owed the 4I NB185,000 worth of favors for the M984A HEMTT Heavy Truck N
 A "gang" that was basically a plausibly-deniable corporate-enforcer squad. Usually do kneecaps, collections, and minor arson. Not who you want in a standup fight. Wiped out in the Battle of Tentacle Temple by Church forces backed with the Gorn. 
 
 Suntory Mace, "Fixer" - or corp stooge, since his contracts basically come to him. Non-combatant. 
-
-## Fashies
-* > [Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
-* > [Whitebreads](https://github.com/kaseido/4thInternational/wiki/Whitebreads)
-* > [Identity](https://github.com/kaseido/4thInternational/wiki/Identity)
-* > [Purity/Leviticans](https://github.com/kaseido/4thInternational/wiki/Purity-Leviticans)
-* > [Republic of Gilead](https://github.com/kaseido/4thInternational/wiki/Republic-of-Gilead)
-* > [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
-* > [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists)
-* > [Crown-In-Exile](https://github.com/kaseido/4thInternational/wiki/Crown-In-Exile)
-* > [Traditional Workers Party](https://github.com/kaseido/4thInternational/wiki/Traditional-Workers-Party)
