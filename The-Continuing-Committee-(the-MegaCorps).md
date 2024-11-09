@@ -1,27 +1,20 @@
 # The Continuing Committee
 
 Formerly the ruling council of NeoTokyo since the wars of the 2330s. Disbanded by the Planetary COO on New Years Day 304. 
-This doesnt' mean the corps have lost all influence, though- 
+This doesn't mean the corps have lost all influence, though - or aren't plotting revenge. 
 
-Composed of the CEOS of
-* BADI - military
+As of 2380, composed of the CEOS of
+* [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) - military
 * [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) - entertainment
 * ConBrands - food
 * [Exacorp](https://github.com/kaseido/4thInterstellar/wiki/Exacorp) - information technologies
 * [Izanami](https://github.com/kaseido/4thInterstellar/wiki/Izanami) - terraforming
-* [Lavigne Aerospace Group](https://github.com/kaseido/4thInterstellar/wiki/Lavigne-Aerospace-Group) - aerospace (dissolved 2374)
 * [Lifetech Consolidated](https://github.com/kaseido/4thInterstellar/wiki/Lifetech-Consolidated) - biomedical
 * [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) - diversified conglomerate
 * [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group) - finance
 
 
-# Bondarenko Amalgamated Defense Industries (BADI)
 
-Major producer of weapons systems, from corp defense to heavy assault. Does a lot of off-planet business. Historically antagonistic to the Federation: believed responsible for the suborbital bombardment of Odaiba Island after the Dominion attack. Surprisingly, took the lead in inviting Federation peacekeepers during the General Strike of 2377.  
-
-## MureNano
-
-Small design firm working on medical nanotech, acquired by BADI and ordered to switch to antipersonnel applications. 
 
 # Continental Brands
 
