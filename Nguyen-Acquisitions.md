@@ -13,9 +13,15 @@ Long a fixture of the corporate social scene, darling of the celebrity tabloids.
 
 Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift.  
 
-### [Sekushīna Meido!](https://github.com/kaseido/4thInterstellar/wiki/Sekush%C4%ABna-Meido!)
+### PsiComm Development Corporation
 
-## The Spire Samurai and the Dome Demons
+Bio/Cybertech research into developing and enhancing human psi abilities. 
+
+### Ryen-Toten Technology GmbH
+
+Moonshot/Skunkworks R&D lab. Hired a lot of surviving Shimizu University researchers. 
+
+### The Spire Samurai and the Dome Demons
 
 Rival rollerball teams based in Old Dome. 
 
