@@ -36,12 +36,13 @@ Financial subsidiary Nookingtons.
 
 * VPs Timmy and Tommy Nook, Isabelle
 
-* The Happy Home Academy: including its Heavy Weapons Unit
+* Chief of Security Kodiak
+Commander of the Happy Home Academy Heavy Weapons Unit
 
 
 ## [Sapphire Harmony Healing](https://github.com/kaseido/4thInterstellar/wiki/Sapphire-Harmony-Healing)
 
-## [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu)
+## [The Smoking Gnu](https://github.com/kaseido/4thInterstellar/wiki/The-Smoking-Gnu) (defunct 2374)
 
 ## Terabase Express Corporation
 Real estate development and rentals on The Drift
