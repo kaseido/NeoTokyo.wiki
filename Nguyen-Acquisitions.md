@@ -9,7 +9,7 @@ Long a fixture of the corporate social scene, darling of the celebrity tabloids.
 
 ## Subsidiaries
 
-## Avant Specialized Services
+### Avant Specialized Services
 
 Just acquired from the carcass of BADI. 
 
