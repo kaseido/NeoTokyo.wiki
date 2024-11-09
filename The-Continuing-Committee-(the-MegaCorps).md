@@ -5,6 +5,7 @@ This doesnt' mean the corps have lost all influence, though-
 
 Composed of the CEOS of
 * BADI - military
+* [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) - entertainment
 * ConBrands - food
 * [Exacorp](https://github.com/kaseido/4thInterstellar/wiki/Exacorp) - information technologies
 * [Izanami](https://github.com/kaseido/4thInterstellar/wiki/Izanami) - terraforming
@@ -12,7 +13,7 @@ Composed of the CEOS of
 * [Lifetech Consolidated](https://github.com/kaseido/4thInterstellar/wiki/Lifetech-Consolidated) - biomedical
 * [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) - diversified conglomerate
 * [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group) - finance
-* [Wu Media Global](https://github.com/kaseido/4thInterstellar/wiki/Wu-Media-Global) - entertainment
+
 
 # Bondarenko Amalgamated Defense Industries (BADI)
 
