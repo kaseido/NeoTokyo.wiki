@@ -15,9 +15,9 @@ Extensive network of [the Metro](https://github.com/kaseido/4thInternational/wik
 
 ## Neighborhoods
 
-### Little Tangshan
+### Little Harbin
 
-Working class neighborhood, small shops and bars. Under the protection of [Wo Shing Wo](https://github.com/kaseido/NeoTokyo/wiki/Gangs#wo-shing-wo).
+Working class neighborhood, small shops and bars, blending into middle class, then luxury housing - mostly owned by ethnic Chinese "entrepreneurs." Under the protection of [Wo Shing Wo](https://github.com/kaseido/NeoTokyo/wiki/Gangs#wo-shing-wo).
 
 ## Parnassus 
 
@@ -33,7 +33,7 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 
 ## Businesses
 
-### Tragic
+### Tragic (Closed)
 
 [Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)'s jewelry and body art gallery, in a very ritzy neighborhood not far from [KFID](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design). 
 
