@@ -3,7 +3,8 @@
 Formerly the ruling council of NeoTokyo since the wars of the 2330s. Disbanded by the Planetary COO on New Years Day 304. 
 This doesn't mean the corps have lost all influence, though - or aren't plotting revenge. 
 
-As of 2380, composed of the CEOS of
+After the dissolution of the Continuing Committee and associated early fallout, the major corps are: 
+
 * [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) - military
 * [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) - entertainment
 * ConBrands - food
