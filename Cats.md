@@ -33,3 +33,10 @@ A colony is made up of multiple pounces able to access the same server node, gen
 A clowder is a parliament of cats, only called in response to matters effecting the species as a whole. 
 
 The most recent clowder was four days ago, in response to the expulsion of Netwatch. 
+
+## Human(-oids) of Interest
+
+### [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
+
+### Mister Snuggles
+House doctor for the kittyborg. Dropout from the [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University). cybernetics Masters program, ages ago. Installed Paragon's internal catbrain emulator in 2365. At least at one time collaborating with [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie). 
