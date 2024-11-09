@@ -26,7 +26,7 @@ Temples in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-Cit
 
 ## Sri Pillaiyar Temple
 
-In the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid).
+Originally in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid), rebuilt in the Sprawl. 
 
 Ganesha is an elephant-headed Hindu deity, worshipped as a remover of obstacles. This beautiful temple to Ganesha was built by Tamil-speaking migrants from southern India, and therefore refers to Ganesha with his Tamil name, Pillaiyar, but it is welcome to all who wish to worship.
 
