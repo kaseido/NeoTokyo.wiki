@@ -9,6 +9,14 @@ Long a fixture of the corporate social scene, darling of the celebrity tabloids.
 
 ## Subsidiaries
 
+## Avant Specialized Services
+
+Just acquired from the carcass of BADI. 
+
+Officially a marketing and strategic planning subsidiary, but actually a front for a black-ops mercenary company. 
+
+Da and Hua Tsui work for the cover-side of the firm. 
+
 ### The Horizon Group
 
 Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift.  
@@ -44,3 +52,5 @@ Network architectures and defense systems, especially Black ICE.
 ### Zonda-Suzuki Cycles
 
 Maker of high-end and bespoke motorbikes. Miss Nguyen spent so much on their products she decided it was cheaper to buy the company. 
+
+
