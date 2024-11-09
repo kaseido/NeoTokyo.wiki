@@ -20,17 +20,23 @@ Teams field 10 players at a time: five strikers, three (motorcycle) drivers, and
 
 * the Spire Samurai
 
-* the Shimizu Shoguns 
+Owned by Nguyen Acquisitions.
+
+* the Shimizu (now Sprawl) Shoguns 
 
 * the Koto City Commandos 
 
 * the Drift Dolphins 
 
-* the Lavigne Lightning
+* The Dome Demons
+
+Owned by Nguyen Acquisitions. 
+
+* the Lavigne Lightning (terminated 2374, franchise transferred to the Haiphong Howitzers)
 
 * the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
 
-Yes, that's the offical team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
+Yes, that's the official team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
  
 Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
 
