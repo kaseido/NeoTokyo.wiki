@@ -9,3 +9,7 @@
 # Connections
 
 ## [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
+
+## [Da Tsui](https://github.com/kaseido/NeoTokyo/wiki/Da-Tsui)
+
+## [Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/Hua-Tsui)
