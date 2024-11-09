@@ -18,4 +18,4 @@ Zhua Tsi-Na is the leader of the Wo Shing Wo group of the Triad.
 
 ### The White Paper Fan (Administrator)
 
-Tardis Chung-Wing is the White Paper Fan - the Administrator - of the Wo Shing WO.  He's - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren. 
+Tardis Oh is the White Paper Fan - the Administrator - of the Wo Shing Wo.  He's - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren. 
