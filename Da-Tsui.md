@@ -2,6 +2,8 @@
 
 ![](https://github.com/kaseido/NeoTokyo/blob/main/hua%20and%20da%20tsui%20rackhams%20closeup.png)
 
+### Da Tsui
+
 Currently Director of Strategic Planning for a BADI subsidiary. 
 
 Mastermind of some sort, off-the-books information broker. 
