@@ -18,7 +18,5 @@ Cryptocurrency mining, blockchain ledger maintenance, etc. Kinda looks like a ba
 
 ## omegaTech Industrial 
 
-## Zetatech
 
-Decking hardware, network architectures.
 
