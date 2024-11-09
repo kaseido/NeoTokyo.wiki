@@ -18,6 +18,10 @@
 
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
+## Haiphong
+
+Port city that's the gateway to the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology), on the maglev line from Old Dome. 
+
 ## Sado Island
 
 Distant penal colony for what passes for nonviolent offenders on NeoTokyo. Mostly home to disgraced executives. Some even return. 
