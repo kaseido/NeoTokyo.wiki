@@ -33,9 +33,9 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 
 ## Businesses
 
-### Tragic (Closed)
+### Dragonfly Alice
 
-[Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)'s jewelry and body art gallery, in a very ritzy neighborhood not far from [KFID](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design). 
+Very quiet bar owned by the Wo Shing Wo. 
 
 ### [Ryokan Tarawaya](https://www.insidekyoto.com/a-night-at-tawaraya-japans-finest-ryokan)
 
@@ -48,3 +48,7 @@ Braindance studio specializing in synth-on-sqishie porn.
 ### St. Stalin's Takoyaki
 
 Japanese/Mexican fusion, owned and operated by the [Crown In Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown-In-Exile)
+
+### Tragic (Closed)
+
+[Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)'s jewelry and body art gallery, in a very ritzy neighborhood not far from [KFID](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design). 
