@@ -25,7 +25,7 @@ Began with artificial digestive systems, expanded into artificial olfactory sens
 
 ### TFS Specialized Defense 
 
-A heavy mercenary company, specializing in hard targets and demolition - at least for the next six years. 
+A heavy mercenary company, specializing in repelling armored assaults. 
 
 ### TreeHouse
 
