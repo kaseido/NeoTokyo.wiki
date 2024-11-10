@@ -23,3 +23,13 @@ Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Cham
 * the Shimizu (now Sprawl) Shoguns
 * the Spire Samurai: Owned by Nguyen Acquisitions.
 
+## Year 303 Season Rankings
+
+Dome Demons          8/12
+Drift Dolphins       14/6
+Haiphong Howizers    4/16
+Koto City Commandos  11/9
+Outback Drobpears    16/4
+Sprawl Shoguns       2/18
+Spire Samurai        18/20
+
