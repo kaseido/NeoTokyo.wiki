@@ -18,7 +18,7 @@ Gone from the 2365 membership:
 
 * [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) - dismembered immediately after the dissolution of the Continuing Committee. Stay tuned for further developments. 
 * Lavigne Aerospace Group - destroyed in the Breen bombardment of the Lavigne Arcology. Since the ground-to-orbit market also vanished with the destruction of Yamato Station, nobody really filled their void. 
-* Wu Media Global - consumed by Cheerful Rodent Empire in a leveraged buyout. 2367
+* Wu Media Global - consumed by Cheerful Rodent Empire in a leveraged buyout in 2367
 
 
 # Continental Brands
