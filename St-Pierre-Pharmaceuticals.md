@@ -23,11 +23,11 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 
 ### Former Employees, Presumably Alive
-~~[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Personal Assistant to the CEO.~~ DISAPPEARED, BOUNTY RESCINDED
+[Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Personal Assistant to the CEO.~~ DISAPPEARED, BOUNTY RESCINDED
 
-~~ [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai), Assistant Vice President, Industrials Division. ~~ FIRED
+[Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai), Assistant Vice President, Industrials Division. ~~ FIRED
 
-~~[Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.~~ FIRED
+[Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.~~ FIRED
 
 
 "Snow," agent for Antoine. Big in the Princess Gang.
