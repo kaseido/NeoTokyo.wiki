@@ -6,7 +6,7 @@
 
 ## [Religions and Temples](https://github.com/kaseido/4thInternational/wiki/Religions-and-Temples)
 
-## ~~ [The Fourth Interstellar](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar)
+## [The Fourth Interstellar](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar)
 
 # Other Groups
 
