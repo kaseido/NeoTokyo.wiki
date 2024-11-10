@@ -6,7 +6,7 @@ This doesn't mean the corps have lost all influence, though - or aren't plotting
 After the dissolution of the Continuing Committee and associated early fallout, the major corps are: 
 
 * [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) - entertainment
-* ConBrands - food
+* [ConBrands](https://github.com/kaseido/NeoTokyo/wiki/ConBrands) - food
 * [Exacorp](https://github.com/kaseido/4thInterstellar/wiki/Exacorp) - information technologies
 * [Izanami](https://github.com/kaseido/4thInterstellar/wiki/Izanami) - terraforming
 * [Lifetech Consolidated](https://github.com/kaseido/4thInterstellar/wiki/Lifetech-Consolidated) - biomedical
