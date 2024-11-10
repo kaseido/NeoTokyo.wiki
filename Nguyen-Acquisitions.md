@@ -51,6 +51,8 @@ Network architectures and defense systems, especially Black ICE.
 
 ### Zonda-Suzuki Cycles
 
-Maker of high-end and bespoke motorbikes. Miss Nguyen spent so much on their products she decided it was cheaper to buy the company. 
+Maker of high-end and bespoke motorbikes. 
+
+Most, but not all, rollerball teams ride Zonda-Suzukis. And since Miss Nguyen owns two team, and is a personal customer, she decided it was cheaper to buy the company. 
 
 
