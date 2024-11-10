@@ -2,24 +2,30 @@
 
 Dismembered quickly in the aftermath of the dissolution of the Continuing Committee. 
 
-Formerly the leading military power on NeoTokyo, and eybrows-deep in conspiracies, including both the orbital bombardment of Odaiba Island and the deal with Starfleet Security to assist in suppressing the General Strike of 2375. 
+Formerly the leading military power on NeoTokyo, and eyebrows-deep in conspiracies, including both the orbital bombardment of Odaiba Island and the deal with Starfleet Security to assist in suppressing the General Strike of 2375. 
 
 After the other major corps picked off the best bits, the carcass reorganized into several much less powerful corps:
 
-## Miltech
+## Molon Labe
 
-Guns. Lots of guns. If it can be carried by a human or synth, they make it. 
+Guns. Lots of guns. If it can be carried by a human or synth, they make it. Not that they have a monopoly: on NeoTokyo it's far too big a market to control. Competitors will be -  er - *gunning* for market share. 
 
 ## Orlov-Zhurov Amalgamated Transport
 
-Developer of armored vehicles: ground, undersea, and suborbital. 
+Developer of armored and combat vehicles: ground, undersea, and suborbital. Not much competition. 
+
+Dekyan Zhurov is by far the smartest and most cunning of the surviving BADI execs: expect moves to massively increase his power base. 
 
 ## StrikeForce
 
 Two mercenary armor battalions with suborbital dropship capability, but no ground to orbit facilities. 
 
+An unknown future, since the Ferengi will probably not take well to wholesale destruction of their economic assets. Will they downsize? Go galactic? Time will tell. 
+
 ## Parabolic Productions
 
 No, not a media company: they do everything from artillery to ballistic missiles. 
+
+Their CEO is currently soliciting acquisition offers, but, as above, the market for their services might just have evaporated. 
 
 
