@@ -53,6 +53,6 @@ Network architectures and defense systems, especially Black ICE.
 
 Maker of high-end and bespoke motorbikes. 
 
-Most, but not all, rollerball teams ride Zonda-Suzukis. And since Miss Nguyen owns two team, and is a personal customer, she decided it was cheaper to buy the company. 
+Most, but not all, rollerball teams ride Zonda-Suzukis. And since Miss Nguyen owns two teams, and is a personal customer, she decided it was cheaper to buy the company. 
 
 
