@@ -14,7 +14,7 @@ Guns. Lots of guns. If it can be carried by a human or synth, they make it. Not 
 
 Developer of armored and combat vehicles: ground, undersea, and suborbital. Not much competition. 
 
-Dekyan Zhukov is by far the smartest and most cunning of the surviving BADI execs: expect moves to massively increase his power base. 
+[Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov) is by far the smartest and most cunning of the surviving BADI execs: expect moves to massively increase his power base. 
 
 ## StrikeForce
 
