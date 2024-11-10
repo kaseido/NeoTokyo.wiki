@@ -18,7 +18,7 @@ Welcome to the NeoTokyo wiki!
 
 ### [Triads](https://github.com/kaseido/NeoTokyo/wiki/Triads)
 
-## [The (Former) Continuing Committee](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)) (the mega-corps)
+## [Mega Corps](https://github.com/kaseido/NeoTokyo/wiki/The-MegaCorps)
 
 ## [Cats](https://github.com/kaseido/NeoTokyo/wiki/Cats)
 
