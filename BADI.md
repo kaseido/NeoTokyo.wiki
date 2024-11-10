@@ -10,11 +10,11 @@ After the other major corps picked off the best bits, the carcass reorganized in
 
 Guns. Lots of guns. If it can be carried by a human or synth, they make it. Not that they have a monopoly: on NeoTokyo it's far too big a market to control. Competitors will be -  er - *gunning* for market share. 
 
-## Orlov-Zhurov Amalgamated Transport
+## Orlov-Zhukov Amalgamated Transport
 
 Developer of armored and combat vehicles: ground, undersea, and suborbital. Not much competition. 
 
-Dekyan Zhurov is by far the smartest and most cunning of the surviving BADI execs: expect moves to massively increase his power base. 
+Dekyan Zhukov is by far the smartest and most cunning of the surviving BADI execs: expect moves to massively increase his power base. 
 
 ## StrikeForce
 
