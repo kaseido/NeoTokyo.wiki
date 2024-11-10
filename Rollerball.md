@@ -25,7 +25,7 @@ Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Cham
 
 ## Year 303 Season Rankings
 
-*Dome Demons          8/12
+* Dome Demons          8/12
 * Drift Dolphins       14/6
 * Haiphong Howizers    4/16
 * Koto City Commandos  11/9
