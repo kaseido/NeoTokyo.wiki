@@ -11,7 +11,7 @@ It's time for the Big Time!
 
 OF COURSE you and your pals can play a pickup game of Murderball! The license is conveniently packaged in your kibble subscription. Just remember, if you violate the license terms - say by making your own gear - your food will be cancelled. Permanently. So when we remind you to only buy Big Time gear, we're just helping you keep food on the table, like any big brother would! 
 
-### The Rollerball League
+### Rollerball Family Entertainment
 
 Generally believed to have been popular on Old Earth in the Eugenics Wars - Third World War era. A pro-sports mainstay on NeoTokyo for generations. 
 
