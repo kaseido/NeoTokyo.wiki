@@ -1,6 +1,6 @@
 # Bondarenko Amalgamated Defense Industries (BADI)
 
-Dismembered quickly in the aftermath of the dissolution of the Continuing Committee. 
+Dismembered quickly in the aftermath of the dissolution of the Continuing Committee and the arrest of their executive team. 
 
 Formerly the leading military power on NeoTokyo, and eyebrows-deep in conspiracies, including both the orbital bombardment of Odaiba Island and the deal with Starfleet Security to assist in suppressing the General Strike of 2375. 
 
