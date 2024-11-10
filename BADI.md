@@ -28,6 +28,12 @@ No, not a media company: they do everything from artillery to ballistic missiles
 
 Their CEO is currently soliciting acquisition offers, but, as above, the market for their services might just have evaporated. 
 
+## SharmaSingh Career Opportunities
+
+Long-term and temp placement firm for fighters of some level of quality. No cannon fodder, please. Experience required. 
+
+If StrikeForce goes under, they're going to be hurting bad. 
+
 # REDACTED
 
 Everyone knows BADI had at least one, probably more REDACTED subsidiaries. They seem to have vanished off the map, and the Net, entirely. Like, *entirely.* 
