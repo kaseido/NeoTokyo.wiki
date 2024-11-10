@@ -2,7 +2,7 @@
 
 The major corporate owner of hospitals, biomedical research, and pharmaceutical firms. 
 
-## [Bai-St. Pierre Pharmaceuticals](https://github.com/kaseido/4thInterstellar/wiki/Bai-St-Pierre-Pharmaceuticals)
+## [St. Pierre Pharmaceuticals](https://github.com/kaseido/NeoTokyo/wiki/St-Pierre-Pharmaceuticals)
 
 ## True Calling Counseling Associates
 
