@@ -36,7 +36,8 @@ Financial subsidiary Nookingtons.
 
 * VPs Timmy and Tommy Nook, Isabelle
 
-* Chief of Security Kodiak
+* Chief of Security Kodiak 
+
 Commander of the Happy Home Academy Heavy Weapons Unit
 
 
