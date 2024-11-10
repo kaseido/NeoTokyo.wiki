@@ -11,19 +11,13 @@ It's time for the Big Time!
 
 OF COURSE you and your pals can play a pickup game of Murderball! The license is conveniently packaged in your kibble subscription. Just remember, if you violate the license terms - say by making your own gear - your food will be cancelled. Permanently. So when we remind you to only buy Big Time gear, we're just helping you keep food on the table, like any big brother would! 
 
-### Employees
-
-Kamal Sutherland, VP Franchise Management
-
 ### The Rollerball League
 
 Generally believed to have been popular on Old Earth in the Eugenics Wars - Third World War era. A pro-sports mainstay on NeoTokyo for generations. 
 
 Teams field 10 players at a time: five strikers, three (motorcycle) drivers, and two catchers, on an oval rollerskating track. The goal is for the catchers to recover a steel ball shot out onto the track, hand it off to a striker, who has to get it into a small basket guarded by the opposing team, with the drivers acting as tugs and blockers. A fairly significant level of violence is encouraged. 
 
-* the Spire Samurai
-
-Owned by Nguyen Acquisitions.
+* the Spire Samurai: Owned by Nguyen Acquisitions.
 
 * the Shimizu (now Sprawl) Shoguns 
 
@@ -31,11 +25,9 @@ Owned by Nguyen Acquisitions.
 
 * the Drift Dolphins 
 
-* The Dome Demons
+* The Dome Demons: Owned by Nguyen Acquisitions. 
 
-Owned by Nguyen Acquisitions. 
-
-* the Lavigne Lightning (terminated 2374, franchise transferred to the Haiphong Howitzers)
+* the Lavigne Lightning (terminated 2374, franchise transferred to the Haiphong Howitzers: Owned by Dekyan Zhukov)
 
 * the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
 
