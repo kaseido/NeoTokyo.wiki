@@ -7,4 +7,14 @@ The closest thing the really bad parts of The Sprawl have to a doctor. No Trauma
 
 Former director of the Cybertech Lab at Shimizu University. Longtime cat uplifter. Once upon a time was a cheerful, slightly goofy grad student, but that was before some trauma that resulted in her directorship.
 
-Ten years later, the Breen destruction of the Shimizu Arcology hit her hard: pretty much everyone she knew and every place she loved was gone.  She's been living in The Sprawl that grew up around the ruins for the past six years, and is... Not All Right. 
+Ten years later, the Breen destruction of the Shimizu Arcology hit her hard: pretty much everyone she knew and every place she loved was gone.  She's been living in The Sprawl that grew up around the ruins for the past six years, and is... Not All Right
+
+## Associates
+
+### Liv
+
+By the time she was 15, she gave up on trying to get people to call her "The Deliverator."
+
+Nymphie's most trusted ally. Just a chick with a bike who makes deliveries in the Sprawl. That's all.
+
+But if you need a kidney in under 15 minutes? She'll get it there, if it means cutting through a war zone. 
