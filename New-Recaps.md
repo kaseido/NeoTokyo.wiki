@@ -1,3 +1,3 @@
 [Session 2: The Road to Ruin](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-The-Road-to-Ruin)
 
-[Session 1:Above, Mountain; Below, Water](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Above,-Mountain;-Below,-Water)
+[Session 1: Above, Mountain; Below, Water](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Above,-Mountain;-Below,-Water)
