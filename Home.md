@@ -32,6 +32,4 @@ Welcome to the NeoTokyo wiki!
 
 ### [People (2365)](https://github.com/kaseido/NeoTokyo/wiki/People-(2365))
 
-### [Plots](https://github.com/kaseido/NeoTokyo/wiki/Plots)
-
 ### [Episode Recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps)
