@@ -26,6 +26,8 @@ Welcome to the NeoTokyo wiki!
 
 ## [House Rules and Addenda](https://github.com/kaseido/NeoTokyo/wiki/House-Rules-and-Addenda)
 
+## [New Recaps](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps)
+
 # 2365
 
 ### [People (2365)](https://github.com/kaseido/NeoTokyo/wiki/People-(2365))
