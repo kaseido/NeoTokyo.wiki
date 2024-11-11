@@ -1,12 +1,7 @@
-# KIFD
-
-## [Evelyn Granger](https://github.com/kaseido/NeoTokyo/wiki/Professor-Evelyn-Granger)
-
-## [Cydonia Wren](https://github.com/kaseido/NeoTokyo/wiki/Cydonia-Wren)
-
-## [Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)
 
 # Connections
+
+## [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
 
 ## [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
 
@@ -19,3 +14,11 @@
 # Other
 
 ## [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov)
+
+# KIFD
+
+## [Evelyn Granger](https://github.com/kaseido/NeoTokyo/wiki/Professor-Evelyn-Granger)
+
+## [Cydonia Wren](https://github.com/kaseido/NeoTokyo/wiki/Cydonia-Wren)
+
+## [Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)
