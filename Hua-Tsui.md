@@ -1,5 +1,4 @@
-
-![](https://github.com/kaseido/NeoTokyo/blob/main/hua%20and%20da%20tsui%20rackhams%20closeup.png)
+![](https://github.com/kaseido/NeoTokyo/blob/main/the%20tsuis%20revised.jpg)
 
 ### Hua Tsui
 
