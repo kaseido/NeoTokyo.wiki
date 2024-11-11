@@ -14,5 +14,7 @@ Ten years later, the Breen destruction of the Shimizu Arcology hit her hard: pre
 ### Liv
 
 By the time she was 15, she gave up on trying to get people to call her "The Deliverator."
+
 Nymphie's most trusted ally. Just a chick with a bike who makes deliveries in the Sprawl. That's all.
+
 But if you need a kidney in under 15 minutes? She'll get it there, if it means cutting through a war zone. 
