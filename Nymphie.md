@@ -1,7 +1,10 @@
 # Nymphie (born Kylie Bentzen)
 
-![](https://raw.githubusercontent.com/kaseido/NeoTokyo/refs/heads/main/Nymphie.webp)
+![](https://github.com/kaseido/NeoTokyo/blob/main/Yes%20I%20am%20almost%20obsessed%20with%20her_..jpg)
 
-Former director of [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University)'s Cybernetics program, specializing in sensory-neural integration.
+The closest thing the really bad parts of The Sprawl have to a doctor. No Trauma Team type: you come to her to get patched up and get your cyberwear fixed. Lots of cybered cats around, but hell, she's weird.
 
-Heavily traumatized by certain events in 2365, and the destruction of the Shimizu Mega-City Pyramid in 2374 didn't help matters. Living off the grid - or at least the human grid. 
+
+Former director of the Cybertech Lab at Shimizu University. Longtime cat uplifter. Once upon a time was a cheerful, slightly goofy grad student, but that was before some trauma that resulted in her directorship.
+
+Ten years later, the Breen destruction of the Shimizu Arcology hit her hard: pretty much everyone she knew and every place she loved was gone.  She's been living in The Sprawl that grew up around the ruins for the past six years, and is... Not All Right. 
