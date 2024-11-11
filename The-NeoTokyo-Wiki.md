@@ -1,5 +1,3 @@
-Welcome to the NeoTokyo wiki!
-
 # 2380 
 
 ## [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
