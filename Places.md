@@ -39,6 +39,6 @@ Occasionally a city will do a roundup of homeless and exile them as laborers/ser
 
 ## The Floating City
 
-Too poor for The Ruin? You ended up on this trash heap/human warehouse extending into NeoTokyo Bay. But probably not for long: odds are you got killed and eaten your first week. 
+Too poor for The Wreck? You ended up on this trash heap/human warehouse extending into NeoTokyo Bay. But probably not for long: odds are you got killed and eaten your first week. 
 
 The wealthy of Old Dome keep threatening to call in a suborbital strike on it, just for aesthetic reasons. There's a GoFundMe page - with a substantial number of 1NB contributions from Net addresses in The Floating City. 
