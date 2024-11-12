@@ -18,15 +18,15 @@ But with Netwatch gone, that might be about to change...
 
 ### Cat
 
-The basic unit of cats is one (1) cat. Onboard cybernetics enable short-range communication with a server linking the minds of all cats in range. Individual cognitively uplifted cats may approximate advanced-primate level. 
+The basic unit of cats is one (1) cat. Onboard cybernetics enable short-range communication with a server linking the minds of all cats in range. Individual cognitively uplifted cats range from primate-approximate to human-plus approximate intelligence, but in weird directions. 
 
 ### Pounce
 
-A Pounce is an extended family of cats, largely biologically related, in a limited area, generally not more than several blocks. Networked members of a Pounce are of high-end human level intelligence. 
+A Pounce is an extended family of cats, largely biologically related, in a limited area, generally not more than several blocks. Networked members of a Pounce are of slightly posthuman level intelligence, roughly equivalent to a Soong positronic brain. 
 
 ### Colony
 
-A Colony is made up of multiple pounces able to access the same server node, generally within the radius of a neighborhood. Colonies are collectively of comfortably superhuman intelligence, superior to that of a Soong android. To avoid Netwatch intervention, Colonies are not super-networked. Right? Right. 
+A Colony is made up of multiple pounces able to access the same server node, generally within the radius of a neighborhood. Colonies are collectively of comfortably superhuman intelligence. To avoid Netwatch intervention, Colonies are not super-networked. Right? Right. 
 
 ### Clowder
 
@@ -38,7 +38,13 @@ The most recent clowder was four days ago, in response to the expulsion of Netwa
 
 ### [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
 
-### Mister Snuggles
-Substantially modded with cat-emulation hardware, software, and fashionware. House doctor for the kittyborg. Dropout from the [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University). cybernetics Masters program, ages ago. Installed Paragon's internal catbrain emulator in 2365. At least at one time collaborating with [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie). 
+### Doctor Moopsie
+
+Yes, she's an actual MD, one of the last awarded by Shimizu U.. before the kaboom.
+
+No fixed abode: lives with the local Colony, but has a superb operating theater tucked away in the Ruins.
+
+Rina's pediatrician, which was an *experience*
+ 
 
 ### [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev)
