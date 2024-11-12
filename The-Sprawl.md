@@ -1,8 +1,9 @@
 # The Sprawl
 
-A growth of light industry and low-end housing including the Shimizu Mega-City Pyramid ruins. Give it 50 years and it'll rival Koto City in population, though definitely not in wealth. 
+A rapidly growing, prosperous city inland from the Shimizu Mega-City Pyramid ruins. Give it 50 years and it'll rival Koto City in population, though not in wealth. Lots of investment: it's rare on NeoTokyo to be able to get in on the ground floor of a new urban development, and nearly all of the capital that went into rebuilding after the Breen attack went to The Sprawl, given its central location and ready connections to Baikonur, farm country, and the Outback. 
 
 The core and "capital" is Little Saigon, which began as a fishing village in the founding generation. Now a substantial port town and rail hub. 
 
-Connections out into farm country, and a lot of black market travel on foot and by motorcade. 
+The Sprawl is home to the relocated [Shimizu University](https://github.com/kaseido/4thInterstellar/wiki/Shimizu-University).
+
 
