@@ -6,7 +6,7 @@
 
 ## [Odaiba Island ](https://github.com/kaseido/4thInternational/wiki/Odaiba-Island)
 
-## [The Ruin (formerly Shimizu Mega-City Pyramid)](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
+## [The Wreck (formerly Shimizu Mega-City Pyramid)](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
 
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
