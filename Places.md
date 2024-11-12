@@ -23,6 +23,8 @@
 
 Ten generations of people who didn't believe in anti-radiation meds. Your basic Mad Max post-apoc. Frenemies with the Dirty Hippies: as likely to buy produce as to burn villages to the ground. 
 
+They may not have indoor plumbing, but they've got a damn good rollerball team. 
+
 ## Haiphong
 
 Port city that's the gateway to the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology), on the maglev line from Old Dome. 
