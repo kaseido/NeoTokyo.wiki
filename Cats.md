@@ -8,7 +8,7 @@ In 2365, a team of contractors for the Fourth Interstellar came across the cats,
 
 Before their departure, however, they transformed the cyber-species radically: their Tech built a set of regional servers which enabled a networked kitty hive mind of limited geographic scope. The hope was that the limitations would be sufficient to prevent a genocide by Netwatch, although their "soft Singularity" was the sort of thing Netwatch was intended to prevent. 
 
-The cats were among the few denizens of NeoTokyo to thrive in the aftermath of the Breen attack: ruins presented a perfect environment for the cats to conceal their activities, along with greater access to discarded food and goods. And since there still *are* cats, *someone* must be performing upgrades on them. 
+The cats were among the few denizens of NeoTokyo to thrive in the aftermath of the Breen attack: ruins presented a perfect environment for the cats to conceal their activities, along with greater access to discarded food and goods. 
 
 As a result, the cats are rarely seen, and largely forgotten by the human populace. 
 
