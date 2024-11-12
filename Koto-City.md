@@ -4,7 +4,7 @@ A super dense, skyscraper-heavy, city of 3.2 million people, filling the rest of
 
 Koto City began as the castoffs of Old Dome: gangs and corps that couldn't make it in the founding city and former capital. Turns out, though, that when some people are free of the heavy hand of Japanese traditionalism, they flourish. Koto City gradually evolved a wealthy urban core, the shanties gradually replaced by middle-class housing. Nonetheless, Koto City was Old Dome/The Spire's uncouth upstart cousin for generations. 
 
-All that changed with [the fall of The Spire](https://github.com/kaseido/NeoTokyo/wiki/History#the-dominion-warthe-last-uprising). It's now the unofficial capital city: all the [Continuing Committee corps](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)) have headquarters here, with maximum-security covert "governance" facilities all over town. 
+All that changed with [the fall of The Spire](https://github.com/kaseido/NeoTokyo/wiki/History#the-dominion-warthe-last-uprising). It's been the unofficial capital city: all the former [Continuing Committee corps](https://github.com/kaseido/NeoTokyo/wiki/The-Continuing-Committee-(the-MegaCorps)) have headquarters here. Whether the new Planetary COO will base herself here or not isn't clear yet. 
 
 Koto City never had a trace of urban planning. Perhaps coincidentally, it uses something like the traditional Japanese address system of regions, sub-regions, sub-sub-regions, blocks, and building numbers assigned by date of construction, not location. 
 
