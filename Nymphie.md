@@ -17,4 +17,12 @@ By the time she was 15, she gave up on trying to get people to call her "The Del
 
 Nymphie's most trusted ally. Just a chick with a bike who makes deliveries in the Sprawl. That's all.
 
-But if you need a kidney in under 15 minutes? She'll get it there, if it means cutting through a war zone. 
+But if you need a kidney in under 15 minutes? She'll get it there, if it means cutting through a war zone.
+
+### Doctor Moopsie
+
+Yes, she's an actual MD, one of the last awarded by Shimizu U.. before the kaboom.
+
+No fixed abode: lives with the local Colony, but has a superb operating theater tucked away in the Ruins.
+
+Rina's pediatrician, which was an *experience* 
