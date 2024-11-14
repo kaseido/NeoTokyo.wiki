@@ -14,7 +14,7 @@
 
 ## [Gangs](https://github.com/kaseido/NeoTokyo/wiki/Gangs)
 
-### [Triads](https://github.com/kaseido/NeoTokyo/wiki/Triads)
+### [Triad](https://github.com/kaseido/NeoTokyo/wiki/Triads)
 
 ## [Mega Corps](https://github.com/kaseido/NeoTokyo/wiki/The-MegaCorps)
 
