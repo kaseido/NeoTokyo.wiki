@@ -6,17 +6,21 @@ Do-gooder social workers and counselors. Some CEOs and Board members employ Beta
 
 ## Ferengi
 
-You don't see the high rollers. Anybody who thinks about it thoroughly enough will realize that the Bank of Ferenginar has a lock on NeoTokyo's galactic finance, and through that a huge influence on the planetary monetary supply. Nobody really knows what the Bank is doing with all those NeoBucks, but presumably they own a lot more of the corporate commanding heights than anyone admits to.
+Currently the - imperial overlords?  franchise owners? - of NeoTokyo, which recently acquired the planet for the Ferengi Alliance in some sort of internal hostile takeover. 
 
-The small-timers? They're around, mostly on [Yamato Station](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station), [Odaiba](https://github.com/kaseido/4thInterstellar/wiki/Odaiba), and [Old Dome](https://github.com/kaseido/4thInterstellar/wiki/Old-Dome) - the best places to separate newcomers from their liquid assets. 
+There's plenty of long-time residents outside the alien enclave on Odaiba Island: small-timers basking in a business environment that makes Ferenginar look like the Federation. 
 
 ## Gorn
 
 The Gorn fucking love NeoTokyo. Nobody’s sure why. Tour buses are a common sight in the glitzier parts of [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City), and there’s whole beaches reserved for them, off tourist hotels. There are Gorn permanent residents too, notably the members of the [Happy Aura Fan Club (Gorn)](https://github.com/kaseido/4thInterstellar/wiki/Allies#the-happy-aura-fan-club-gorn). 
 
+Until recently, they had a monopoly on delivery of fresh fish to Odaiba Island: the Gorn stay out of politics, so the Federation trusted them when they never would human locals. 
+
 ## Klingons
 
-Shore leave on a planet full of heavily armed Humans, and the Federation doesn’t care if you fight them? PARTY TIME! Also, they dig a lot of the music. And the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved) [Rollerball](https://github.com/kaseido/4thInterstellar/wiki/Wu-Media-Global#the-rollerball-league) games pack 'em in. Recently, though, there's been a lot of friction over the whole Klingon Blood Fleas outbreak, and that's got the potential to be seriously ugly. 
+Shore leave on a planet full of heavily armed Humans, and the Federation doesn’t care if you fight them? PARTY TIME! Also, they dig a lot of the music. And the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved) [Rollerball](https://github.com/kaseido/4thInterstellar/wiki/Wu-Media-Global#the-rollerball-league) games pack 'em in. 
+
+Tourism eventually recovered from the 2365 outbreak of Klingon Blood Fleas, which somehow were never encountered again. 
 
 
 ## Orions
