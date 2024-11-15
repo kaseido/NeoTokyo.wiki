@@ -15,7 +15,7 @@
 
 ## [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov)
 
-## Tiffany Nguyen
+## [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#ceo-tiffany-nguyen)
 
 # KIFD
 
