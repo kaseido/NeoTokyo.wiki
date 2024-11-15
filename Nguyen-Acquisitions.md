@@ -1,6 +1,8 @@
 #  Nguyen Acquisitions
 
-Venture capital firm, meteorically successful. Partnering with Starscream in ownership of the startup Rollerball team in Old Dome. 
+Venture capital firm, meteorically successful. 
+
+Partnered with Starscream in ownership of the startup Rollerball team in Old Dome, and in a burgeoning business in bio-mimicking systems for full-body replacements. 
 
 ## CEO Tiffany Nguyen
 
@@ -19,7 +21,7 @@ Da and Hua Tsui work for the cover-side of the firm.
 
 ### The Horizon Group
 
-Specialists in legitmate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift.  
+Specialists in legitimate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift.  
 
 ### PsiComm Development Corporation
 
