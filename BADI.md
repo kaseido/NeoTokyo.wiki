@@ -34,6 +34,10 @@ Long-term and temp placement firm for fighters of some level of quality. No cann
 
 If StrikeForce goes under, they're going to be hurting bad. 
 
+## Oto-Nishi Specialized Logistics
+
+Prisoner transport. Thus, they know where most all the corporate black-site prisons are. 
+
 # REDACTED
 
 Everyone knows BADI had at least one, probably more REDACTED subsidiaries. They seem to have vanished off the map, and the Net, entirely. Like, *entirely.* 
