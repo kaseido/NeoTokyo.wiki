@@ -1,6 +1,6 @@
 # Lavigne Aerospace Group
 
-Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology) 
+Headquartered in the [Lavigne Arcology](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology); destroyed along with it in the Breen bombardment. 
 
 ## Exanic Engineering 
 
