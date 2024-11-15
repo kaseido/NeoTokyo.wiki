@@ -15,6 +15,8 @@
 
 ## [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov)
 
+## Tiffany Nguyen
+
 # KIFD
 
 ## [Evelyn Granger](https://github.com/kaseido/NeoTokyo/wiki/Professor-Evelyn-Granger)
