@@ -6,7 +6,7 @@ Partnered with Starscream in ownership of the startup Rollerball team in Old Dom
 
 ## CEO Tiffany Nguyen
 
-Long a fixture of the corporate social scene, darling of the celebrity tabloids. One of the most hard-charging entrepreneurs on the planet. Has a thing for fast bikes (and fast women). 
+40-ish. Long a fixture of the corporate social scene, darling of the celebrity tabloids. One of the most hard-charging entrepreneurs on the planet. Has a thing for fast bikes (and fast women). 
 
 
 ## Subsidiaries
