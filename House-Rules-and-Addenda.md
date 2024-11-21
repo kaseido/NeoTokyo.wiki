@@ -2,15 +2,16 @@
 
 ## House Rules
 
-1. There are no Night Markets: there are stores.  
+1.  if you’re treated at a clinic or hospital, 50% of damage recovery right away, then 2x BODY/day, regardless of rest. 
+Otherwise, base rule applies: 2x BODY/day only if inactive. 
 
-2. Luck **_can_** be used on death saves
+2.There are no Night Markets: there are stores.  
 
-3. During downtime, if you spend the week with your mentor instead of taking a side job, you can buy skill upgrades for -25%. 
+3. Luck **_can_** be used on death saves
 
-5. Medtechs roll 1d10+role ability+skill.
+4. Medtechs roll 1d10+role ability+skill.
 
-6. [Spreadsheet of Drugs](https://docs.google.com/spreadsheets/d/1blUJlTZC3t8Z7RUF2MAyTqINfwZTg1_u7jxLI3yyLCo/edit#gid=0)
+5. [Spreadsheet of Drugs](https://docs.google.com/spreadsheets/d/1blUJlTZC3t8Z7RUF2MAyTqINfwZTg1_u7jxLI3yyLCo/edit#gid=0)
 
 ## Addenda
 
