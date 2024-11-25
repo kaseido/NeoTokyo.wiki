@@ -26,7 +26,7 @@ Moopsie pays the 1000 NB fee for transport. Jiefan takes a nap while the team ge
 
 On the way, Lane’s google alert pings with a new relevant story: 
 
-_Hey choomers! Today’s hot stock is Lavigne Exotic Mobilites (LEM on the Old Dome Exchange)! This sad remnant of the once Continuing Committee corp Lavigne Aerospace is suddenly back in the news at two corporate titans vie for its hand in, well, you know, getting screwed. _
+_Hey choomers! Today’s hot stock is Lavigne Exotic Mobilites (LEM on the Old Dome Exchange)! This sad remnant of the once Continuing Committee corp Lavigne Aerospace is suddenly back in the news at two corporate titans vie for its hand in, well, you know, getting screwed._
 
 _Who’ll end up on top? Will it be the lovely Tiffany Nguyen or the deadly Dekyan Zhukov? We don’t care, we’d let either one ride us! Hey, why not both!_
 
