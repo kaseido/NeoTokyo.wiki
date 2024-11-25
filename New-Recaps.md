@@ -1,3 +1,5 @@
+[Session 4: MIRU MIRU on the wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall)
+
 [Session 3: PsPsPs](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-PsPsPs)
 
 [Session 2: The Road to Ruin](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-The-Road-to-Ruin)
