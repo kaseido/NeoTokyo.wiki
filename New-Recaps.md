@@ -1,3 +1,5 @@
+[Session 5: The Old College Try](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-The-Old-College-Try)
+
 [Session 4: MIRU MIRU on the wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall)
 
 [Session 3: PsPsPs](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-PsPsPs)
