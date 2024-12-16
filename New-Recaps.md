@@ -1,3 +1,5 @@
+[Session 6: MIRU’s Hades](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-MIRU%E2%80%99s-Hades)
+
 [Session 5: The Old College Try](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-The-Old-College-Try)
 
 [Session 4: MIRU MIRU on the wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall)
