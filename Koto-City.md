@@ -15,6 +15,10 @@ Extensive network of [the Metro](https://github.com/kaseido/4thInternational/wik
 
 ## Neighborhoods
 
+### Chiba
+
+One of the oldest neighborhoods in Koto City, in the shadow of Old Dome. Seedy but not dangerous. 
+
 ### Little Harbin
 
 Working class neighborhood, small shops and bars, blending into middle class, then luxury housing - mostly owned by ethnic Chinese "entrepreneurs." Under the protection of [Wo Shing Wo](https://github.com/kaseido/NeoTokyo/wiki/Gangs#wo-shing-wo).
