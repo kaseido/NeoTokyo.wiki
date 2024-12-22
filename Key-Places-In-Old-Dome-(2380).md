@@ -34,6 +34,14 @@ Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher 
 
 "Traditional Betazoid social club" in The Spire - nude and telepathic. Outsiders tolerated if they "respect Betazoid customs." Onasem Agamor, bartender.
 
+## The Gjallarhorn
+
+Level 4, 19 by 7. 
+
+Nordic-cosplay "mead hall."  Frequented by good sons of Thor and Leviticans alike. 
+
+Regulars Thorghest Steelteeth and The Mighty Torsten. 
+
 ## The Tin Tabby
 Unexpectedly, kind of an orgy. Kylie Alcantar, proprietor, partners with Monte Lockley of The Chromium Serpent. 
 
