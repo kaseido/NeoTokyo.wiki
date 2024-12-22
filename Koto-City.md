@@ -41,6 +41,10 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 
 *The* place for couture and bespoke personal defense ware. Ewan Troublegirl and Juan Nightstand, drag king proprietors. 
 
+### Sapphire Skies
+
+The pinnacle of teen street fashion this month, in the Chiba District. 
+
 ### [Ryokan Tarawaya](https://www.insidekyoto.com/a-night-at-tawaraya-japans-finest-ryokan)
 
 Tucked away in a residential neighborhood.
