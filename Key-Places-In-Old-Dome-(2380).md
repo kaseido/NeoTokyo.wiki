@@ -6,6 +6,10 @@ Reclaiming property in Old Dome, turning it into gated communities for plushie s
 
 Security provided by The Happy Home Academy, particularly their Heavy Weapons Squad: commander is Kodiak. 
 
+## Radiant Impressions
+
+Boutique for galactic fashions. Eclectic: it stocks whatever Trill proprietor Nanheen Reel feels like at any given time. 
+
 # Restaurants
 
 ## Locked & Loaded
