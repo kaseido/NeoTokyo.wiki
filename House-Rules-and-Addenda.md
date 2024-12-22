@@ -2,7 +2,10 @@
 
 ## House Rules
 
-1.  if you’re treated at a clinic or hospital, 50% of damage recovery right away, then 2x BODY/day, regardless of rest. 
+1.  if you’re treated at a clinic or hospital, 50% of damage recovery right away, then 2x BODY/day, regardless of rest, IF you check in at the hospital/clinic each day.
+
+BODY +2 if you check in at Big Al's.
+ 
 Otherwise, base rule applies: 2x BODY/day only if inactive. 
 
 2.There are no Night Markets: there are stores.  
