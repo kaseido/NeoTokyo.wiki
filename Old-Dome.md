@@ -51,7 +51,9 @@ Focus of gentrifiers and Reclaimers. The Nook, Inc. Islands are here, as is [Hay
 
 ### Level 10
 
-Residential for day-workers in The Spire. Gentrified, not entirely safe: the tiny bits of prosperity are all too visible to Domers with nothing, and the targets a bit too soft. Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school). 
+Level 10's fortunes have shifted over the years: originally NeoTokyo's prime real estate, with the construction of The Spire it went downmarket to become homes for The Help. After the destruction of The Spire and the refurbishment of the Dome, once again home to the very, very traditional elite. 
+
+Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school). 
 
 ## The Spire (until 2372)
 
