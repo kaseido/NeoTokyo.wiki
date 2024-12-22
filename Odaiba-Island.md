@@ -13,4 +13,18 @@ Currently the extensive Federation embassy complex lies vacant. Entire neighborh
 
 Transport between Odaiba and the Mainland is currently by corporate aircraft - or enterprising Gorn fisherfolk. 
 
+## Places
+
+## Gadzhai
+
+Vulcan home-cooking lunch counter, run by Skellerk.
+
+## Tratlen Ridge
+
+Andorian ice bar. 
+
+## [Netwatch](https://github.com/kaseido/NeoTokyo/wiki/Netwatch) HQ
+
+Abandoned, but probably not defenseless. 
+
  
