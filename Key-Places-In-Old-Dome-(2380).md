@@ -8,6 +8,14 @@ Security provided by The Happy Home Academy, particularly their Heavy Weapons Sq
 
 # Restaurants
 
+## Locked & Loaded
+
+Old Dome Level 4, 12 by 28. 
+
+"OLD DOME'S FINEST BULLETS & BOOZE": Hooters-style restaurant on the ground floor, with huge holographic monitors playing rollerball matches. 
+
+Downstairs is a shooting range, with *everything.* 
+
 ## [Takazawa](https://www.takazawa-y.co.jp/)
 
 Located in an upper level of The Spire. Perhaps the best nouvelle-Japanese restaurant on the planet. Astronomically expensive (lunch is NB350, reservations taken a month in advance, on the first of the month only). Quite possibly the owner is beholden to Bai Wen-Ji in some way. At any rate, Star is a most honored guest there. 
