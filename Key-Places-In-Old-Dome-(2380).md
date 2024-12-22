@@ -46,7 +46,7 @@ Regulars Thorghest Steelteeth and The Mighty Torsten.
 Unexpectedly, kind of an orgy. Kylie Alcantar, proprietor, partners with Monte Lockley of The Chromium Serpent. 
 
 ## The Violet Heart
-Pretty great goth bar. Vika Bazheva, proprietor. Really hit it off with Star. 
+Pretty great goth bar.
 
 ## The Ostrich and Rye
 
