@@ -52,3 +52,9 @@ Japanese/Mexican fusion, owned and operated by the [Crown In Exile](https://gith
 ### Tragic (Closed)
 
 [Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)'s jewelry and body art gallery, in a very ritzy neighborhood not far from [KFID](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design). 
+
+## Clubs
+
+### Release The Bats
+
+Goth club frequented by the [Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand). 
