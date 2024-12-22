@@ -27,6 +27,10 @@ Working class neighborhood, small shops and bars, blending into middle class, th
 
 The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, including substantial docklands: the Gorn run a lot of the fishing industry. 
 
+## (Former?) Mega-Corps
+
+### [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions)
+
 ## Universities
 
 ### [Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university) 
