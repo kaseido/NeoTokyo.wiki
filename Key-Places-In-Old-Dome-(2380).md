@@ -1,0 +1,55 @@
+# General Businesses
+
+## Nook, Inc. 
+
+Reclaiming property in Old Dome, turning it into gated communities for plushie synths, expanding into communities catering to other synths and discriinated-against-but-wealthy populations. 
+
+Security provided by The Happy Home Academy, particularly their Heavy Weapons Squad: commander is Kodiak. 
+
+# Restaurants
+
+## [Takazawa](https://www.takazawa-y.co.jp/)
+
+Located in an upper level of The Spire. Perhaps the best nouvelle-Japanese restaurant on the planet. Astronomically expensive (lunch is NB350, reservations taken a month in advance, on the first of the month only). Quite possibly the owner is beholden to Bai Wen-Ji in some way. At any rate, Star is a most honored guest there. 
+
+## The Crimson Diner
+
+Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. [Night](https://github.com/kaseido/4thInternational/wiki/Night) sometimes rents the back rooms for secure meetings. 
+
+## [Tatiana's](https://www.tatianasrestaurant.com/)
+
+Ukrainian/Italian restaurant in a fairly nice neighborhood on one of the higher levels of Old Dome. 
+
+# Bars
+ 
+## Aphelion
+
+"Traditional Betazoid social club" in The Spire - nude and telepathic. Outsiders tolerated if they "respect Betazoid customs." Onasem Agamor, bartender.
+
+## The Tin Tabby
+Unexpectedly, kind of an orgy. Kylie Alcantar, proprietor, partners with Monte Lockley of The Chromium Serpent. 
+
+## The Violet Heart
+Pretty great goth bar. Vika Bazheva, proprietor. Really hit it off with Star. 
+
+## The Ostrich and Rye
+
+Boring old-folks bar. 
+
+## The Chromium Serpent
+
+Kind of an orgy scene. Proprietor, Monte Lockley, partnered with The Tin Tabby's owner Kylie Alcantar. Looks out for vulnerable girls. 
+
+## The Coach and Loaf
+
+Working-class pub in the Old Dome. Proprietor, Bobby Styles. 
+
+# Hotels
+
+## [Hotel New Otani](https://www.forbestravelguide.com/hotels/tokyo-japan/hotel-new-otani-tokyo-executive-house-zen)
+
+
+
+## [Takanawa Hanakohro](https://www.forbestravelguide.com/hotels/tokyo-japan/takanawa-hanakohro)
+
+
