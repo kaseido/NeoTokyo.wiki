@@ -2,9 +2,9 @@
 
 ## Nook, Inc. 
 
-Reclaiming property in Old Dome, turning it into gated communities for plushie synths, expanding into communities catering to other synths and discriinated-against-but-wealthy populations. 
+Owner/manager of gated communities for plushie synths, expanding into communities catering to other synths and discriinated-against-but-wealthy populations. 
 
-Security provided by The Happy Home Academy, particularly their Heavy Weapons Squad: commander is Kodiak. 
+Security provided by The Happy Home Academy, particularly their Heavy Weapons Squad: Chief of Security is Kodiak. 
 
 ## Radiant Impressions
 
