@@ -8,7 +8,11 @@ Security provided by The Happy Home Academy, particularly their Heavy Weapons Sq
 
 ## Radiant Impressions
 
-Boutique for galactic fashions. Eclectic: it stocks whatever Trill proprietor Nanheen Reel feels like at any given time. 
+Level 10. Boutique for galactic fashions. Eclectic: it stocks whatever Trill proprietor Nanheen Reel feels like at any given time. 
+
+## Discount Dumpster
+
+Level 4. A giant warehouse of "bargains." You're on your own to sort through the completely randomized inventory. 
 
 # Restaurants
 
