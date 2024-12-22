@@ -33,9 +33,9 @@ Residential for workers on Levels 1 and 2. Primarily Dome Ops, with a fair bit o
 
 ### Levels 4-6
 
-Squats, lots of abandoned territory. What territory is occupied is generally claimed and fought over by some sort of gang. These range from de facto municipal governments to Sharks v Jets bored-teen gangs. 
+Focus of the efforts of gentrifiers and reclaimers these days. What territory is occupied is generally claimed and fought over by some sort of gang. These range from de facto municipal governments to Sharks v Jets bored-teen gangs. 
 
-The Sailor Scouts claim a decent bit of territory on Level 4. 
+The Sailor Scouts claim a decent bit of territory on Level 4, which has gone severely boho - at least until the prices get driven further up. 
 
 ### Level 7
 
@@ -43,11 +43,11 @@ Sealed off, for gut-watering terrors.
 
 ### Level 8
 
-Squats, largely abandoned. Too close to Level 7 for a lot of people. Rampant rumors of disappearances, which oddly aren't shared on Level 6.
+Squats, largely abandoned. Too close to Level 7 for a lot of people. Rampant rumors of disappearances, which oddly aren't shared on Level 6. Even the desperately poor but marginally sane won't live here: there's plenty of slums in Koto City that don't fuck with your mind. 
 
 ### Level 9
 
-Once the focus of gentrifiers and Reclaimers, now solidly middle- to upper-middle-class. The Nook, Inc. Islands are here, as is [Haywood Heights](https://github.com/kaseido/4thInternational/wiki/Haywood-Heights). 
+Once the focus of gentrifiers and Reclaimers, now solidly middle- to upper-middle-class. The Nook, Inc. Islands are here, as is [Haywood Heights](https://github.com/kaseido/4thInternational/wiki/Haywood-Heights). The artists, indie coffee shops, and quality second-hand stores are all on Level 4 these days. 
 
 ### Level 10
 
