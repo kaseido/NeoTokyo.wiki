@@ -57,4 +57,7 @@ Japanese/Mexican fusion, owned and operated by the [Crown In Exile](https://gith
 
 ### Release The Bats
 
-Goth club frequented by the [Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand). 
+Goth club, a favorite of Cydonia's. 
+
+### Dead But Dreaming
+Unofficial HQ of the [Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand). 
