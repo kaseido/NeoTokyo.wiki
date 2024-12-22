@@ -37,6 +37,10 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 
 Very quiet bar owned by the Wo Shing Wo. 
 
+### Nemesis
+
+*The* place for couture and bespoke personal defense ware. Ewan Troublegirl and Juan Nightstand, drag king proprietors. 
+
 ### [Ryokan Tarawaya](https://www.insidekyoto.com/a-night-at-tawaraya-japans-finest-ryokan)
 
 Tucked away in a residential neighborhood.
@@ -61,3 +65,4 @@ Goth club, a favorite of Cydonia's.
 
 ### Dead But Dreaming
 Unofficial HQ of the [Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand). 
+
