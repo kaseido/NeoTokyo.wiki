@@ -12,7 +12,7 @@ League standings based on a matrix of win/loss record and total points scored.
 A novelty team, dressing in costumes from classic CRE cartoons - but they're notably vicious, and they put on a great show.
 * The Dome Demons: Owned by Nguyen Acquisitions. 
 * the Drift Dolphins 
-* the Koto City Commandos 
+* the Koto City (formerly Spire) Samurai, also owned by Nguyen Acquisitions. 
 * the Lavigne Lightning (terminated 2374, franchise transferred to the Haiphong Howitzers: Owned by Dekyan Zhukov)
 * the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
 
