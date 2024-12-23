@@ -1,3 +1,7 @@
+## Digit Alice and the Jade Dragonfly
+
+[Session 7: High Fashion Fishing](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-High-Fashion-Fishing)
+
 [Session 6: MIRU’s Hades](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-MIRU%E2%80%99s-Hades)
 
 [Session 5: The Old College Try](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-The-Old-College-Try)
