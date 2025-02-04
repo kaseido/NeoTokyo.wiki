@@ -41,6 +41,10 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 
 ## Businesses
 
+### Radiant Impressions
+
+A boutique specializing in galactic fashions, current and historical. Nanheen Reel, nonbinary Trill, proprietor. 
+
 ### Nemesis
 
 *The* place for couture and bespoke personal defense ware. Ewan Troublegirl and Juan Nightstand, drag king proprietors. 
