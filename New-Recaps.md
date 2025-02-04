@@ -1,4 +1,5 @@
 ## Digit Alice and the Jade Dragonfly
+[Session 9: Smells Like Fish](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-Smells-Like-Fish)
 
 [Session 7: High Fashion Fishing](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-High-Fashion-Fishing)
 
