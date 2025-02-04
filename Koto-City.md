@@ -90,5 +90,9 @@ A local in the Chiba District. Unlikely Alias, a low-rent fixer for gang contrac
 
 Diva Puchkov, proprietor. 
 
+## Other
 
+### The Qīng-huā
+
+Headquarters of the Wo Shing Wo group of the Triad. 
 
