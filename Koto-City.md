@@ -41,6 +41,10 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 
 ## Businesses
 
+### The Belgrave
+
+Hyper-luxury hotel, members only. There's no frontage, just a plain garage door off an alley. 
+
 ### Radiant Impressions
 
 A boutique specializing in galactic fashions, current and historical. Nanheen Reel, nonbinary Trill, proprietor. 
