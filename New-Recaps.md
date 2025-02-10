@@ -1,5 +1,6 @@
 ## Clash of Titans
 
+[Session 1: Death and Taxes](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Death-and-Taxes)
 
 ## Digit Alice and the Jade Dragonfly
 [Session 9: Smells Like Fish](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-Smells-Like-Fish)
