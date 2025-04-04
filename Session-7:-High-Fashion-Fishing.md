@@ -9,7 +9,7 @@ However, Alice has gotten a brief Morse Code message out to him: don’t trust a
 
 **News for Lane**
 
-_Hey choomers! Remember yesterday’s hot tip, Lavigne Exotic Mobilites (LEM on the Old Dome Exchange)! This just in, there was a firefight last night at an abandoned complex on the Drift, and by firefight we mean tanks were rolling!_
+_Hey choomers! Remember yesterday’s hot tip, Lavigne Exotic Mobilites (LEM on the Old Dome Exchange)! This just in, there was a firefight last night at an abandoned complex in Haiphong, and by firefight we mean tanks were rolling!_
 
 _Our intrepid researchers learned that the facility is registered to Exanic Engineering, a subsidiary of, you guessed it, LEM! What could be out there worth a couple million in battalion rental time? And who paid the bills: Tiffany Nguyen or Dekyan Zhukov? Our money’s on the Titan of Tanks, the big D himself – but Tiff’s Dome Demons *slaughtered* Dek’s Haiphong Howitzers last season – she doesn’t play for second place, so don’t count her out in the battle for whatever the hell LEM has going for it! Place your bets NOW at Takeover Time Corporate Speculations, a safe and secure Cheerful Rodent Empire operation!_
 
