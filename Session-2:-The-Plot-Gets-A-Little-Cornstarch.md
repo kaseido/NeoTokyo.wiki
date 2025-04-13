@@ -9,16 +9,27 @@ The Clowder asks Rina’s opinion about going to subspace comms between Colonies
 
 On the last day of the week Lane briefs the team on what they know about the Zhukov situation: 
 •	The team has access to the following assets of Tiffany’s:
+
 o	Avant Specialized Services: a black-ops unit that the Tsuis work for
+
 o	TFS Specialized Defense: a mercenary company specializing in anti-armor defense
+
 o	TreeHouse: an ocean abatement and terraforming company based in the Drift Arcology
+
 o	You can expense anything up to 50K NB without Eloise’s approval; above that, you need to go through her, and if it’s an asset, Tiffany keeps it after the job
+
 •	Zhukov has an undersea lair off the coast of Haiphong, not far from the Drift Arcology: you have the purchase orders, though not detailed blueprints or specs. Labor contracts just specify “off the coast of Haiphong,” a 500km operational radius, and certifications required for construction at 100 meters depth (which means you can’t just rent tourist scuba gear and go check it out).
+
 •	He staged an armed raid on an abandoned industrial complex in Haiphong, formerly owned by Exanic Engineering.
+
 •	Exanic used to build ground-to-space planes. There haven’t been any since the war. Did Zhukov get all or parts of one? If he controls ground to orbit, he pretty much controls trade with the Ferengi Alliance. This is bad. 
+
 •	He blew up Lane’s apartment with rocket launchers: he seems to like overkill.
+
 •	You don’t know where he is, why he has an undersea lair, or what his next moves are in striking at Lane and Tiffany.
+
 •	You may want to do recon in Haiphong, on the Drift Arcology, or at sea. 
+
 •	You can drive to Haiphong for 1.5 days round the clock travel time, shifting drivers, or take the bullet train for 6 hours. You can always rent something on the other side. 
 
 It's Happy Aura Hour in the bar. Rina shows up in full Cinnamon Twirl costume. Rook is in Sexy Starscream Cult costume. Lane is in street clothes, but stylish and expensive. Kestrel is in band-branded clothes. 
