@@ -1,5 +1,7 @@
 ## Clash of Titans
 
+[Session 2: The Plot Gets A Little Cornstarch](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-The-Plot-Gets-A-Little-Cornstarch)
+
 [Session 1: Death and Taxes](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Death-and-Taxes)
 
 ## Digit Alice and the Jade Dragonfly
