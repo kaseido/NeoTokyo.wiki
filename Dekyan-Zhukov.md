@@ -15,7 +15,9 @@ Seems to have rather more personal wealth than his former corporate position wou
 
 ## Assets Personally Owned (on the books)
 
-### The Haiphong Howitzers rollerball franchise
+### The Haiphong Howitzers [Rollerball ](https://github.com/kaseido/NeoTokyo/wiki/Rollerball) franchise
+
+### [Zhukov Amalgamated Transport](https://github.com/kaseido/NeoTokyo/wiki/BADI#zhukov-amalgamated-transport)
 
 ## Assets Personally Owned (off the books)
 
