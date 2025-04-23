@@ -8,4 +8,12 @@ Before the bombardment it had a population well over 1 million, but there were f
 
 The Wreck is a warren, inhabited by literally countless squatters: people who can't come to grips with the destruction of the city, people fleeing bounties, and the generally down-and-out. Yet there's more civic pride in The Ruin than in Koto City or the upper levels of Old Dome. There's even talk of organizing a rollerball team, the Wreck Refugees. 
 
+Home to most of the uplifted [Cats](https://github.com/kaseido/NeoTokyo/wiki/Cats).
+
+## Key Residents
+
+### [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
+
+### [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie)
+
 
