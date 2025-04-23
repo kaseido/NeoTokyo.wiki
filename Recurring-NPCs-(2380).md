@@ -31,6 +31,8 @@ But if you need a kidney in under 15 minutes? She'll get it there, if it means c
 
 Nonbinary (and very fashionable) unjoined Trill proprietor of Radiant Impressions, a boutique specializing in offworld couture. No, they do **not** stock *raincoats.*
 
+## [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev)
+
 # Enemies
 
 ## [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov)
