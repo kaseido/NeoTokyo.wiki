@@ -41,33 +41,35 @@ During meetings held there, crew gets +2 to Bribery, Bureaucracy, Business, Conv
 
 With access to an Evidence Wall, Lawmen and Medias gain a +2 bonus to Composition, Criminology, Cryptography, Deduction, Education, Forgery, Library Search, and Photograph/Film Checks as they apply to ongoing investigations. (baked in, up to me to state when the bonus does NOT apply). 
 
-Bedrooms: Lane
-
-
+### Bedrooms: Lane
 
 ## Third Floor
 
-Bedrooms: Rook
+### Bedrooms: Rook
 
 ## Rooftop
 
-Terrace Bar
+### Terrace Bar
 
 Newly upgraded fire escape stairs down to street level.
 
 
-## Next Door
+# Next Door
 
-### Garage
+## Garage: Ground Floor
 
 Room for Compact Groundcar (Happy Smile)
 
-Training Area + Upgrade
+## Second Floor
+
+### Training Area + Upgrade
 
 Use one week of downtime to practice weapons skills, for +1 to all checks with it until the mission is completed or they Practice again. Solos get two points to allocate
 
-Workshop + Upgrade
+### Workshop + Upgrade
 
 Can spend Upgrade, Fabrication, or Invention Expertise across three projects at once.
+
+## Third Floor
 
 Bedrooms: Kestrel, Jiefan
