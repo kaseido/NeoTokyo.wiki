@@ -18,3 +18,7 @@ Seems to have rather more personal wealth than his former corporate position wou
 ### The Haiphong Howitzers rollerball franchise
 
 ## Assets Personally Owned (off the books)
+
+One partially-cannibalized space plane and some crates of spare parts, the only privately-owned ground-to-orbit passenger capacity on the planet. 
+
+One undersea base, location hidden. 
