@@ -4,10 +4,7 @@ Venture capital firm, meteorically successful.
 
 Partnered with Starscream in ownership of the startup Rollerball team in Old Dome, and in a burgeoning business in bio-mimicking systems for full-body replacements. 
 
-## CEO Tiffany Nguyen
-
-40-ish. Long a fixture of the corporate social scene, darling of the celebrity tabloids. One of the most hard-charging entrepreneurs on the planet. Has a thing for fast bikes (and fast women). 
-
+## CEO [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)
 
 ## Subsidiaries
 
