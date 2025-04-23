@@ -52,14 +52,6 @@ Human liaison for the Myatna-Nyseth Drift Arcology.
 
 ### [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
 
-### Doctor Moopsie
-
-Yes, she's an actual MD, one of the last awarded by Shimizu U.. before the kaboom.
-
-No fixed abode: lives with the local Colony, but has a superb operating theater tucked away in the Ruins.
-
-Rina's pediatrician, which was an *experience*
-
-Now in the body of Moopsie's deceased partner, killed in the Netwatch raid that captured Alice. Hoping there's a ghost of Flamingo Grievous in the machine. 
+### [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie)
 
 ### [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev)
