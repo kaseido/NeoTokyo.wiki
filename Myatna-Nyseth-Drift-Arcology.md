@@ -8,7 +8,7 @@ The Aspect children grew up here, and their parents still live there.
 
 Nguyen Holdings owns a subsidiary here, **TreeHouse,** engaged in ocean terraforming and scientific research. 
 
-**The Emerald Blossom Resort **is the best hotel in town, rooms NB300/night. 
+**The Emerald Blossom Resort** is the best hotel in town, rooms NB300/night. 
 
 **Nightshade** is the premier intimate concert venue.
 
