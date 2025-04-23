@@ -2,18 +2,22 @@ Once a quiet bar owned by Bedwyr "the Vole" Volante, now a center of chaos.
 
 Runs regular karaoke nights, and the occasional Happy Aura Hour, which of course draws quite a bit of Gorn clientele. 
 
-Morale Boost L2
-At the beginning of every month, each crew member can restore 1d6/2 Humanity
-Members of the crew naturally heal at BODY+1, stacks with Medbay. 
+
 
 
 ### Upgrades
-steel reinforce street-facing walls (from 10 HP to 50 HP)          
-replace windows with Thick Bulletproof Glass (30 HP)           
-reinforce front door (from 10 HP to 50 HP)                   	          	
-8 hour backup generator                                                   	          
-Upgrade fire escape                                                           	          	
-
+steel reinforce street-facing walls (from 10 HP to 50 HP)
+          
+replace windows with Thick Bulletproof Glass (30 HP)     
+      
+reinforce front door (from 10 HP to 50 HP)      
+             	          	
+8 hour backup generator
+                                                   	          
+Upgrade fire escape 
+                                                          	          	
+Morale Boost L2: At the beginning of every month, each crew member can restore 1d6/2 Humanity
+Members of the crew naturally heal at BODY+1, stacks with Medbay. 
 	
 
 ## Basement
