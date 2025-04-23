@@ -44,6 +44,10 @@ A heavy mercenary company, specializing in repelling armored assaults.
 
 Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology).
 
+Tuan Vinh Quanh, Chief of Security
+
+
+
 ### Zetatech
 
 Network architectures and defense systems, especially Black ICE.
