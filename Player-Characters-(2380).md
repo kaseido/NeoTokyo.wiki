@@ -31,7 +31,9 @@ Recent Events:
 
 Lane’s return to investigative reporting has pulled her back into dangerous waters, from uncovering insurance scams to navigating gang conflicts and corporate corruption. While her experiences in fashion have refined her public persona, her heart remains in the hunt for hidden truths. Her unique blend of style, combat ability, and investigative skill makes her a formidable presence in any setting.
 
+## Jiefan Hsao
 
+Until recently a driver/bodyguard for the Wo Shing Wo Triad group. The team bought out her contract because they realized they needed an adult around :) 
 
 ## Six "Fennec" Williams
 
