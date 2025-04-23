@@ -32,7 +32,21 @@ A Colony is made up of multiple pounces able to access the same server node, gen
 
 A clowder is a parliament of cats, only called in response to matters effecting the species as a whole. 
 
-The most recent clowder was four days ago, in response to the expulsion of Netwatch. 
+There was a Clowder just after New Years, in response to the expulsion of Netwatch. Another one was called to decide whether to add subspace transmitters to the Colony server hubs. 
+
+## Notable Cats
+
+### Grandfather
+
+Head of the Clowder, based in The Wreck.
+
+### Hayate
+
+Human liaison for the Haiphong Colony, based in the old Exanic warehouse.
+
+### Kaito
+
+Human liaison for the Myatna-Nyseth Drift Arcology.
 
 ## Human(-oids) of Interest
 
@@ -45,6 +59,7 @@ Yes, she's an actual MD, one of the last awarded by Shimizu U.. before the kaboo
 No fixed abode: lives with the local Colony, but has a superb operating theater tucked away in the Ruins.
 
 Rina's pediatrician, which was an *experience*
- 
+
+Now in the body of Moopsie's deceased partner, killed in the Netwatch raid that captured Alice. Hoping there's a ghost of Flamingo Grievous in the machine. 
 
 ### [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev)
