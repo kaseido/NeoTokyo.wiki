@@ -60,7 +60,7 @@ Newly upgraded fire escape stairs down to street level.
 
 ### Garage
 
-Room for Compact Groundcar
+Room for Compact Groundcar (Happy Smile)
 
 Training Area + Upgrade
 
@@ -70,4 +70,4 @@ Workshop + Upgrade
 
 Can spend Upgrade, Fabrication, or Invention Expertise across three projects at once.
 
-Bedroom: Kestrel
+Bedrooms: Kestrel, Jiefan
