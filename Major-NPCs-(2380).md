@@ -17,7 +17,7 @@ But if you need a kidney in under 15 minutes? She'll get it there, if it means c
 
 ## [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
 
-[Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)
+## [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)
 
 
 # Informants
