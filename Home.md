@@ -10,6 +10,8 @@
 
 ### [Ruin Island](https://github.com/kaseido/NeoTokyo/wiki/Ruin-Island)
 
+### [The Wreck](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-Mega-City-Pyramid)
+
 ## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
 
 ## [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities)
