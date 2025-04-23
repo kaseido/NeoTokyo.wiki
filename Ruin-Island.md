@@ -1,23 +1,20 @@
 Once a quiet bar owned by Bedwyr "the Vole" Volante, now a center of chaos. 
 
-Runs regular karaoke nights, and the occasional Happy Aura Hour, which of course draws quite a bit of Gorn clientele. 
-
-
+Runs regular karaoke nights, and the occasional [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura) Hour, which of course draws quite a bit of Gorn clientele. 
 
 
 ### Upgrades
-steel reinforce street-facing walls (from 10 HP to 50 HP)
-          
-replace windows with Thick Bulletproof Glass (30 HP)     
-      
-reinforce front door (from 10 HP to 50 HP)      
-             	          	
-8 hour backup generator
-                                                   	          
-Upgrade fire escape 
-                                                          	          	
-Morale Boost L2: At the beginning of every month, each crew member can restore 1d6/2 Humanity
-Members of the crew naturally heal at BODY+1, stacks with Medbay. 
+* steel reinforce street-facing walls (from 10 HP to 50 HP)
+
+* replace windows with Thick Bulletproof Glass (30 HP)     
+     
+* reinforce front door (from 10 HP to 50 HP)      
+            	          	
+* 8 hour backup generator
+                                                 	          
+* Upgrade fire escape 
+                                                         	          	
+* Morale Boost L2: At the beginning of every month, each crew member can restore 1d6/2 Humanity; Members of the crew naturally heal at BODY+1, stacks with Medbay. 
 	
 
 ## Basement
@@ -25,9 +22,7 @@ Members of the crew naturally heal at BODY+1, stacks with Medbay.
 ### Server Room + Upgrade
 Netrunner can use Electronic/Security Tech to Upgrade, Fabricate, and Invent Cyberdecks, Cyberdeck Hardware, and Cyberdeck Programs as if they were a Tech Using the Maker Role Ability at their Interface Score.
 
-Net Architecture
-
-Rina’s sleeping area
+### Rina’s sleeping area
 
 ## Club Level: Ground Floor
 
@@ -78,4 +73,4 @@ Can spend Upgrade, Fabrication, or Invention Expertise across three projects at 
 
 ## Third Floor
 
-Bedrooms: Kestrel, Jiefan
+### Bedrooms: Kestrel, Jiefan
