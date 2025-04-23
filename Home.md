@@ -8,6 +8,8 @@
 
 ### [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City)
 
+### [Ruin Island](https://github.com/kaseido/NeoTokyo/wiki/Ruin-Island)
+
 ## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
 
 ## [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities)
