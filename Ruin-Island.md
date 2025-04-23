@@ -29,7 +29,13 @@ Net Architecture
 
 Rina’s sleeping area
 
-## Club Level
+## Club Level: Ground Floor
+
+### Bar: Drinkmaster 5000
+
+### Dance Floor
+
+### Karaoke Stage
 
 ### Lounge
 
