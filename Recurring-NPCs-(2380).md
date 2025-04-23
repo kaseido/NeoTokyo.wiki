@@ -1,3 +1,8 @@
+# Power Players
+
+## [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
+
+## [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)
 
 # The Wreck
 
@@ -13,20 +18,18 @@ Nymphie's most trusted ally. Just a chick with a bike who makes deliveries in th
 
 But if you need a kidney in under 15 minutes? She'll get it there, if it means cutting through a war zone. 
 
-# Power Players
 
-## [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
-
-## [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)
-
-
-# Informants
+# Allies and Resources
 
 ## [Da Tsui](https://github.com/kaseido/NeoTokyo/wiki/Da-Tsui)
 
 ## [Deadman](https://github.com/kaseido/NeoTokyo/wiki/Deadman)
 
 ## [Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/Hua-Tsui)
+
+## Nanheen Reel
+
+Nonbinary (and very fashionable) unjoined Trill proprietor of Radiant Impressions, a boutique specializing in offworld couture. No, they do **not** stock *raincoats.*
 
 # Enemies
 
