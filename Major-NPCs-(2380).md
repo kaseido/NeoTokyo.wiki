@@ -1,9 +1,26 @@
 
-# Connections
+# The Wreck
 
 ## [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
 
+## [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie)
+
+## Liv
+
+By the time she was 15, she gave up on trying to get people to call her "The Deliverator."
+
+Nymphie's most trusted ally. Just a chick with a bike who makes deliveries in the Sprawl. That's all.
+
+But if you need a kidney in under 15 minutes? She'll get it there, if it means cutting through a war zone. 
+
+# Power Players
+
 ## [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
+
+[Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)
+
+
+# Informants
 
 ## [Da Tsui](https://github.com/kaseido/NeoTokyo/wiki/Da-Tsui)
 
@@ -11,11 +28,10 @@
 
 ## [Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/Hua-Tsui)
 
-# Other
+# Enemies
 
 ## [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov)
 
-## [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#ceo-tiffany-nguyen)
 
 # KIFD
 
