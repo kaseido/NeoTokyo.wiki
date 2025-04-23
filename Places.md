@@ -27,7 +27,9 @@ They may not have indoor plumbing, but they've got a damn good rollerball team.
 
 ## Haiphong
 
-Port city that's the gateway to the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology), on the maglev line from Old Dome. 
+Port city that's the gateway to the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology), on the maglev line from Old Dome. Prone to acid rain. 
+
+Now home to a cat Colony under the leadership of Hayate.
 
 ## Sado Island
 
