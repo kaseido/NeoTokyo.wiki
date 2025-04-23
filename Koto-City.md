@@ -41,6 +41,8 @@ The [Gorn](https://github.com/kaseido/4thInternational/wiki/Aliens#gorn) area, i
 
 ## Businesses
 
+### [Ruin Island](https://github.com/kaseido/NeoTokyo/wiki/Ruin-Island)
+
 ### [Big Al's Brains, Guts, & Drugs](https://github.com/kaseido/NeoTokyo/wiki/Big-Al's-Brains,-Guts,-&-Drugs)
 
 ### The Belgrave
