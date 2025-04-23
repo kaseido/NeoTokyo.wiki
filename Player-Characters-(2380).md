@@ -1,5 +1,5 @@
 ## Lane Bly
-Lane’s Values
+### Lane’s Values
 
     Justice – Pursues justice, even bending the rules to take down the guilty.
 
@@ -11,7 +11,7 @@ Lane’s Values
 
     Presentation – Recognizes the power of appearance and uses it strategically to influence and succeed.
 
-Background:
+### Background:
 
 Born in 2343, Lane Bly's early years were marked by tenacity and an insatiable curiosity. Growing up in a world riddled with corruption and corporate schemes, Lane gravitated towards journalism, quickly making a name for herself as an investigative reporter. Her career reached its peak when she began to unravel her own family's deep betrayals. Her personal investigation became intertwined with the larger events of the Dominion War, which had a devastating impact on Lane when her family were all killed during the attack on San Francisco. 
 
@@ -27,7 +27,7 @@ Lane is pragmatic and driven by a thirst for uncovering the truth. Her time as a
 
 Able to move between high society and the gritty streets with ease, Lane combines her stylish exterior with a sharp mind, always ready to tackle the next mystery with relentless focus.
 
-Recent Events:
+### Recent Events:
 
 Lane’s return to investigative reporting has pulled her back into dangerous waters, from uncovering insurance scams to navigating gang conflicts and corporate corruption. While her experiences in fashion have refined her public persona, her heart remains in the hunt for hidden truths. Her unique blend of style, combat ability, and investigative skill makes her a formidable presence in any setting.
 
