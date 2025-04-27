@@ -10,6 +10,8 @@
 
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
+## [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong)
+
 ## [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
 
 ## [Lavigne Arcology (destroyed)](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
@@ -25,11 +27,6 @@ Ten generations of people who didn't believe in anti-radiation meds. Your basic 
 
 They may not have indoor plumbing, but they've got a damn good rollerball team. 
 
-## Haiphong
-
-Port city that's the gateway to the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology), on the maglev line from Old Dome. Prone to acid rain. 
-
-Now home to a cat Colony under the leadership of Hayate.
 
 ## Sado Island
 
