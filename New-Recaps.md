@@ -2,6 +2,8 @@
 
 [Session 5: That’s Why They Called It BADI](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-That%E2%80%99s-Why-They-Called-It-BADI)
 
+[Session 4: Wetrunner](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Wetrunner)
+
 [Session 3: Road Trip!](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-Road-Trip!)
 
 [Session 2: The Plot Gets A Little Cornstarch](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-The-Plot-Gets-A-Little-Cornstarch)
