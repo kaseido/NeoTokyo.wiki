@@ -1,5 +1,7 @@
 ## Clash of Titans
 
+[Clash of Titans: The Story Thus Far](https://github.com/kaseido/NeoTokyo/wiki/Clash-of-Titans:-The-Story-Thus-Far)
+
 [Session 5: That’s Why They Called It BADI](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-That%E2%80%99s-Why-They-Called-It-BADI)
 
 [Session 4: Wetrunner](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Wetrunner)
