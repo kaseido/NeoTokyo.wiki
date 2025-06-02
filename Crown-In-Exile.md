@@ -32,6 +32,8 @@ Has only one hobby, cruelty, but it takes many forms.
 
 Former Bolshoi Prima Ballerina. Notably silent. 
 
+Her sons after Yuri were all lost to tragic accidents. Her younger daughters are doing just fine. 
+
 ### Princess Yekaterina
 
 Just come of "marriageable age." Not in the line of succession. 
