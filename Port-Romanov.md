@@ -15,7 +15,7 @@ Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.
 
 ## Novy Kreml
 
-The geographic center of the city is the Novy Kreml, home of the Imperial Palace suites, the "government," and official culture. 
+The geographic center of the city and home of the Imperial Palace suites, the "government," and official culture. 
 
 ### Imperial Palace Suites
 
