@@ -10,25 +10,19 @@
 
 ## [The Sprawl](https://github.com/kaseido/4thInternational/wiki/The-Sprawl)
 
+## [Baikonur Industrial Zone](https://github.com/kaseido/4thInterstellar/wiki/Baikonur-Industrial-Zone)
+
 ## [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong)
 
 ## [The Drift (formally the Myatna-Nyseth Drift Arcology}](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
 
 ## [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
 
+## Islands, Open Ocean Facilities, and Undersea
+
 ## [Lavigne Arcology (destroyed)](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
 
 ## [Yamato Station (destroyed)](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station)
-
-## [Baikonur Industrial Zone](https://github.com/kaseido/4thInterstellar/wiki/Baikonur-Industrial-Zone)
-
-
-## The Outback
-
-Ten generations of people who didn't believe in anti-radiation meds. Your basic Mad Max post-apoc. Frenemies with the Dirty Hippies: as likely to buy produce as to burn villages to the ground. 
-
-They may not have indoor plumbing, but they've got a damn good rollerball team. 
-
 
 ## Sado Island
 
