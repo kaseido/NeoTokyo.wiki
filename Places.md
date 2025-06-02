@@ -18,13 +18,6 @@
 
 ### [Baikonur Industrial Zone](https://github.com/kaseido/4thInterstellar/wiki/Baikonur-Industrial-Zone)
 
-
-## Other
-
-### [The Outback](https://github.com/kaseido/NeoTokyo/wiki/The-Outback)
-
-
-
 ## [Islands, Offshore and Undersea Facilities](https://github.com/kaseido/NeoTokyo/wiki/Offshore)
 
 ### [The Drift (formally the Myatna-Nyseth Drift Arcology}](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
@@ -35,3 +28,6 @@
 
 ### [Yamato Station (destroyed)](https://github.com/kaseido/4thInterstellar/wiki/Yamato-Station)
 
+## Other
+
+### [The Outback](https://github.com/kaseido/NeoTokyo/wiki/The-Outback)
