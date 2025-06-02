@@ -8,7 +8,7 @@ Frequent shindigs blurring the line between Imperial Ball larp and political rec
 
 City of 500,000 20km inland from the Sea of Stalin, a Mediterranean-sized bay, north and far east of Koto City, on the other side of the planet from the Drift. Built on the bullseye pattern like Moscow, bisected by the Moskva River, which descends from the Mountains of the Boyars farther northeast. 
 
-### Grand Cathedral of the Outer Gods
+## Grand Cathedral of the Outer Gods
 
 Across the river from the Novy Kreml. Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.
 
