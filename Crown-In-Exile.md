@@ -18,6 +18,19 @@ There is no 13 Ulitsa Chornaya Vdova.
 
 ## Royal Family
 
-Tsar Aleksandr IX currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that context. His daughter, Princess Yekaterina, has just come of "marriageable age." 
+### Tsar Aleksandr IX currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that context. Genial, loves his eldest sun, his hunting horses, and his borzois, definitely not in that order. Rumored to be under the control of Grand Duchess Martine, via drugs, implants, a geas, or various combinations thereof.   
 
-Grand Duchess Martine, however, is not content to be cosplay-royalty. She has Plans. 
+### Crown Prince Yuri
+
+Has only one hobby, cruelty, but it takes many forms. 
+
+### Tsarina Lyubov
+
+Former Bolshoi Prima Ballerina. Notably silent. 
+
+### Princess Yekaterina, has just come of "marriageable age." Not in the line of succession. 
+
+### Grand Duchess Martine
+
+Not content to be cosplay-royalty. She has Plans. 
+
