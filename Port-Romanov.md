@@ -12,9 +12,6 @@ Across the river from the Novy Kreml.
 
 Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.
 
-## PivZavod #7 Iminii Lenina
-
-If you want to know what happened to PivZavods 1-6, just go into any pub and announce that Commissar's Head Lager doesn't taste *nearly* enough like light machine oil. 
 
 ## Novy Kreml
 
@@ -33,6 +30,11 @@ The center of ballet culture on NeoTokyo. Quite a few daughters of the Old Dome 
 ## 13 Ulitsa Chornaya Vdova
 
 There is no 13 Ulitsa Chornaya Vdova.
+
+## PivZavod #7 Iminii Lenina
+
+If you want to know what happened to PivZavods 1-6, just go into any pub and announce that Commissar's Head Lager doesn't taste *nearly* enough like light machine oil. 
+
 
 # Royal Family
 
