@@ -28,7 +28,7 @@ Quite the tourist attraction - although the Tsars in Exile have actual tombs dow
 
 ### Novy Bolshoi Teatr
 
-The center of ballet culture on NeoTokyo. 
+The center of ballet culture on NeoTokyo. Quite a few daughters of the Old Dome Japanese aristocracy are sent there, to the extent that there hasn't been an ethnic-Russian prima ballerina since, well, the current Tsarina, Some Time Ago. The ethnonationalists are not pleased, but it's only old zaibatsu money that keeps the doors open. 
 
 ## 13 Ulitsa Chornaya Vdova
 
