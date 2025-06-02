@@ -1,6 +1,6 @@
 # Crown-In-Exile
 
-This [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs)(ironically) is a rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment. 
+This [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs) (ironically) is a rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment. 
 
 Frequent shindigs blurring the line between Imperial Ball larp and political recruitment. 
 
