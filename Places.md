@@ -20,6 +20,8 @@
 
 ## [Islands, Offshore and Undersea Facilities](https://github.com/kaseido/NeoTokyo/wiki/Offshore)
 
+### [The Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology)
+
 ## Destroyed
 
 ### [Lavigne Arcology (destroyed)](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
