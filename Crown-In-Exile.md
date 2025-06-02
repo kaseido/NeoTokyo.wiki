@@ -12,6 +12,10 @@ City of 500,000 20km inland from the Sea of Stalin, a Mediterranean-sized bay, n
 
 The center of the city is the Novy Kreml, center of "government" and official culture. The underground Cenotaphs of Imperial Rus' are quite the tourist attraction - although the Tsars in Exile have actual tombs down there as well. 
 
+### 13 Ulitsa Chornaya Vdova
+
+There is no 13 Ulitsa Chornaya Vdova.
+
 ## Royal Family
 
 Tsar Alexander IX currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that context. His daughter, Princess Yekaterina, has just come of "marriageable age." 
