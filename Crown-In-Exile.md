@@ -12,7 +12,9 @@ City of 500,000 20km inland from the Sea of Stalin, a Mediterranean-sized bay, n
 
 The geographic center of the city is the Novy Kreml, home of the Imperial Palace suites, the "government," and official culture. 
 
-### The underground Cenotaphs of Imperial Rus' are quite the tourist attraction - although the Tsars in Exile have actual tombs down there as well. 
+### The underground Cenotaphs of Imperial Rus' 
+
+Quite the tourist attraction - although the Tsars in Exile have actual tombs down there as well. 
 
 ### Novy Bolshoi Teatr
 
