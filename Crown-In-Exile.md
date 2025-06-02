@@ -18,6 +18,6 @@ There is no 13 Ulitsa Chornaya Vdova.
 
 ## Royal Family
 
-Tsar Alexander IX currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that context. His daughter, Princess Yekaterina, has just come of "marriageable age." 
+Tsar Aleksandr IX currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that context. His daughter, Princess Yekaterina, has just come of "marriageable age." 
 
 Grand Duchess Martine, however, is not content to be cosplay-royalty. She has Plans. 
