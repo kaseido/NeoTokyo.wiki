@@ -12,7 +12,7 @@
 
 ### [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong)
 
-## Imperial Rus'
+## [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus')
 
 ### [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
 
