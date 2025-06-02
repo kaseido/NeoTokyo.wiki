@@ -1,9 +1,19 @@
 # Crown-In-Exile
 
-A rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment. 
+This [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs)(ironically) is a rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment. 
 
 Frequent shindigs blurring the line between Imperial Ball larp and political recruitment. 
 
-Tsar Alexander IX currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that context. 
+## Port Romanov
+
+City of 500,000 20km inland from the Sea of Stalin, a Mediterranean-sized bay, north and far east of Koto City, on the other side of the planet from the Drift. Built on the bullseye pattern like Moscow, bisected by the Moskva River, which descends from the Mountains of the Boyars farther northeast. 
+
+### Novy Kreml
+
+The center of the city is the Novy Kreml, center of "government" and official culture. The underground Cenotaphs of Imperial Rus' are quite the tourist attraction - although the Tsars in Exile have actual tombs down there as well. 
+
+## Royal Family
+
+Tsar Alexander IX currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that context. His daughter, Princess Yekaterina, has just come of "marriageable age." 
 
 Grand Duchess Martine, however, is not content to be cosplay-royalty. She has Plans. 
