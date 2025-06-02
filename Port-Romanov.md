@@ -1,8 +1,4 @@
-# Crown-In-Exile
-
-This [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs) (ironically) is a rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment. 
-
-Frequent shindigs blurring the line between Imperial Ball larp and political recruitment. 
+Home to the Crown-In-Exile. This [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs) (ironically) is a rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment. Frequent sponsored shindigs blurring the line between Imperial Ball larp and political recruitment. 
 
 # Port Romanov
 
@@ -15,6 +11,10 @@ Built on the bullseye pattern like Moscow, bisected by the Moskva River, which d
 Across the river from the Novy Kreml. 
 
 Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.
+
+## PivZavod #7 Iminii Lenina
+
+If you want to know what happened to PivZavods 1-6, just go into any pub and announce that Commissar's Head Lager doesn't taste *nearly* enough like light machine oil. 
 
 ## Novy Kreml
 
