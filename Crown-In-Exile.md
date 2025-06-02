@@ -32,7 +32,9 @@ Has only one hobby, cruelty, but it takes many forms.
 
 Former Bolshoi Prima Ballerina. Notably silent. 
 
-### Princess Yekaterina, has just come of "marriageable age." Not in the line of succession. 
+### Princess Yekaterina
+
+Just come of "marriageable age." Not in the line of succession. 
 
 ### Grand Duchess Martine
 
