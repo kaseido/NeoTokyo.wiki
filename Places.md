@@ -16,6 +16,8 @@
 
 ## [The Drift (formally the Myatna-Nyseth Drift Arcology}](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
 
+[The Outback](https://github.com/kaseido/NeoTokyo/wiki/The-Outback)
+
 ## [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
 
 ## Islands, Open Ocean Facilities, and Undersea
