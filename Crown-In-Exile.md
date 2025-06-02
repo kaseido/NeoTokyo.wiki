@@ -40,7 +40,9 @@ There is no 13 Ulitsa Chornaya Vdova.
 
 Currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that contex
 
-Genial, loves his eldest sun, his hunting horses, and his borzois, definitely not in that order. Rumored to be under the control of Grand Duchess Martine, via drugs, implants, a geas, or various combinations thereof.   
+Genial, loves his eldest surviving son, his hunting horses, and his borzois, definitely not in that order.
+
+Rumored to be under the control of Grand Duchess Martine, via drugs, implants, sorcery, or various combinations thereof.   
 
 ### Crown Prince Yuri
 
