@@ -40,7 +40,7 @@ If you want to know what happened to PivZavods 1-6, just go into any pub and ann
 
 ### Tsar Aleksandr IX 
 
-Currently claims the Imperial Russian throne, and sovereignty over all Russians in the galaxy. In practice, the head of state of the closest thing NeoTokyo has to a "nation." *Definitely* not head of government. 
+Currently claims the Imperial Russian throne and sovereignty over all Russians in the galaxy. In practice, the head of state of the closest thing NeoTokyo has to a "nation." *Definitely* not head of government. 
 
 Genial, loves his eldest surviving son, his hunting horses, and his borzois, definitely not in that order.
 
