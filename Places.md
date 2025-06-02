@@ -12,7 +12,7 @@
 
 ## [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong)
 
-## [The Drift (formally theMyatna-Nyseth Drift Arcology}](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
+## [The Drift (formally the Myatna-Nyseth Drift Arcology}](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
 
 ## [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
 
