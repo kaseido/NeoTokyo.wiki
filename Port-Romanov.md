@@ -38,11 +38,13 @@ There is no 13 Ulitsa Chornaya Vdova.
 
 ### Tsar Aleksandr IX 
 
-Currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that contex
+Currently claims the Imperial Russian throne, and sovereignty over all Russians in the galaxy. In practice, the head of state of the closest thing NeoTokyo has to a "nation." *Definitely* not head of government. 
 
 Genial, loves his eldest surviving son, his hunting horses, and his borzois, definitely not in that order.
 
 Rumored to be under the control of Grand Duchess Martine, via drugs, implants, sorcery, or various combinations thereof.   
+
+((Imagine Captain Marko Chornovil if he'd been raised in the Game of Thrones-verse and heavy-handedly mind-controlled
 
 ### Crown Prince Yuri
 
