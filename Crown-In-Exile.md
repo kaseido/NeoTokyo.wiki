@@ -12,7 +12,9 @@ Built on the bullseye pattern like Moscow, bisected by the Moskva River, which d
 
 ## Grand Cathedral of the Outer Gods
 
-Across the river from the Novy Kreml. Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.
+Across the river from the Novy Kreml. 
+
+Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.
 
 ## Novy Kreml
 
