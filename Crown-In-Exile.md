@@ -10,7 +10,13 @@ City of 500,000 20km inland from the Sea of Stalin, a Mediterranean-sized bay, n
 
 ### Novy Kreml
 
-The center of the city is the Novy Kreml, center of "government" and official culture. The underground Cenotaphs of Imperial Rus' are quite the tourist attraction - although the Tsars in Exile have actual tombs down there as well. 
+The center of the city is the Novy Kreml, center of "government" and official culture. 
+
+### The underground Cenotaphs of Imperial Rus' are quite the tourist attraction - although the Tsars in Exile have actual tombs down there as well. 
+
+### Novy Bolshoi Teatr
+
+The center of ballet culture on NeoTokyo. 
 
 ### 13 Ulitsa Chornaya Vdova
 
