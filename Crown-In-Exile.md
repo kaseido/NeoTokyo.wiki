@@ -18,7 +18,11 @@ There is no 13 Ulitsa Chornaya Vdova.
 
 ## Royal Family
 
-### Tsar Aleksandr IX currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that context. Genial, loves his eldest sun, his hunting horses, and his borzois, definitely not in that order. Rumored to be under the control of Grand Duchess Martine, via drugs, implants, a geas, or various combinations thereof.   
+### Tsar Aleksandr IX 
+
+Currently claims the Imperial Russian throne, and sovereignty over all Russians on NeoTokyo. Whatever a "Russian" is in that contex
+
+Genial, loves his eldest sun, his hunting horses, and his borzois, definitely not in that order. Rumored to be under the control of Grand Duchess Martine, via drugs, implants, a geas, or various combinations thereof.   
 
 ### Crown Prince Yuri
 
