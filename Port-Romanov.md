@@ -8,7 +8,9 @@ Home to the Crown-In-Exile, ironically a [Sov](https://github.com/kaseido/NeoTok
 
 ## Grand Cathedral of the Outer Gods
 
-Across the river from the Novy Kreml. 
+Across the river from the Novy Kreml. Formerly Galactic Orthodox, re- (de-?) consecrated fifteen years ago during the Great Revelation, in which Tsar Boris IV, the current Tsar's father, forcibly converted the population to the worship of the Elder Gods. 
+
+Spiritual home to the Grand Patriarch of Port Romanov and All Imperial Rus', Armitage, under the temporal authority of Magistros of Arkham Consolidated Holdings, Cormac Kiselyov. 
 
 Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.
 
@@ -26,6 +28,10 @@ Quite the tourist attraction - although the Tsars in Exile have actual tombs dow
 ### Novy Bolshoi Teatr
 
 The center of ballet culture on NeoTokyo. Quite a few daughters of the Old Dome Japanese aristocracy are sent there, to the extent that there hasn't been an ethnic-Russian prima ballerina since, well, the current Tsarina, Some Time Ago. The ethnonationalists are not pleased, but it's only old zaibatsu money that keeps the doors open. 
+
+## The Okhrana
+
+Imperial secret police. Not the greatest at technological espionage, but absolutely stellar with old-school tools. 
 
 ## 13 Ulitsa Chornaya Vdova
 
