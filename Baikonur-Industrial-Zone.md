@@ -2,7 +2,9 @@
 
 Way the hell out northeast, past the ConBrands farms and into [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus') territory. 
 
-Terraforming infrastructure, heavy fabrication, agricultural research (as the ConBrands farm belt is due south), and a lot of various sorts of things that want to be 2000 km from corporate HQ: sketchy research, black-site prisons, slave pens, you name it. 
+Hosted by Imperial Rus' as a corporate R&D park far from oversight by coastal administration. Terraforming infrastructure, heavy fabrication, agricultural research (as the ConBrands farm belt is due south), and a lot of various sorts of things that want to be 2000 km from corporate HQ: sketchy research, black-site prisons, slave pens, you name it. 
+
+Everybody knows the Okhrana tries its best at corporate espionage of its tenants: it keeps everybody on their toes. 
 
 ## Techtronika
 
