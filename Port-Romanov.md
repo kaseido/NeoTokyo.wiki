@@ -8,9 +8,9 @@ Home to the Crown-In-Exile, a [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sov
 
 ## Grand Cathedral of the Outer Gods
 
-Across the river from the Novy Kreml. Formerly Galactic Orthodox, re- (de-?) consecrated fifteen years ago during the Great Revelation, in which Tsar Boris IV, the current Tsar's father, forcibly converted the population to the worship of the Elder Gods, culminating in his joyous martyrdom. 
+Across the river from the Novy Kreml. Formerly Galactic Orthodox, re- (de-?) consecrated fifteen years ago during the Great Revelation, in which Saint Boris IV, father to the current Tsar, forcibly converted the population to the worship of the Elder Gods, culminating in his joyous martyrdom and ascencion of his son to the the Crown-In-Exile. 
 
-Spiritual home to the Grand Patriarch of Port Romanov and All Imperial Rus', Armitage, under the temporal authority of Magistros of Arkham Consolidated Holdings, Cormac Kiselyov. 
+Spiritual home to the Grand Patriarch of Port Romanov and All Imperial Rus', Armitage, under the temporal authority of the Magistros of Arkham Consolidated Holdings, Cormac Kiselyov. 
 
 Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.
 
