@@ -4,7 +4,7 @@ City of 500,000 20km inland from the Sea of Stalin, a Mediterranean-sized bay, n
 
 Built on the bullseye pattern like Moscow, bisected by the Moskva River, which descends from the Mountains of the Boyars farther northeast.
 
-Home to the Crown-In-Exile, a [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs) (ironically) that's long been a rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment, meme-making weirdos. Frequent sponsored shindigs blurring the line between Imperial Ball larp and political recruitment.  
+Home to the Crown-In-Exile, a [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs) (ironically) that's long been a rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment, meme-making weirdos. Frequent sponsored shindigs blurring the line between Imperial Ball larp and recruitment into the Okhrana.  
 
 ## Grand Cathedral of the Outer Gods
 
