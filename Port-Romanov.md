@@ -1,10 +1,10 @@
 # Port Romanov
 
-City of 500,000 20km inland from the Sea of Stalin, a frequently iced-over Mediterranean-sized bay, north and far east of Koto City, on the other side of the planet from the Drift. 
+Capital of Imperial Rus', and by far its largest city, with a population of 500,000, located 20km inland from the Sea of Stalin, a frequently iced-over Mediterranean-sized bay, north and far east of Koto City, on the other side of the planet from the Drift. 
 
 Built on the bullseye pattern like Moscow, bisected by the Moskva River, which descends from the Mountains of the Boyars farther northeast.
 
-Home to the Crown-In-Exile, a [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs) (ironically) that's long been a rallying point for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment, meme-making weirdos. Frequent sponsored shindigs blurring the line between Imperial Ball larp and recruitment into the Okhrana.  
+Home to the [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile), both the royal family and state administration of Imperial Rus' and a [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs) (ironically) that's long been a rallying point in the corporate territories for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment, and meme-making weirdos. Frequent sponsored shindigs blurring the line between Imperial Ball larp and recruitment into the Okhrana.  
 
 ## Grand Cathedral of the Outer Gods
 
