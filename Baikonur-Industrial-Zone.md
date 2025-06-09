@@ -11,5 +11,3 @@ Weapons and public security manufacture and field testing. Ideally suited for te
 Their gulag operations are probably not as extensive or severe as advertised: that's likely just corporate puffery. 
 
 ## [Wholesome Nature, Inc.](https://github.com/kaseido/4thInterstellar/wiki/Izanami#wholesome-nature-inc)
-
-## [U G LEE](https://github.com/kaseido/4thInterstellar/wiki/Lavigne-Aerospace-Group#u-g-lee)
