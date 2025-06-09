@@ -1,6 +1,6 @@
 # Port Romanov
 
-City of 500,000 20km inland from the Sea of Stalin, a Mediterranean-sized bay, north and far east of Koto City, on the other side of the planet from the Drift. 
+City of 500,000 20km inland from the Sea of Stalin, a frequently iced-over Mediterranean-sized bay, north and far east of Koto City, on the other side of the planet from the Drift. 
 
 Built on the bullseye pattern like Moscow, bisected by the Moskva River, which descends from the Mountains of the Boyars farther northeast.
 
