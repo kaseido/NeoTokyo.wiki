@@ -1,6 +1,6 @@
 ## Clash of Titans
 
-[Session Seven: Continental Breakfast](https://github.com/kaseido/NeoTokyo/wiki/Session-Seven:-Continental-Breakfast)
+[Session 7: Continental Breakfast](https://github.com/kaseido/NeoTokyo/wiki/Session-Seven:-Continental-Breakfast)
 
 [Session 6: Shopping and Shipping](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Shopping-and-Shipping)
 
