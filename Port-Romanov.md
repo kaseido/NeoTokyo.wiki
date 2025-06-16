@@ -1,6 +1,6 @@
 # Port Romanov
 
-Capital of Imperial Rus', and by far its largest city, with a population of 500,000, located 20km inland from the Sea of Stalin, a frequently iced-over Mediterranean-sized bay, north and far east of Koto City, on the other side of the planet from the Drift. 
+Capital of [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus'), and by far its largest city, with a population of 500,000, located 20km inland from the Sea of Stalin, a frequently iced-over Mediterranean-sized bay, north and far east of Koto City, on the other side of the planet from the Drift. 
 
 Built on the bullseye pattern like Moscow, bisected by the Moskva River, which descends from the Mountains of the Boyars farther northeast.
 
