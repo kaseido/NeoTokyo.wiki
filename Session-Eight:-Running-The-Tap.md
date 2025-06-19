@@ -23,21 +23,21 @@ Tiffany calls a press conference, backed with the CEOs of Cheerful Rodent Empire
 
 She’s *radiant,* and somewhere between serene and manically gleeful. 
 
-### ## _This morning, a heavy assault squad wearing Zhukov Amalgamated logos, and admittedly under direct orders of Dekyan Zhukov, staged an unprovoked attack on the Emerald Blossom Resort, a Cheerful Rodent Empire Experience, on the Myatna-Nyseth Drift Arcology. Four employees of the resort and three guests were killed, with one in critical condition. Seven others, including a Senior Vice President of Suisse Minsheng, her Sekushino Meido contract companion, and her six year old daughter, were injured._
+ _This morning, a heavy assault squad wearing Zhukov Amalgamated logos, and admittedly under direct orders of Dekyan Zhukov, staged an unprovoked attack on the Emerald Blossom Resort, a Cheerful Rodent Empire Experience, on the Myatna-Nyseth Drift Arcology. Four employees of the resort and three guests were killed, with one in critical condition. Seven others, including a Senior Vice President of Suisse Minsheng, her Sekushino Meido contract companion, and her six year old daughter, were injured._
 
-### ## _The security agents of my ocean-technologies subsidiary, TreeHouse, were able to contain and overcome Zhukov’s combat assault forces, and rescue all hostages. _
+ _The security agents of my ocean-technologies subsidiary, TreeHouse, were able to contain and overcome Zhukov’s combat assault forces, and rescue all hostages. _
 
-### ## _It was our privilege to come to the assistance of so many. We will be waiving all emergency intervention and hostage-negotiation fees as a sign of solidarity with the Planetary COO’s new order. _
+ _It was our privilege to come to the assistance of so many. We will be waiving all emergency intervention and hostage-negotiation fees as a sign of solidarity with the Planetary COO’s new order. _
 
-### ## _The CEOs here today petitioned the Planetary COO for a revocation of the corporate charter of Zhukov Amalgamated, which she has granted._
+ _The CEOs here today petitioned the Planetary COO for a revocation of the corporate charter of Zhukov Amalgamated, which she has granted._
 
-### ## _For planetary corporate governance to maintain its legitimacy, however, we must take enforcement into their own hands and not rely on the beneficence of our planetary owners, the Ferengi Alliance. As a result, a Corporate Working Group will now oversee the liquidation or seizure of all Zhukov Amalgamated assets. _
+ _For planetary corporate governance to maintain its legitimacy, however, we must take enforcement into their own hands and not rely on the beneficence of our planetary owners, the Ferengi Alliance. As a result, a Corporate Working Group will now oversee the liquidation or seizure of all Zhukov Amalgamated assets. _
 
-### ## _However, as the attack on the Emerald Blossom Resort was ordered by Dekyan Zhukov personally and  targeted at *my* contract employees, the bounty contract for his assassination is exclusive and personal._
+ _However, as the attack on the Emerald Blossom Resort was ordered by Dekyan Zhukov personally and  targeted at *my* contract employees, the bounty contract for his assassination is exclusive and personal._
 
-### ## _In the meantime, however, I guarantee the upcoming match between the Dome Demons and the Haiphong Howitzers will be the most one-sided and bloody in franchise history. At the top of the hour, I’ll be opening a poll for Haiphong residents on who should be recruited to their successor team: I’ll spare no cost in getting the city of Haiphong the best players on the planet. _
+ _In the meantime, however, I guarantee the upcoming match between the Dome Demons and the Haiphong Howitzers will be the most one-sided and bloody in franchise history. At the top of the hour, I’ll be opening a poll for Haiphong residents on who should be recruited to their successor team: I’ll spare no cost in getting the city of Haiphong the best players on the planet. _
 
-### ## _Death to Dekyan Zhukov, order and prosperity to NeoTokyo and the Ferengi Alliance. _
+ _Death to Dekyan Zhukov, order and prosperity to NeoTokyo and the Ferengi Alliance. _
 
 The broadcast closes with a bouncy, jingly commercial for the Bank of Ferenginar.
 
