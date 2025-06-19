@@ -31,13 +31,13 @@ She’s *radiant,* and somewhere between serene and manically gleeful.
 
  _The CEOs here today petitioned the Planetary COO for a revocation of the corporate charter of Zhukov Amalgamated, which she has granted._
 
- _For planetary corporate governance to maintain its legitimacy, however, we must take enforcement into their own hands and not rely on the beneficence of our planetary owners, the Ferengi Alliance. As a result, a Corporate Working Group will now oversee the liquidation or seizure of all Zhukov Amalgamated assets. _
+_For planetary corporate governance to maintain its legitimacy, however, we must take enforcement into their own hands and not rely on the beneficence of our planetary owners, the Ferengi Alliance. As a result, a Corporate Working Group will now oversee the liquidation or seizure of all Zhukov Amalgamated assets. _
 
- _However, as the attack on the Emerald Blossom Resort was ordered by Dekyan Zhukov personally and  targeted at *my* contract employees, the bounty contract for his assassination is exclusive and personal._
+_However, as the attack on the Emerald Blossom Resort was ordered by Dekyan Zhukov personally and  targeted at *my* contract employees, the bounty contract for his assassination is exclusive and personal._
 
- _In the meantime, however, I guarantee the upcoming match between the Dome Demons and the Haiphong Howitzers will be the most one-sided and bloody in franchise history. At the top of the hour, I’ll be opening a poll for Haiphong residents on who should be recruited to their successor team: I’ll spare no cost in getting the city of Haiphong the best players on the planet. _
+_In the meantime, however, I guarantee the upcoming match between the Dome Demons and the Haiphong Howitzers will be the most one-sided and bloody in franchise history. At the top of the hour, I’ll be opening a poll for Haiphong residents on who should be recruited to their successor team: I’ll spare no cost in getting the city of Haiphong the best players on the planet. _
 
- _Death to Dekyan Zhukov, order and prosperity to NeoTokyo and the Ferengi Alliance. _
+_Death to Dekyan Zhukov, order and prosperity to NeoTokyo and the Ferengi Alliance. _
 
 The broadcast closes with a bouncy, jingly commercial for the Bank of Ferenginar.
 
