@@ -1,5 +1,7 @@
 ## Clash of Titans
 
+[Session Eight: Running The Tap](https://github.com/kaseido/NeoTokyo/wiki/Session-Eight:-Running-The-Tap)
+
 [Session 7: Continental Breakfast](https://github.com/kaseido/NeoTokyo/wiki/Session-Seven:-Continental-Breakfast)
 
 [Session 6: Shopping and Shipping](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Shopping-and-Shipping)
