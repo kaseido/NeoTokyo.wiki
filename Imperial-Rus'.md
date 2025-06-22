@@ -6,7 +6,7 @@ Its head of state is the Tsar Of All The Russias, its government a fairly low-ke
 
 ## For Tourists
 
-### Why Is Everybody WWrinkly?
+### Why Is Everybody Wrinkly?
 
 The first thing a tourist from the Landfall Territories will notice is that Russians are remarkably weathered and physically aged in appearance. The second thing is that generally no one is cybered. Access to cybernetic and cosmetic enhancements is, like everything from apartment size to uniform decorations, regulated by the Table of Ranks that applies to everyone from barefoot peasant to the Tsar. Even the Imperial Family is expected to conform to a rugged ideal, not to the plastic eternal youthfulness of Landfall culture.  
 
