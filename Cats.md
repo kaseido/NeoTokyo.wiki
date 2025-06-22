@@ -14,6 +14,16 @@ As a result, the cats are rarely seen, and largely forgotten by the human popula
 
 But with Netwatch gone, that might be about to change...
 
+## FeliNet
+
+Currently built around servers with approximately 5 square block wireless range (PounceRange), linkable by anyone with the standard FeliNet implant module: almost entirely cats, but some humans like Moopsie and Nymphie. 
+
+There is significant FeliNet coverage in the more-interesting-to-cats neighborhoods of Old Dome and Koto City, some in the Sprawl surrounding The Wreck of the Shimizu Mega-City Pyramid, the cats' initial home. A node has been established on The Drift, while the Haiphong node has been destroyed. 
+
+The Wreck has full FeliNet coverage, with firewalls to prevent the emergence of a super-colony superintelligence. Post-Netwatch, those will likely be coming down soon. 
+
+The Clowder is working on a global subspace FeliNet, which will enable massive expansion of the Cat population, along with collective hyperintelligence. That shouldn't really have major consequences, right?
+
 ## Structure
 
 ### Cat
@@ -22,17 +32,17 @@ The basic unit of cats is one (1) cat. Onboard cybernetics enable short-range co
 
 ### Pounce
 
-A Pounce is an extended family of cats, largely biologically related, in a limited area, generally not more than several blocks. Networked members of a Pounce are of slightly posthuman level intelligence, roughly equivalent to a Soong positronic brain. 
+A Pounce is an extended family of cats, largely biologically related, in a limited area, generally not more than several blocks, connected by a single FeliNet server. Networked members of a Pounce are of slightly posthuman level intelligence, roughly equivalent to a Soong positronic brain. 
 
 ### Colony
 
-A Colony is made up of multiple pounces able to access the same server node, generally within the radius of a neighborhood. Colonies are collectively of comfortably superhuman intelligence. To avoid Netwatch intervention, Colonies are not super-networked. Right? Right. 
+A Colony is made up of multiple pounces and server nodes, generally within the radius of a neighborhood. Colonies are collectively of comfortably superhuman intelligence. To avoid Netwatch intervention, Colonies are not super-networked. Right? Right. 
 
 ### Clowder
 
 A clowder is a parliament of cats, only called in response to matters effecting the species as a whole. 
 
-There was a Clowder just after New Years, in response to the expulsion of Netwatch. Another one was called to decide whether to add subspace transmitters to the Colony server hubs. 
+There was a Clowder just after New Years, in response to the expulsion of Netwatch. Another one was called to decide in favor of adding subspace transmitters to the Colony server hubs. 
 
 ## Notable Cats
 
@@ -40,7 +50,7 @@ There was a Clowder just after New Years, in response to the expulsion of Netwat
 
 Head of the Clowder, based in The Wreck.
 
-### Hayate
+### Hayate (Deceased)
 
 Human liaison for the Haiphong Colony, based in the old Exanic warehouse.
 
