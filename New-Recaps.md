@@ -1,5 +1,7 @@
 ## Clash of Titans
 
+[Session Nine: Rus’ To Judgement ](https://github.com/kaseido/NeoTokyo/wiki/Session-Nine:-Rus%E2%80%99-To-Judgement)
+
 [Session Eight: Running The Tap](https://github.com/kaseido/NeoTokyo/wiki/Session-Eight:-Running-The-Tap)
 
 [Session 7: Continental Breakfast](https://github.com/kaseido/NeoTokyo/wiki/Session-Seven:-Continental-Breakfast)
