@@ -1,3 +1,5 @@
+![](https://github.com/kaseido/NeoTokyo/blob/main/8ViVFAl.jpeg)
+
 # 2380 
 
 ## [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
