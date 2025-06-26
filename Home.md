@@ -1,5 +1,9 @@
 ![](https://github.com/kaseido/NeoTokyo/blob/main/8ViVFAl.jpeg)
 
+Welcome to the wiki for CyberTrek and its Star Trek Adventures crossover games!
+CyberTrek is a TTRPG campaign using the Cyberpunk RED system to tell stories set on the planet of NeoTokyo in the Star Trek universe. 
+
+
 # 2380 
 
 ## [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
