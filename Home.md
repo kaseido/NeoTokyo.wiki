@@ -6,7 +6,7 @@ CyberTrek is a TTRPG campaign using the Cyberpunk RED system to tell stories set
 
 NeoTokyo also occasionally shows up in my Star Trek Adventures campaigns, where it originated some years ago. 
 
-Our current campaign is set in [2380](https://memory-alpha.fandom.com/wiki/2380); a previous campaign took place [15 years ago](https://memory-alpha.fandom.com/wiki/2365). 
+Our current campaign is set in [2380](https://memory-alpha.fandom.com/wiki/2380); a previous campaign took place [15 years previously](https://memory-alpha.fandom.com/wiki/2365). 
 
 
 # 2380 
