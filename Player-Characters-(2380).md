@@ -35,6 +35,8 @@ Lane’s return to investigative reporting has pulled her back into dangerous wa
 
 Until recently a driver/bodyguard for the Wo Shing Wo Triad group. The team bought out her contract because they realized they needed an adult around :) 
 
+Slipped and fell from the roof of a luxury hotel while helping Rook escape, has been pieced back together better than ever. 
+
 ## Six "Fennec" Williams
 
 ## Erissa Rook
