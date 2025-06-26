@@ -2,7 +2,7 @@
 
 Welcome to the wiki for CyberTrek and its Star Trek Adventures crossover games!
 
-CyberTrek is a TTRPG campaign using the Cyberpunk RED system to tell stories set on the planet of NeoTokyo in the Star Trek universe. 
+CyberTrek is a TTRPG campaign using the Cyberpunk RED system to tell stories set on the planet of NeoTokyo in the Star Trek universe. NeoTokyo occasionally shows up in my Star Trek Adventures campaigns, where it originated some years ago. 
 
 
 # 2380 
