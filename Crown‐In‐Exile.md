@@ -10,7 +10,7 @@ Genial, loves his eldest surviving son, his hunting horses, and his borzois, def
 
 Rumored to be under the control of Grand Duchess Martine, via drugs, implants, sorcery, or various combinations thereof.   
 
-((Imagine Captain Marko Chornovil if he'd been raised in the Game of Thrones-verse and heavy-handedly mind-controlled))
+_((Imagine Captain Marko Chornovil if he'd been raised in the Game of Thrones-verse and heavy-handedly mind-controlled))_
 
 ### Crown Prince Yuri
 
