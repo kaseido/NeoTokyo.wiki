@@ -33,3 +33,11 @@ Not content to be cosplay-royalty. She has Plans.
 Rumored (very, very quietly) to be in her hundred-teens, despite a rumored (very, very loudly) taste for teen boys in cadet uniforms. At least she leaves the altar boys alone: apparently she has a deep squick for tentacle-sucker scars. 
 
 Not generally discussed that she was the sister of Tsar Dmitry III, grandfather of the (not very young himself by local standards) current Tsar Aleksandr IX. 
+
+### Duchess Kira Kirilovna
+
+Youngest of many daughters of the Grand Duchess. The pretense that she was of bodily issue is maintained, though flatly impossible.
+
+Regarded by the Okhrana as "the third most dangerous person in Port Romanov," after her mother and the Crown Prince. Some smart money posts her at #2 and climbing. 
+
+Fifteen years old, not particularly looking forward to her coming-out ball next year. Perhaps related, tends to favor men's formalwear at most occasions.  
