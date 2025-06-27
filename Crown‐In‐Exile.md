@@ -4,6 +4,8 @@
 
 Currently claims the Imperial Russian throne and sovereignty over all Russians in the galaxy. In practice, the head of state of the closest thing NeoTokyo has to a "nation." *Definitely* not head of government. 
 
+Son of Saint Boris IV, best known for forcibly converting his people to the [Church of the Outer Gods](https://github.com/kaseido/NeoTokyo/wiki/The-Church-of-the-Outer-Gods) shortly before his apparently holy demise. 
+
 Genial, loves his eldest surviving son, his hunting horses, and his borzois, definitely not in that order.
 
 Rumored to be under the control of Grand Duchess Martine, via drugs, implants, sorcery, or various combinations thereof.   
