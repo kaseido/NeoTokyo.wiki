@@ -26,6 +26,8 @@ Her sons after Yuri were all lost to tragic accidents. Her daughters are doing j
 
 Just come of "marriageable age." Not in the line of succession. 
 
+A darling of the official media. Any actual personality is entirely irrelevant, of course. 
+
 ### Grand Duchess Martine
 
 Not content to be cosplay-royalty. She has Plans. 
