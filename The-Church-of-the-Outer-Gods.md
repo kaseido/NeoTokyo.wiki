@@ -25,7 +25,9 @@ Magistros of Arkham Consolidated Holdings, in effect planetary CEO (or Pope, if 
 
 ### Grand Patriarch of Port Romanov and All Imperial Rus', Armitage
 
-Personally inducted Saint Boris IV, who forcibly converted Imperial Rus' to the faith. Excellent friends of the Crown Prince, Yuri. That is not a character reference.
+Personally inducted Saint Boris IV, who forcibly converted Imperial Rus' to the faith. 
+
+Excellent friends of the Crown Prince, Yuri. That is not a character reference.
 
 Still likes them young. 
 
