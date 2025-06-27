@@ -21,7 +21,14 @@ If you try to hack Rus'Net, you'll discover that the Novy Kreml really is a worl
 
 There is, however, a solid domestic tourist-support industry, as it's the single largest source of hard currency, even ahead of Techtronika hunting weapons. Free roaming is not permitted: all tourism must be booked with an hour-by-hour agenda and a local "guide." Guides range from obviously hostile secret police to eager and enthusiastic young people - who are also hostile secret police. Tipping is expected. 
 
-Nowadays, there are weekly commercial flights to the Landfall cities, and some minor commerce back and forth, but the Crown-In-Exile has largely been successful in keeping the megacorps out, in part by keeping its people too poor to buy consumer crap. 
+Nowadays, there are weekly commercial flights to the Landfall cities, and some minor commerce back and forth, but the Crown-In-Exile has largely been successful in keeping the megacorps out, in part by keeping its people too poor to buy consumer crap.
+
+### What's With All The Tentacles?
+
+Fifteen years ago then-Tsar Boris IV converted from the Galactic Orthodox faith that had been the state religion since Landing, to the Church of the Outer Gods, after a sequence of strange events involving the Church and a onetime popstar, [Starscream](https://github.com/kaseido/NeoTokyo/wiki/Starscream), formerly Starlight Fairy of [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura). Boris died under circumstances which led to his canonization within the church, shortly after its establishment as the state religion. 
+
+Old Believers still remain, but inquiring about them is an offense punishable by death, even for foreigners. So make the Sign of the Kraken and don't ask questions. 
+ 
 
 ### They Are Always Watching
 
