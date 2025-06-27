@@ -40,4 +40,6 @@ Youngest of many daughters of the Grand Duchess. The pretense that she was of bo
 
 Regarded by the Okhrana as "the third most dangerous person in Port Romanov," after her mother and the Crown Prince. Some smart money posts her at #2 and climbing. 
 
-Fifteen years old, not particularly looking forward to her coming-out ball next year. Perhaps related, tends to favor men's formalwear at most occasions.  
+Fifteen years old, not particularly looking forward to her coming-out ball next year. Perhaps related, tends to favor men's formalwear at most occasions.
+
+Suitors have tended to succumb to late-onset childhood diseases. Such a shame.   
