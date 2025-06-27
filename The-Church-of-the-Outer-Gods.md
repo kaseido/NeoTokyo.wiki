@@ -3,9 +3,17 @@
 
 ### Arkham Consolidated Holdings 
 
-The corporate vehicle for the Church.
+The corporate vehicle for the Church, publicly traded on all the major exchanges. 
 
-Starscream owns 48% of the stock of its subsidiary, Level Seven Holdings. 
+### Level Seven Enterprises, LLC. 
+
+The Church's operations in Old Dome. 
+
+Starscream owns 48% of the stock.
+
+### Divine Madness of Imperial Rus' Inc. 
+
+Holding company for the state religion. Information as to stock ownership is not available. 
 
 
 ## Personnel
