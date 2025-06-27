@@ -17,10 +17,6 @@ Our current campaign is set in [2380](https://memory-alpha.fandom.com/wiki/2380)
 
 ## [Places](https://github.com/kaseido/NeoTokyo/wiki/Places)
 
-### [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City)
-
-### [The Wreck](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-Mega-City-Pyramid)
-
 ## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
 
 ## [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities)
