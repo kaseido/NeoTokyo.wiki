@@ -38,6 +38,8 @@ Not generally discussed that she was the sister of Tsar Dmitry III, grandfather 
 
 ### Duchess Kira Kirilovna
 
+Lady-in-waiting to Princess Yekaterina. They are generally regarded as inseparable, despite Some Concerns In Certain Quarters that she might be a bad influence. 
+
 Youngest of many daughters of the Grand Duchess. The pretense that she was of bodily issue is maintained, though flatly impossible.
 
 Regarded by the Okhrana as "the third most dangerous person in Port Romanov," after her mother and the Crown Prince. Some smart money posts her at #2 and climbing. 
