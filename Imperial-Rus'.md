@@ -25,7 +25,7 @@ Nowadays, there are weekly commercial flights to the Landfall cities, and some m
 
 ### What's With All The Tentacles?
 
-Fifteen years ago then-Tsar Boris IV converted from the Galactic Orthodox faith that had been the state religion since Landing, to the Church of the Outer Gods, after a sequence of strange events involving the Church and a onetime popstar, [Starscream](https://github.com/kaseido/NeoTokyo/wiki/Starscream), formerly Starlight Fairy of [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura). Boris died under circumstances which led to his canonization within the church, shortly after its establishment as the state religion. 
+Fifteen years ago then-Tsar Boris IV converted from the Galactic Orthodox faith that had been the state religion since Landing, to the [Church of the Outer Gods](https://github.com/kaseido/NeoTokyo/wiki/The-Church-of-the-Outer-Gods), after a sequence of strange events involving the Church and a onetime popstar, [Starscream](https://github.com/kaseido/NeoTokyo/wiki/Starscream), formerly Starlight Fairy of [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura). Boris died under circumstances which led to his canonization within the church, shortly after its establishment as the state religion. 
 
 Old Believers still remain, but inquiring about them is an offense punishable by death, even for foreigners. So make the Sign of the Kraken and don't ask questions. 
  
