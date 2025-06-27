@@ -31,3 +31,5 @@ Just come of "marriageable age." Not in the line of succession.
 Not content to be cosplay-royalty. She has Plans. 
 
 Rumored (very, very quietly) to be in her hundred-teens, despite a rumored (very, very loudly) taste for teen boys in cadet uniforms. At least she leaves the altar boys alone: apparently she has a deep squick for tentacle-sucker scars. 
+
+Not generally discussed that she was the sister of Tsar Dmitry III, grandfather of the (not very young himself by local standards) current Tsar Aleksandr IX. 
