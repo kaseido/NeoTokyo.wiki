@@ -1,16 +1,29 @@
 # The Church of the Outer Gods
 ## Structure
 
-### Level Seven Operations, Inc. 
+### Arkham Consolidated Holdings 
 
-The corporate vehicle for the Church in Old Dome/Koto City. Starscream now owns 48% of the stock. 
+The corporate vehicle for the Church.
 
-### Arkham Consolidated Holdings, LLC
-
-The corporate vehicle for the Church planetary leadership. 
+Starscream owns 48% of the stock of its subsidiary, Level Seven Holdings. 
 
 
 ## Personnel
+
+### Cormac Kiselyov
+
+Magistros of Arkham Consolidated Holdings, in effect planetary CEO (or Pope, if you'd rather) of the Church. Location unknown. 
+
+
+### Grand Patriarch of Port Romanov and All Imperial Rus', Armitage
+
+Personally inducted Saint Boris IV, who forcibly converted Imperial Rus' to the faith. Excellent friends of the Crown Prince, Yuri. That is not a character reference.
+
+Still likes them young. 
+
+
+
+# 2365
 
 ### Vicar-General Asenath
 
@@ -31,6 +44,8 @@ Deceased: seems nobody bothered to drag him out of the waterfront temple.
 ### Brother Tempest
 
 Creepy, even by Cthulhu-cultist standards.
+
+Great chanting voice. Might be the brains of the local franchise?
 
 ### Acolyte Amelie
 
