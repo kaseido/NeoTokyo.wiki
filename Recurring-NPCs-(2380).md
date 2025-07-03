@@ -27,7 +27,11 @@ But if you need a kidney in under 15 minutes? She'll get it there, if it means c
 
 ## [Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/Hua-Tsui)
 
-## [Dr. Madison](https://github.com/kaseido/NeoTokyo/wiki/Dr-Madison)
+## Dr. Madison)
+
+Half-body replacement mermaid - though she kept her human ladyparts, as Lane knows :)
+
+PhD in metallurgy, specializing in deep-sea construction at TreeHouse. 
 
 ## Nanheen Reel
 
