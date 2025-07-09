@@ -2,6 +2,8 @@
 
 ### Port Romanov
 
+[Session 10: Everybody's Got Ideas](https://github.com/kaseido/NeoTokyo/wiki/Session-10:-Everybody%E2%80%99s-Got-Ideas)
+
 ### The Drift
 
 [Session 9: Rus’ To Judgement ](https://github.com/kaseido/NeoTokyo/wiki/Session-Nine:-Rus%E2%80%99-To-Judgement)
