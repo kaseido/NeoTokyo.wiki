@@ -17,9 +17,9 @@ A novelty team, dressing in costumes from classic CRE cartoons - but they're not
 * the Lavigne Lightning (terminated 2374, franchise transferred to the Haiphong Howitzers: Owned by Dekyan Zhukov)
 * the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
 
-### Yes, that's the official team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
+Yes, that's the official team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
  
-### Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
+Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
 
 ## Year 303 Season Rankings
 
