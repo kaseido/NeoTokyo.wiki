@@ -20,8 +20,7 @@ Yes, that's the official team name, because BTS employees are contractually obli
  
 Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
 
-* the Shimizu (now Sprawl) Shoguns
-* the Spire Samurai: Owned by Nguyen Acquisitions.
+
 
 ## Year 303 Season Rankings
 
