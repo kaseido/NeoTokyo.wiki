@@ -4,7 +4,7 @@ A small city on the open ocean, MNDA is a conglomerate of tech corp subsidiaries
 
 **Exanic Engineering**, an aerospace subsidiary of Lavigne Aerospace Group, was based here until the corp collapsed after the Breen attack. 
 
-Nguyen Holdings owns a subsidiary here, **TreeHouse,** engaged in ocean terraforming and scientific research. 
+Nguyen Holdings owns a subsidiary here, [TreeHouse](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse) engaged in ocean terraforming and scientific research. 
 
 **The Emerald Blossom Resort** is the best hotel in town, rooms NB300/night. 
 
