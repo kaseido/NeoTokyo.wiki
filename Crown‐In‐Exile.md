@@ -1,6 +1,6 @@
 # Royal Family
 
-### Tsar Aleksandr IX 
+### Tsar Aleksandr IX Volkov
 
 Currently claims the Imperial Russian throne and sovereignty over all Russians in the galaxy. In practice, the head of state of the closest thing NeoTokyo has to a "nation." *Definitely* not head of government. 
 
