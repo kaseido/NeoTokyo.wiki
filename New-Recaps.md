@@ -1,8 +1,12 @@
 ## Clash of Titans
 
+### The Kill
+
+
 ### Port Romanov
 
 [Session 12: Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush)
+
 [Session 11: Everything According To Plan](https://github.com/kaseido/NeoTokyo/wiki/Session-11:-Everything-According-To-Plan)
 
 [Session 10: Everybody's Got Ideas](https://github.com/kaseido/NeoTokyo/wiki/Session-10:-Everybody%E2%80%99s-Got-Ideas)
