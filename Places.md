@@ -12,6 +12,8 @@
 
 ### [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong)
 
+### [Shenzen](https://github.com/kaseido/NeoTokyo/wiki/Shenzen)
+
 ## [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus')
 
 ### [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
