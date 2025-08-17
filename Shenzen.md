@@ -1,0 +1,13 @@
+# Shenzen
+
+A port city well to the northeast of the Landfall metropolitan network of Odaiba Island and Old Dome/Koto City/Shimizu Mega-City Pyramid (now The Wreck). It was founded 150 years after Landfall, during NeoTokyo's fairly short-lived era of planetary exploration after terraforming was substantially complete and before the zaibatsu consolidated control. 
+
+Though long-established now, between its founding entrepreneurial spirit and the lack of a global Net, Greater Shenzen has been moderately successful at staying out of the grip of the Landfall corporate powers, though all have some level of influence there. Businesses tend to be small, regional, and often family-controlled across generations. They readily welcome individual immigrants, but not corporate intrusion. 
+
+As overland routes are impossible, Shenzen's connection to the rest of the world is through maritime commerce: it's specialized in small lots of extremely high quality goods, for both industrial and consumer markets in the Landfall cities. 
+
+Shenzen's identity is defined, then, by the sea and by its multi-generational reputation for higher quality goods than those of the decadent zaibatsus down south. 
+
+Shenzen takes education seriously, particularly in the industrial and maritime trades. Shenzen University, though, has a galactic reputation in the marine sciences, from biology to weather modification to naval architecture, and its researchers consult far afield, particularly with chilly but un-frozen Andorian colony worlds. 
+
+There's a substantial local Andorian population. While there's quite a lot of intermingling, the neighborhood of Little Lor'tan is notable for its vibrancy, particularly its bars and sushi restaurants. 
