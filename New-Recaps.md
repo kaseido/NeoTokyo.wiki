@@ -2,6 +2,7 @@
 
 ### The Kill
 
+[Session 13: Sea Hunt](https://github.com/kaseido/NeoTokyo/wiki/Session-13:-Sea-Hunt)
 
 ### Port Romanov
 
