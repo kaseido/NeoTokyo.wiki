@@ -52,11 +52,11 @@ Head of the Clowder, based in The Wreck.
 
 ### Hayate (Deceased)
 
-Human liaison for the Haiphong Colony, based in the old Exanic warehouse.
+liaison for the Haiphong Colony, based in the old Exanic warehouse.
 
 ### Kaito
 
-Human liaison for the Myatna-Nyseth Drift Arcology.
+liaison for the Myatna-Nyseth Drift Arcology.
 
 ## Human(-oids) of Interest
 
