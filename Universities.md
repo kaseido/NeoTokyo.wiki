@@ -1,6 +1,6 @@
 # Universities
 
-## [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Shimizu-University) 
+## [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Shimizu-University) (Destroyed 2374)
 
 ## [The Kaneko Institute of Fashion and Design](https://github.com/kaseido/NeoTokyo/wiki/The-Kaneko-Institute-of-Fashion-and-Design)
 
