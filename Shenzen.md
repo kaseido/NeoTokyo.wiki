@@ -2,7 +2,13 @@
 
 A port city well to the northeast of the Landfall metropolitan network of Odaiba Island and Old Dome/Koto City/Shimizu Mega-City Pyramid (now The Wreck). It was founded 150 years after Landfall, during NeoTokyo's fairly short-lived era of planetary exploration after terraforming was substantially complete and before the zaibatsu consolidated control. 
 
+## Politics
+
 Though long-established now, between its founding entrepreneurial spirit and the lack of a global Net, Greater Shenzen has been moderately successful at staying out of the grip of the Landfall corporate powers, though all have some level of influence there. Businesses tend to be small, regional, and often family-controlled across generations. They readily welcome individual immigrants, but not corporate intrusion. 
+
+Unlike the Landfall cities, Shenzen actually has a municipal government, complete with police force. The actual powers in town like to have a cutout to take the heat and do the dirty work. 
+
+## Industry
 
 As overland routes are impossible, Shenzen's connection to the rest of the world is through maritime commerce: it's specialized in small lots of extremely high quality goods, for both industrial and consumer markets in the Landfall cities. 
 
