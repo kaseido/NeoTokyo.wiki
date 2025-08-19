@@ -8,8 +8,14 @@ As overland routes are impossible, Shenzen's connection to the rest of the world
 
 Shenzen's identity is defined, then, by the sea and by its multi-generational reputation for higher quality goods than those of the decadent zaibatsus down south. 
 
+## Education
+
 Shenzen takes education seriously, particularly in the industrial and maritime trades. Shenzen University, though, has a galactic reputation in the marine sciences, from biology to weather modification to naval architecture, and its researchers consult far afield, particularly with chilly but un-frozen Andorian colony worlds. 
 
-There's a substantial local Andorian population. While there's quite a lot of intermingling, the neighborhood of Little Lor'tan is notable for its vibrancy, particularly its bars and sushi restaurants. 
+## Neighborhoods
+
+There's a substantial local Andorian population. While there's quite a lot of intermingling, the neighborhood of **Little Lor'tan** is notable for its vibrancy, particularly its bars and sushi restaurants. 
+
+## Entertainment 
 
 Unfortunately, the local Rollerball franchise, the Shenzen Swordfish, haven't been competitive in years, and three years ago were demoted to a training-league team. This suits local fans just fine: they believe that the training league offers a purer form of the sport, uncorrupted by big money, media deals, and global-sized egos. Swordfish Stadium is almost always packed to capacity, and season tickets are highly treasured, often passed down within families. 
