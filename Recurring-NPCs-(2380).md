@@ -21,6 +21,10 @@ But if you need a kidney in under 15 minutes? She'll get it there, if it means c
 
 # Allies and Resources
 
+## [Dr. Zuri Kniffin](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Zuri-Kniffin)
+## [Yekaterina Volkova](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova)
+## [Kira Kirilovna](https://github.com/kaseido/NeoTokyo/wiki/Kira-Kirilovna)
+
 ## [Da Tsui](https://github.com/kaseido/NeoTokyo/wiki/Da-Tsui)
 
 ## [Deadman](https://github.com/kaseido/NeoTokyo/wiki/Deadman)
