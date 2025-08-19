@@ -58,6 +58,10 @@ liaison for the Haiphong Colony, based in the old Exanic warehouse.
 
 liaison for the Myatna-Nyseth Drift Arcology.
 
+### Nibbles and Mothball
+
+Undercover in Shenzen, investigating the Xuě māo.
+
 ## Human(-oids) of Interest
 
 ### [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
@@ -65,3 +69,7 @@ liaison for the Myatna-Nyseth Drift Arcology.
 ### [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie)
 
 ### [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev)
+
+## The Shenzen Situation
+
+[coming soon]
