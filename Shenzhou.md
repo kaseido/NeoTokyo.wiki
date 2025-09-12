@@ -18,6 +18,12 @@ Shenzhou's identity is defined, then, by the sea and by its multi-generational r
 
 Shenzhou takes education seriously, particularly in the industrial and maritime trades. Shenzhou University, though, has a galactic reputation in the marine sciences, from biology to weather modification to naval architecture, and its researchers consult far afield, particularly with chilly but un-frozen Andorian colony worlds. 
 
+## The Triad
+
+The local Triad group is the Chiu Chao, one of the major branches. They specialize in transport, particularly seaborne cargo, and in addition to running Shenzhou, have a significant presence in the ports in Koto City, Haiphong, and The Drift. 
+
+Their locally-focused operations are run by the Xiao Ma, the Snow Cats. The leadership are full biological human-cat hybrids. Trainees are paired with a cat with cybernetically-enhanced senses for fieldwork. If the pair is successful, the cat brain is implanted in the human, and they are reconfigured as a hybrid. 
+
 ## Neighborhoods
 
 There's a substantial local Andorian population. While there's quite a lot of intermingling, the neighborhood of **Little Lor'tan** is notable for its vibrancy, particularly its bars and sushi restaurants. 
