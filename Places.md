@@ -12,7 +12,7 @@
 
 ### [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong)
 
-### [Shenzen](https://github.com/kaseido/NeoTokyo/wiki/Shenzen)
+### [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou)
 
 ## [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus')
 
