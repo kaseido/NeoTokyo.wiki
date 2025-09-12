@@ -44,6 +44,12 @@ A clowder is a parliament of cats, only called in response to matters effecting 
 
 There was a Clowder just after New Years, in response to the expulsion of Netwatch. Another one was called to decide in favor of adding subspace transmitters to the Colony server hubs. 
 
+## The Xiao Ma
+
+The Xiao Ma, or Snow Cats, are a group forked from the Shimizu cats ages ago, and form the ruling faction of the Triad in the city of Shenzhou. Their technology focused more on biological modification than cybernetic, generating full biological synthesis. However, hybridization is only granted after a period of successful fieldwork within the Triad, and includes implantation of the cat brain into the hybrid body. 
+
+Previously unknown to the Clowder, who are taking a dim view of the whole "brain transplant" thing. Rina recommends a war of conquest. The Clowder is likely to agree - but only *after* collecting significant intelligence from a couple Clowder spies. 
+
 ## Notable Cats
 
 ### Grandfather
@@ -70,6 +76,4 @@ Undercover in Shenzen, investigating the Xuě māo.
 
 ### [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev)
 
-## The Shenzen Situation
 
-[coming soon]
