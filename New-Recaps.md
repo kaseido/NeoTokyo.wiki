@@ -2,6 +2,8 @@
 
 ### The Kill
 
+[Session 14: Kraken Right Along](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along)
+
 [Session 13: Sea Hunt](https://github.com/kaseido/NeoTokyo/wiki/Session-13:-Sea-Hunt)
 
 ### Port Romanov
