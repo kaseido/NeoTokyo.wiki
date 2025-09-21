@@ -18,7 +18,7 @@ Da and Hua Tsui work for the cover-side of the firm.
 
 ### The Horizon Group
 
-Specialists in legitimate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift.  
+Specialists in legitimate, non-augmented full-body replacements. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift.  And guts, of course. Now adding a genetic-fusion cat line. 
 
 ### PsiComm Development Corporation
 
