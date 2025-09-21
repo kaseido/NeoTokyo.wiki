@@ -34,7 +34,7 @@ Rival rollerball teams based in Old Dome.
 
 ### SynthSense
 
-Began with artificial digestive systems, expanded into artificial olfactory sensoriums. 
+Began with artificial digestive systems, expanded into artificial olfactory sensoriums. StarBellies! (only on the street, and Star hates the name)
 
 ### TFS Specialized Defense 
 
