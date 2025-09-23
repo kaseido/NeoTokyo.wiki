@@ -2,6 +2,8 @@
 
 ### The Kill
 
+[Session 15: Sub Rosa](https://github.com/kaseido/NeoTokyo/wiki/Session-15:-Sub-Rosa)
+
 [Session 14: Kraken Right Along](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along)
 
 [Session 13: Sea Hunt](https://github.com/kaseido/NeoTokyo/wiki/Session-13:-Sea-Hunt)
