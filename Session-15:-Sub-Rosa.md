@@ -169,5 +169,3 @@ Once Delucca is aboard, they depart. The sub descends, deeper and deeper, the hu
 They come in range, and it’s an easy call to proceed. They fire their first two torpedoes, a clean and damaging hit on the facility. 
 
 A dozen figures boil out from the facility, swimming towards you, carrying some sort of pike. Over everyone's Agents and the sub viewscreen is a kraken/human hybrid: “Patriarch Armitage foresaw your coming. We will not permit you to kill us all!”
-
-An alarm sounds, back from Madison’s compartment: she’s trying to flood the sub! 
