@@ -8,6 +8,9 @@ Partnered with Starscream in ownership of the startup Rollerball team in Old Dom
 
 ## Subsidiaries
 
+### Ong Troi Orbital
+The new spaceplane company, 25% owned by the team.
+
 ### Avant Specialized Services
 
 Just acquired from the carcass of BADI. 
@@ -44,7 +47,8 @@ A heavy mercenary company, specializing in repelling armored assaults.
 
 Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology).
 
-Tuan Vinh Quanh, Chief of Security
+* Dr. Isis Dowe, CEO
+* Florian Bathory, Chief of Security
 
 
 
