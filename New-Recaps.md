@@ -2,6 +2,8 @@
 
 ### The Kill
 
+[Session 16: Squid Game](https://github.com/kaseido/NeoTokyo/wiki/Session-16:-Squid-Game)
+
 [Session 15: Sub Rosa](https://github.com/kaseido/NeoTokyo/wiki/Session-15:-Sub-Rosa)
 
 [Session 14: Kraken Right Along](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along)
