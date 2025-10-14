@@ -13,8 +13,10 @@ After the dissolution of the Continuing Committee and associated early fallout, 
 * [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) - diversified conglomerate
 * [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group) - finance
 
-Gone from the 2365 membership:
+Up and coming:
+* Forgrave Amalgamated Construction: has a big labor contract for internal work on the new space station. 
 
+Gone from the 2365 membership:
 
 * [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) - dismembered immediately after the dissolution of the Continuing Committee. Stay tuned for further developments. 
 * Lavigne Engineering Group - destroyed in the Breen bombardment of the Lavigne Arcology.
