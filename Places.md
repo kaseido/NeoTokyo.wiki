@@ -12,11 +12,11 @@
 
 ### [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong)
 
+## The North
+
 ### [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou)
 
-## [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus')
-
-### [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
+### [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus')
 
 ### [Baikonur Industrial Zone](https://github.com/kaseido/4thInterstellar/wiki/Baikonur-Industrial-Zone)
 
