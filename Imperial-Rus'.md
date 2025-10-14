@@ -16,7 +16,6 @@ Global data feeds are heavily jammed. All you get is The Tsar's Own Truth, all t
 
 If you try to hack Rus'Net, you'll discover that the Novy Kreml really is a world-class digital fortress - moments before the Okhrana shows up to politiely knock on your door - backed by troopers in Metalgear. 
 
-
 ### Tourist Industry
 
 There is, however, a solid domestic tourist-support industry, as it's the single largest source of hard currency, even ahead of Techtronika hunting weapons. Free roaming is not permitted: all tourism must be booked with an hour-by-hour agenda and a local "guide." Guides range from obviously hostile secret police to eager and enthusiastic young people - who are also hostile secret police. Tipping is expected. 
@@ -29,15 +28,19 @@ Fifteen years ago then-Tsar Boris IV converted from the Galactic Orthodox faith 
 
 Old Believers still remain, but inquiring about them is an offense punishable by death, even for foreigners. So make the Sign of the Kraken and don't ask questions. 
  
-
 ### They Are Always Watching
 
 Most people in the Landfall territories only know of Imperial Rus' through the Crown-In-Exile memes and parties, and would certainly never consider that all that silliness is ops by the remarkably effective secret police, the Okhrana. They're not on par with the best megacorp digital security, but they more than make up for it in old-school methods. That little old lady sweeping the street? Implanted agent, filing reports on everyone passing by. Also packing. 
 
 Assume everything you say is being overheard and reported, unless you take extraordinary precautions. Some open zones do exist, specifically so foreign corpos can do limited private business. You'll have to guess where they are, though: the Okhrana is not here to maximize hard currency transactions. 
 
-## [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
 
-## [Baikonur Industrial Zone](https://github.com/kaseido/NeoTokyo/wiki/Baikonur-Industrial-Zone)
 
 ## [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile)  
+
+## Places
+### [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
+
+### [Baikonur Industrial Zone](https://github.com/kaseido/NeoTokyo/wiki/Baikonur-Industrial-Zone)
+### Krasny Bor Forest
+### Lake Imadra
