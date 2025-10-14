@@ -24,6 +24,8 @@
 
 ### [The Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology)
 
+### Zhukov's ex-Lair
+
 ## Destroyed
 
 ### [Lavigne Arcology (destroyed)](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology)
