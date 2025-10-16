@@ -35,9 +35,10 @@ Bio/Cybertech research into developing and enhancing human psi abilities.
 
 Moonshot/Skunkworks R&D lab. Hired a lot of surviving Shimizu University researchers. 
 
-### The Spire Samurai and the Dome Demons
-
-Rival rollerball teams based in Old Dome. 
+### Rollerball Teams
+* The Spire Samurai
+* The Dome Demons
+* The Haiphong Hurricane
 
 ### SynthSense
 
