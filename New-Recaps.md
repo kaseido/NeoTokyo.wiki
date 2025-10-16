@@ -1,6 +1,10 @@
+## Tsar Light, Tsar Bright
+
 ## Clash of Titans
 
 ### The Kill
+
+[Session 17: Pull His Legs Off! ](https://github.com/kaseido/NeoTokyo/wiki/Session-17:-Pull-His-Legs-Off!)
 
 [Session 16: Squid Game](https://github.com/kaseido/NeoTokyo/wiki/Session-16:-Squid-Game)
 
