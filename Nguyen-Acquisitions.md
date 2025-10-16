@@ -11,6 +11,10 @@ Partnered with Starscream in ownership of the startup Rollerball team in Old Dom
 ### Ong Troi Orbital
 The new spaceplane company, 25% owned by the team.
 
+Đạt Sang Võ, CEO
+
+The rebuilt shuttle was christened Thuận Thiên (Heaven’s Will), after the Vietnamese Excalibur.
+
 ### Avant Specialized Services
 
 Just acquired from the carcass of BADI. 
