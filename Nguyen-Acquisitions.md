@@ -11,7 +11,7 @@ Partnered with Starscream in ownership of the startup Rollerball team in Old Dom
 ### Ong Troi Orbital
 The new spaceplane company, 25% owned by the team.
 
-Đạt Sang Võ, CEO
+Đạt Sang Võ, CEO - formerly LCDR in the Starfleet Corps of Engineers. Duck to water in Neo Tokyo. 
 
 The rebuilt shuttle was christened Thuận Thiên (Heaven’s Will), after the Vietnamese Excalibur.
 
