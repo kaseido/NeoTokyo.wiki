@@ -8,13 +8,6 @@ Partnered with Starscream in ownership of the startup Rollerball team in Old Dom
 
 ## Subsidiaries
 
-### Ong Troi Orbital
-The new spaceplane company, 25% owned by the team.
-
-Đạt Sang Võ, CEO - formerly LCDR in the Starfleet Corps of Engineers. Duck to water in Neo Tokyo. 
-
-The rebuilt shuttle was christened Thuận Thiên (Heaven’s Will), after the Vietnamese Excalibur.
-
 ### Avant Specialized Services
 
 Just acquired from the carcass of BADI. 
@@ -26,6 +19,13 @@ Da and Hua Tsui work for the cover-side of the firm.
 ### The Horizon Group
 
 Specialists in legitimate, non-augmented full-body replacements and their counseling. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. Now adding a genetic-fusion cat line. 
+
+### Ong Troi Orbital
+The new spaceplane company, 25% owned by the team.
+
+Đạt Sang Võ, CEO - formerly LCDR in the Starfleet Corps of Engineers. Duck to water in Neo Tokyo. 
+
+The rebuilt shuttle was christened Thuận Thiên (Heaven’s Will), after the Vietnamese Excalibur.
 
 ### PsiComm Development Corporation
 
