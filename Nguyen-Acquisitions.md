@@ -53,8 +53,11 @@ Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Ar
 
 * Dr. Isis Dowe, CEO
 * Florian Bathory, Chief of Security
-
-
+* Quentin Calder, Security Analyst
+* Nikos Croyle, Sub/Ship Captain
+* Dr Madison, Oceanography & Metallurgy
+* Dr Lindsay Delucca, Biochemist
+* Flipper, undersea construction
 
 ### Zetatech
 
