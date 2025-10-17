@@ -14,7 +14,7 @@ Just acquired from the carcass of BADI.
 
 Officially a marketing and strategic planning subsidiary, but actually a front for a black-ops mercenary company. 
 
-Da and Hua Tsui work for the cover-side of the firm. 
+Da and Hua Tsui are now co-CEOs. 
 
 ### The Horizon Group
 
