@@ -16,9 +16,13 @@ Officially a marketing and strategic planning subsidiary, but actually a front f
 
 Da and Hua Tsui are now co-CEOs. 
 
+### Fusion Solutions
+
+New company working with hybrid cat and kraken genetic manipulation. 
+
 ### The Horizon Group
 
-Specialists in legitimate, non-augmented full-body replacements and their counseling. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift. Now adding a genetic-fusion cat line. 
+Specialists in legitimate, non-augmented full-body replacements and their counseling. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift.
 
 ### Ong Troi Orbital
 The new spaceplane company, 25% owned by the team.
@@ -69,5 +73,3 @@ Network architectures and defense systems, especially Black ICE.
 Maker of high-end and bespoke motorbikes. 
 
 Most, but not all, rollerball teams ride Zonda-Suzukis. And since Miss Nguyen owns two teams, and is a personal customer, she decided it was cheaper to buy the company. 
-
-
