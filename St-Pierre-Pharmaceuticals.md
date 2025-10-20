@@ -22,18 +22,14 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 [Stephane-Louis St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Stephane-Louis-St.-Pierre), Senior Vice President, Senolytics. 
 
 
-### Former Employees, Presumably Alive
+### Former Employees
 [Ishikawa Noriko](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Noriko), Personal Assistant to the CEO.~~ DISAPPEARED, BOUNTY RESCINDED
 
 [Harb Bai](https://github.com/kaseido/4thInternational/wiki/Harb-Bai), Assistant Vice President, Industrials Division. ~~ FIRED
 
 [Ishikawa Katsu](https://github.com/kaseido/4thInterstellar/wiki/Ishikawa-Katsu), Assistant Vice President, Strategic Planning.~~ FIRED
 
-
 "Snow," agent for Antoine. Big in the Princess Gang.
-
-
-## Former Employees, Deceased
 
 [Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), Vice President, Security. Elder cousin of Harb
 
