@@ -19,7 +19,7 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre), CEO.
 
-[Stephane-Louis St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Stephane-Louis-St.-Pierre), Senior Vice President, Senolytics. 
+[Stephane-Louis St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Stephane-Louis-St.-Pierre), Chief Technical Officer.  
 
 
 ### Former Employees
