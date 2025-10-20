@@ -31,11 +31,11 @@ Employers of [Paragon](https://github.com/kaseido/4thInternational/wiki/Paragon)
 
 "Snow," agent for Antoine. Big in the Princess Gang.
 
-[Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), Vice President, Security. Elder cousin of Harb
+[Bai Jie](https://github.com/kaseido/4thInternational/wiki/Bai-Jie), Vice President, Security. Elder cousin of Harb ~~ FIRED
 
 [Bai Wen-Yi](https://github.com/kaseido/4thInterstellar/wiki/Bai-Wen-Yi), Chairman of the Board.~~ EXILED, PRESUMED DEAD POST 2374
 
-[Carlo DiRossi](https://github.com/kaseido/4thInterstellar/wiki/Carlo-DiRossi), Security.
+[Carlo DiRossi](https://github.com/kaseido/4thInterstellar/wiki/Carlo-DiRossi), Security. ~~FIRED
 
 [Peregrine Forgrave ("Hayabusa")](https://github.com/kaseido/4thInterstellar/wiki/Peregrine-Forgrave), personal netrunner for Bai Jie. Killed while hacking Star's agent, Sue. 
 
