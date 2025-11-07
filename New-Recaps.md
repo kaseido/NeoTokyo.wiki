@@ -1,6 +1,8 @@
 ## Tsar Light, Tsar Bright
 
-[Session 1: Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6)## Clash of Titans
+[Session 1: Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6)
+
+## Clash of Titans
 
 ### The Kill
 
