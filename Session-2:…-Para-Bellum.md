@@ -1,12 +1,15 @@
-304 Bezos 2 Money > 304 Minsky 1 Fire
-Cochrane Field, Koto City
+**304 Bezos 2 Money > 304 Minsky 1 Fire**
+
+**Cochrane Field, Koto City**
+
 The whole group is invited to the first test flight of Tiffany’s new company, Ong Troi Orbital, in which the team owns a substantial stake. The stolen shuttle, rechristened Thuận Thiên (Heaven’s Will), after the Vietnamese Excalibur, is taking a team of  Forgrave Amalgamated Construction workers to Leverage Station – Forgrave won the contract for a lot of the interior construction on the station, and are going to be a big market for Ong Troi.
 
 Tiffany introduces the new CEO of Ong Troi, Đạt Sang Võ, who greets the group briefly and blandly before returning to operations: this is his big day.  
 
 The shuttle takes off flawlessly. Tiffany is thrilled. The new station isn’t going to be the glorified airport Yamato Station was, with its Federation blandness: it’s run by the Ferengi, who know how to build an entertainment attraction. Of course, The Mouse is shitting itself over not having that contract, but - *that’s* entertainment. 
 
-Bai Center for the Performing Arts
+**Bai Center for the Performing Arts**
+
 Sure, the Center was a dodge to avert expropriation by the Continuing Committee of Bai family assets, but that doesn’t mean it couldn’t also be genuine philanthropy. It’s some of the loveliest architecture on planet, reconfiguring traditional Japanese design elements in novel and alien ways. Definitely the best place to hold an ultra high end shindig. 
 
 Everybody is here, from the more cleaned-up Rollerball players to the CEO of Cheerful Rodent Empire. In fact, all the remaining zaibatsu CEOs are here, angling for information on their rivals. While she almost never does parties, the Planetary COO herself is here, doubtless angling for information on the zaibatsu CEOs. There are a handful of Ferengi, and one other exotic offworld guest. 
