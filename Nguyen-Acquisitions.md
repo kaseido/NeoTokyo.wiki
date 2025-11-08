@@ -48,7 +48,7 @@ Moonshot/Skunkworks R&D lab. Hired a lot of surviving Shimizu University researc
 
 Began with artificial digestive systems, expanded into artificial olfactory sensoriums. StarBellies! (only on the street, and Star hates the name)
 
-### TFS Specialized Defense 
+### Thetacorp Security
 
 A heavy mercenary company, specializing in repelling armored assaults. 
 
