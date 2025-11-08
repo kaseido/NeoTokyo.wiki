@@ -18,7 +18,7 @@ Cryptocurrency mining, blockchain ledger maintenance, etc. Kinda looks like a ba
 
 ## omegaTech Industrial 
 
-### Zetatech
+## Zetatech
 
 Network architectures and defense systems, especially Black ICE.
 
