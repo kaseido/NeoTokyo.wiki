@@ -2,6 +2,13 @@
 
 The major corporate owner of hospitals, biomedical research, and pharmaceutical firms. 
 
+## Hartjen Medical Interventions
+
+Formerly TFS Specialized Defense, an elite mercenary company. Acquired in 2372 by Dr. Leesis Kiyori Irving and reconfigured as medical first responders - with extreme prejudice. 
+
+CEO: Minerva Hartjen, MD, PhD, formerly a senior researcher for Lifetech Consolidated.
+VP Client Relations: Isolde Foxwell 
+
 ## [St. Pierre Pharmaceuticals](https://github.com/kaseido/NeoTokyo/wiki/St-Pierre-Pharmaceuticals)
 
 ## True Calling Counseling Associates
