@@ -24,14 +24,5 @@ Nymphie's most trusted ally. Just a chick with a bike who makes deliveries in th
 
 But if you need a kidney in under 15 minutes? She'll get it there, if it means cutting through a war zone.
 
-## Doctor Moopsie
+## [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie)
 
-Yes, she's an actual MD, one of the last awarded by Shimizu U. before the kaboom.
-
-### Currently Co-Director, DeepLab R&D
-
-### Formerly Doctor to the Clowder, The Wreck 
-
-No fixed abode: lived with the local Colony, but had a superb operating theater tucked away in the Wreck, which was sold to The Shadow Barker in return for intel on Dekyan Zhukov's whereabouts. 
-
-Rina's pediatrician, which was an *experience* 
