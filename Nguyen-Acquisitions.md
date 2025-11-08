@@ -20,6 +20,11 @@ Da and Hua Tsui are now co-CEOs.
 
 New company working with hybrid cat and kraken genetic manipulation. 
 
+CEO: Mina Nerova, formerly executive assistant to Miss Nguyen
+VP R&D: Dr. Killian Rademaker
+Co-Directors, DeepLab R&D:  [Dr Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie), [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
+Deputy Director, DeepLab Research: Elena Kalmar
+
 ### The Horizon Group
 
 Specialists in legitimate, non-augmented full-body replacements and their counseling. Did the work for [Starscream](https://github.com/kaseido/4thInternational/wiki/Starscream) and Shift.
@@ -63,10 +68,6 @@ Specialists in oceanic pollution abatement, based on the [Myatna-Nyseth Drift Ar
 * Dr Madison, Oceanography & Metallurgy
 * Dr Lindsay Delucca, Biochemist
 * Flipper, undersea construction
-
-### Zetatech
-
-Network architectures and defense systems, especially Black ICE.
 
 ### Zonda-Suzuki Cycles
 
