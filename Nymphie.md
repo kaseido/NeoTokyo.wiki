@@ -2,7 +2,7 @@
 
 ![](https://github.com/kaseido/NeoTokyo/blob/main/Yes%20I%20am%20almost%20obsessed%20with%20her_..jpg)
 
-##Currently Co-Director, DeepLab R&D
+## Currently Co-Director, DeepLab R&D
 
 
 ## Formerly Black Market Synth Surgeon, The Wreck 
