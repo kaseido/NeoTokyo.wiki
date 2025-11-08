@@ -21,8 +21,11 @@ Da and Hua Tsui are now co-CEOs.
 New company working with hybrid cat and kraken genetic manipulation. 
 
 CEO: Mina Nerova, formerly executive assistant to Miss Nguyen
+
 VP R&D: Dr. Killian Rademaker
+
 Co-Directors, DeepLab R&D:  [Dr Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie), [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)
+
 Deputy Director, DeepLab Research: Elena Kalmar
 
 ### The Horizon Group
