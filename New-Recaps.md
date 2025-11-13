@@ -1,5 +1,7 @@
 ## Tsar Light, Tsar Bright
 
+[Session 3: Coming Out, Dropping In](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-Coming-Out,-Dropping-In)
+
 [Session 2:… Para Bellum](https://github.com/kaseido/NeoTokyo/wiki/Session-2:%E2%80%A6-Para-Bellum)
 
 [Session 1: Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6)
