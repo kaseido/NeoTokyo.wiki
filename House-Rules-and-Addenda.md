@@ -18,6 +18,18 @@ Otherwise, base rule applies: 2x BODY/day only if inactive.
 
 ## Addenda
 
+### Landmines
+
+Equals 2 grenades: 12d6
+
+### Lethal Poisons
+
+DV 18, 5d6 direct damage on fail
+
+### Sleep Dart
+
+DV 15 to knock out for 5 minutes
+
 ### Painstik
 
 Heavy Melee Weapon, plus DV12 save to avoid one-round stun
