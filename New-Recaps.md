@@ -1,5 +1,7 @@
 ## Tsar Light, Tsar Bright
 
+[Session 4: Dashing Through The Snow](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Dashing-Through-The-Snow)
+
 [Session 3: Coming Out, Dropping In](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-Coming-Out,-Dropping-In)
 
 [Session 2:… Para Bellum](https://github.com/kaseido/NeoTokyo/wiki/Session-2:%E2%80%A6-Para-Bellum)
