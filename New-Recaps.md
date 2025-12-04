@@ -1,4 +1,5 @@
 ## Tsar Light, Tsar Bright
+[Session 5:Fathers and Daughters](https://github.com/kaseido/NeoTokyo/wiki/Session-5:Fathers-and-Daughters)
 
 [Session 4: Dashing Through The Snow](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Dashing-Through-The-Snow)
 
