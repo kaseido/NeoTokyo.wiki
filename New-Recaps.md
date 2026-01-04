@@ -1,6 +1,6 @@
 ## Tsar Light, Tsar Bright
 
-[Session 6: If You Show Me Yours] (https://github.com/kaseido/NeoTokyo/wiki/Session-6:-If-You-Show-Me-Yours)
+[Session 6: If You Show Me Yours](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-If-You-Show-Me-Yours)
 
 [Session 5 :Fathers and Daughters](https://github.com/kaseido/NeoTokyo/wiki/Session-5:Fathers-and-Daughters)
 
