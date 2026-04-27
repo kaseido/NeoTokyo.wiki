@@ -1,4 +1,11 @@
+## An Ounce of Prevention
+
+
 ## Tsar Light, Tsar Bright
+
+[Session 8: The Crown and The Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
+
+[Session 7: A Hunting We Will Go](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-A-Hunting-We-Will-Go)
 
 [Session 6: If You Show Me Yours](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-If-You-Show-Me-Yours)
 
