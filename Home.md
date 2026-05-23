@@ -1,10 +1,8 @@
 ![](https://github.com/kaseido/NeoTokyo/blob/main/Really%20The%20Drift.png?raw=true)
 
-Welcome to the wiki for CyberTrek and its Star Trek Adventures crossover games!
+Welcome to the wiki for CyberTrek: a TTRPG campaign using the Cyberpunk RED system to tell stories set on the planet of NeoTokyo in the Star Trek universe. 
 
-CyberTrek is a TTRPG campaign using the Cyberpunk RED system to tell stories set on the planet of NeoTokyo in the Star Trek universe. 
-
-NeoTokyo also occasionally shows up in my Star Trek Adventures campaigns, where it originated some years ago. 
+NeoTokyo also occasionally showed up in my Star Trek Adventures campaigns, where it originated some years ago. 
 
 Our current campaign is set in [2380](https://memory-alpha.fandom.com/wiki/2380); a previous campaign took place [15 years earlier](https://memory-alpha.fandom.com/wiki/2365). 
 
