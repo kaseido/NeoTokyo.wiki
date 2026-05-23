@@ -1,3 +1,5 @@
+# Upgrades
+
 ## Morale Boost L2
 
 At the beginning of every month, each crew member can restore 1d6/2 Humanity
