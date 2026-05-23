@@ -1,23 +1,36 @@
-Morale Boost L2
+## Morale Boost L2
 
-●	At the beginning of every month, each crew member can restore 1d6/2 Humanity
+### At the beginning of every month, each crew member can restore 1d6/2 Humanity
 
-●	Members of the crew naturally heal at BODY+1
+### Members of the crew naturally heal at BODY+1
 
 No more physical upgrades needed: future Decor Points all go into Morale Boosts
 
-Infrastructure Upgrades
-●	steel reinforce street-facing walls (from 10 HP to 50 HP)      
-    
-●	replace windows with Thick Bulletproof Glass (30 HP)  
-       
-●	reinforce front door (from 10 HP to 50 HP)  
-                 	          	
-●	8 hour backup generator    
-                                               	          
-●	Drinkmaster 5000    
+## Infrastructure Upgrades
 
-●	defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)             
+### steel reinforce street-facing walls (from 10 HP to 50 HP)      
+###     
+### replace windows with Thick Bulletproof Glass (30 HP)
+
+### steel reinforce street-facing walls (from 10 HP to 50 HP)      
+###     
+### replace windows with Thick Bulletproof Glass (30 HP)  
+###        
+### reinforce front door (from 10 HP to 50 HP)  
+###                  	          	
+### 8 hour backup generator    
+###                                                	          
+### Drinkmaster 5000    
+
+### defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)   
+
+### reinforce front door (from 10 HP to 50 HP)  
+###                  	          	
+### 8 hour backup generator    
+###                                                	          
+Drinkmaster 5000    
+
+defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)             
                                           	          	
 ## Server Room + Upgrade
 
