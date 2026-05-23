@@ -11,6 +11,8 @@ Our current campaign is set in [2380](https://memory-alpha.fandom.com/wiki/2380)
 
 # 2380 
 
+## [New Recaps](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps)
+
 ## [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
 
 ## [Recurring NPCs](https://github.com/kaseido/NeoTokyo/wiki/Recurring-NPCs-(2380))
@@ -33,7 +35,6 @@ Our current campaign is set in [2380](https://memory-alpha.fandom.com/wiki/2380)
 
 ## [House Rules and Addenda](https://github.com/kaseido/NeoTokyo/wiki/House-Rules-and-Addenda)
 
-## [New Recaps](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps)
 
 # 2365
 
