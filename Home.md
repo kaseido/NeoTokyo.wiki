@@ -1,4 +1,4 @@
-![](https://github.com/kaseido/NeoTokyo/blob/main/8ViVFAl.jpeg)
+![](https://github.com/kaseido/NeoTokyo/blob/main/Really%20The%20Drift.png?raw=true)
 
 Welcome to the wiki for CyberTrek and its Star Trek Adventures crossover games!
 
