@@ -44,7 +44,7 @@ During in-person meetings held in a Lounge, Fixers in the crew gain a +2 bonus t
 
 When a Lounge is upgraded, Fixers and Medias gain a +2 to all Checks made to set-up an in-person meeting with anyone the GM determines falls under their Contacts and Clients (Fixers) or Access/Sources (Medias).
 
-## Lane’s Office: Upgraded Evidence Wall
+## Upgraded Evidence Wall
 
 With access to an Evidence Wall, Lawmen and Medias gain a +2 bonus to Composition, Criminology, Cryptography, Deduction, Education, Forgery, Library Search, and Photograph/Film Checks as they apply to ongoing investigations. (baked in, up to me to state when the bonus does NOT apply). 
 
