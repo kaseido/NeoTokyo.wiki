@@ -1,40 +1,58 @@
 Morale Boost L2
+
 ●	At the beginning of every month, each crew member can restore 1d6/2 Humanity
+
 ●	Members of the crew naturally heal at BODY+1
 
 No more physical upgrades needed: future Decor Points all go into Morale Boosts
 
 Infrastructure Upgrades
-●	steel reinforce street-facing walls (from 10 HP to 50 HP)          
-●	replace windows with Thick Bulletproof Glass (30 HP)           
-●	reinforce front door (from 10 HP to 50 HP)                   	          	
-●	8 hour backup generator                                                   	          
+●	steel reinforce street-facing walls (from 10 HP to 50 HP)      
+    
+●	replace windows with Thick Bulletproof Glass (30 HP)  
+       
+●	reinforce front door (from 10 HP to 50 HP)  
+                 	          	
+●	8 hour backup generator    
+                                               	          
 ●	Drinkmaster 5000    
-●	defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)                                                       	          	
-Server Room + Upgrade
+
+●	defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)             
+                                          	          	
+## Server Room + Upgrade
+
 Netrunner can use Electronic/Security Tech to Upgrade, Fabricate, and Invent Cyberdecks, Cyberdeck Hardware, and Cyberdeck Programs as if they were a Tech Using the Maker Role Ability at their Interface Score.
 
-Net Architecture (TBD)
+### Net Architecture (TBD)
 
-Medbay
+## Medbay
+
 With access to a Medbay, members of the crew naturally heal as if their BODY was 2 points higher. Medtech crew members using a Medbay gain a +2 bonus to First Aid, Paramedic, and Surgery Skills Checks. 
 
 When a Medbay is upgraded, a Medtech crew member can use Science (Chemistry) to Upgrade, Fabricate, and Invent Street Drugs as if they were a Tech using the Maker Role Ability (see CP:R page 148). Consider the Medtech’s Upgrade, Fabrication, or Invention Expertise to be equal to their Medical Tech Skill Level for this purpose.
 
-Lounge
+## Lounge
+
 During in-person meetings held in a Lounge, Fixers in the crew gain a +2 bonus to Bribery, Bureaucracy, Business, Conversation, Human Perception, Persuasion, and Trading Checks. 
+
 When a Lounge is upgraded, Fixers and Medias gain a +2 to all Checks made to set-up an in-person meeting with anyone the GM determines falls under their Contacts and Clients (Fixers) or Access/Sources (Medias).
-Lane’s Office: Evidence Wall
+
+## Lane’s Office: Evidence Wall
+
 With access to an Evidence Wall, Lawmen and Medias gain a +2 bonus to Composition, Criminology, Cryptography, Deduction, Education, Forgery, Library Search, and Photograph/Film Checks as they apply to ongoing investigations. (baked in, up to me to state when the bonus does NOT apply). 
-Garage
+
+## Garage
+
 When the Garage is upgraded, Nomads gain an addi¬tional benefit. Assuming all of a Nomad’s vehicles are at full HP and in working condition, they can spend one week of downtime to re-spec the choices they made with their Moto Role Ability to date, swapping out Vehicle Upgrades or even entire Vehicles as desired.
 
-Training Area + Upgrade
+## Training Area + Upgrade
+
 With access to a Training Area, a crew member can use one week of downtime to Practice one of the fol¬lowing Skills: Athletics, Archery, Autofire, Brawling, Evasion, Handgun, Heavy Weapons, Martial Arts, Melee Weapon, or Shoulder Arms. 
 
 When a Skill is Practiced, the crew member gains a +1 bonus on all Checks made using it until the next time the crew receives IP from the Group column after a mission is completed or until they Practice again. 
 
-When a Training Area is upgraded, Solos using the area gain an additional benefit. They can select two different Skills from the above list. Both Skills are con¬sidered to be Practiced.
+When a Training Area is upgraded, Solos using the area gain an additional benefit. They can select two different Skills from the above list. Both Skills are considered to be Practiced.
 
-Workshop + Upgrade
+## Workshop + Upgrade
+
 Can spend Upgrade, Fabrication, or Invention Expertise across three projects at once.
