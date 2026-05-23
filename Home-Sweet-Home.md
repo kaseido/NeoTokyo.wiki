@@ -9,28 +9,27 @@ No more physical upgrades needed: future Decor Points all go into Morale Boosts
 ## Infrastructure Upgrades
 
 ### steel reinforce street-facing walls (from 10 HP to 50 HP)      
-###     
+ 
 ### replace windows with Thick Bulletproof Glass (30 HP)
 
 ### steel reinforce street-facing walls (from 10 HP to 50 HP)      
-###     
-### replace windows with Thick Bulletproof Glass (30 HP)  
-###        
-### reinforce front door (from 10 HP to 50 HP)  
-###                  	          	
+
+### replace windows with Thick Bulletproof Glass (30 HP)
+
+### reinforce front door (from 10 HP to 50 HP)     
+          	          	
+### 8 hour backup generator
+                                              	          
+### Drinkmaster 5000
+
+### defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)
+
+### reinforce front door (from 10 HP to 50 HP)
+
 ### 8 hour backup generator    
-###                                                	          
-### Drinkmaster 5000    
+### Drinkmaster 5000
 
-### defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)   
-
-### reinforce front door (from 10 HP to 50 HP)  
-###                  	          	
-### 8 hour backup generator    
-###                                                	          
-Drinkmaster 5000    
-
-defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)             
+### defenses tied to server: cameras, gas vents, holodeck panels (need to cost out)             
                                           	          	
 ## Server Room + Upgrade
 
