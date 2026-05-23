@@ -17,6 +17,8 @@ Our current campaign is set in [2380](https://memory-alpha.fandom.com/wiki/2380)
 
 ## [Recurring NPCs](https://github.com/kaseido/NeoTokyo/wiki/Recurring-NPCs-(2380))
 
+## [Drift Home](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home)
+
 ## [Places](https://github.com/kaseido/NeoTokyo/wiki/Places)
 
 ## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
