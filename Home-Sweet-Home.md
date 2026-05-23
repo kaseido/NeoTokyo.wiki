@@ -1,3 +1,11 @@
+# Floor Plans
+
+[Main Floor](https://github.com/kaseido/NeoTokyo/blob/main/Main%20Floor%20Plan.jpg)
+
+[Upper Floor](https://github.com/kaseido/NeoTokyo/blob/main/Upper%20Floor%20Plan.jpg)
+
+[Basement](https://github.com/kaseido/NeoTokyo/blob/main/Basement%20Floor%20Plan.jpg)
+
 # Upgrades
 
 ## Morale Boost L2
