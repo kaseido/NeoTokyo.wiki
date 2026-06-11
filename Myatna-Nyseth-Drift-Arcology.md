@@ -90,12 +90,15 @@ Their marketing slogan:
 "You were always going to become this person."
 ________________________________________
 6. Peripheral Vision
+
 Local-Cool / Quiet Status
+
 The jewelry equivalent of Quiet Signal.
 Drift natives adore it.
 Visitors usually don't understand it.
 ________________________________________
 7. Seen Leaving
+
 Named after a gossip column phrase.
 Sells:
 •	ear tech 
@@ -104,14 +107,17 @@ Sells:
 The kind of thing Naima would wear.
 ________________________________________
 8. Third Place
+
 Jewelry and accessories designed around cafés, lounges, terraces, and social spaces.
 Peak Drift culture.
 ________________________________________
 9. Someone Like You
+
 Dangerously fashionable.
 A favorite among influencers and people who hate influencers.
 ________________________________________
 10. Local Knowledge
+
 If a salesperson says:
 "Oh, you shop at Local Knowledge."
 that's either a compliment or an insult.
