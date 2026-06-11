@@ -1,5 +1,6 @@
 ## An Ounce of Prevention
 
+[Session 1: Home Sweet Home](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Home-Sweet-Home)
 
 ## Tsar Light, Tsar Bright
 
