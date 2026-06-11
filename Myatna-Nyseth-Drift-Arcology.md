@@ -19,51 +19,82 @@ Nguyen Holdings owns a subsidiary here, [TreeHouse](https://github.com/kaseido/N
 # Shopping on The Drift
 
 ## 1. Fashionable Young Professional Workwear
+
 "I just got promoted, my stock options vested, and I need to look competent at lunch."
-Meridian
+
+**Meridian**
+
 The obvious place to buy your first serious Drift wardrobe.
-Second Shift
+
+**Second Shift**
+
 Named after the social life that begins after work.
-Context
+
+**Context**
+
 Minimalist. Expensive. Every salesperson has opinions about collars.
-Late Office
+
+**Late Office**
+
 A joke that stopped being a joke when they expanded to six locations.
-Variable Compensation
+
+**Variable Compensation**
+
 Luxury workwear. Everybody pretends they don't get the joke.
 ________________________________________
 ## 2. Streetwear for "Savvy Local with Cultivated Air of Mystery"
+
 "People assume I know things."
-Side Channel
+
+
+**Side Channel**
 Popular among journalists, artists, and people who wish they were either.
-After Hours
+
+**After Hours**
+
 Nobody knows whether it started as a fashion label or a nightclub.
-Soft Surveillance
+
+**Soft Surveillance**
+
 Streetwear for people who enjoy being noticed while pretending not to.
-The Weather Below
+
+**The Weather Below**
+
 Nobody remembers what the original reference meant.
-Quiet Signal
+
+**Quiet Signal**
+
 The quintessential Drift "I belong here" brand.
 ________________________________________
 ## 3. Clubwear for Lane
+
 Warmer, sexier, more approachable than Evelyn's polished corporate aesthetic.
+
 Evelyn shops somewhere like Context.
-Lane needs places that sell:
-"I am interesting enough to talk to."
-rather than:
-"I have a quarterly earnings call tomorrow."
-Golden Hour
+
+**Golden Hour**
+
 Everything looks good under sunset lighting.
-Electric Summer
+
+**Electric Summer**
+
 The kind of place that sells dresses named after beaches and weather phenomena.
-House Guest
+
+**House Guest**
+
 Clothing for people who are always invited somewhere.
-Last Ferry
+
+**Last Ferry**
+
 Slightly romantic, slightly nostalgic, very popular on the Drift.
-Balcony Season
+
+**Balcony Season**
+
 Everybody claims to have discovered it before it became fashionable.
 
 ## Jewelry and Accessories
-1. Inheritance Pending
+
+**Inheritance Pending**
 
 Everyday Luxury
 
@@ -74,19 +105,19 @@ Specializes in:
 •	redesigning family jewelry 
 •	"my grandmother's ring but make it 2401" 
 ________________________________________
-2. Common Currency
+**Common Currency**
 
 Understated luxury.
 
 The sort of place where people spend five figures and leave with something that looks deceptively simple.
 ________________________________________
-3. Transfer Orbit
+**Transfer Orbit**
 
 Jewelry designed for people constantly moving between worlds, stations, and social circles.
 
 Very Drift.
 ________________________________________
-4. First Dividend
+**First Dividend**
 
 Popular with newly successful professionals.
 
@@ -94,14 +125,14 @@ Everybody says they're too commercial.
 
 Everybody shops there anyway.
 ________________________________________
-5. Better Versions
+**Better Versions**
 
 High-end personal accessories.
 
 Their marketing slogan:
 "You were always going to become this person."
 ________________________________________
-6. Peripheral Vision
+**Peripheral Vision**
 
 Local-Cool / Quiet Status
 
@@ -111,7 +142,7 @@ Drift natives adore it.
 
 Visitors usually don't understand it.
 ________________________________________
-7. Seen Leaving
+**Seen Leaving**
 
 Named after a gossip column phrase.
 
@@ -122,22 +153,22 @@ Sells:
 
 The kind of thing Naima would wear.
 ________________________________________
-8. Third Place
+**Third Place**
 
 Jewelry and accessories designed around cafés, lounges, terraces, and social spaces.
 
 Peak Drift culture.
 ________________________________________
-9. Someone Like You
+**Someone Like You**
 
 Dangerously fashionable.
 
 A favorite among influencers and people who hate influencers.
 
 ________________________________________
-10. Local Knowledge
+**Local Knowledge**
 
-If a salesperson says:
+If a salesperson says
 "Oh, you shop at Local Knowledge."
 that's either a compliment or an insult.
 Possibly both.
