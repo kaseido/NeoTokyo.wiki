@@ -10,6 +10,8 @@ Nguyen Holdings owns a subsidiary here, [TreeHouse](https://github.com/kaseido/N
 
 **Nightshade** is the premier intimate concert venue.
 
+**Beat Flickers** is the currently popular CityWave club with the 20-something "want to be seen looking corporate-cool" set. 
+
 **Terabase Express Corporation** does corporate and high-end commercial real estate. 
 
 **Arniger Global Logistics** delivers even here - and offshore. 
