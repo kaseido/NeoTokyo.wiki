@@ -64,28 +64,40 @@ Everybody claims to have discovered it before it became fashionable.
 
 ## Jewelry and Accessories
 1. Inheritance Pending
+
 Everyday Luxury
+
 The joke is that nobody shopping there actually needs an inheritance.
+
 Specializes in:
 •	modern heirloom pieces 
 •	redesigning family jewelry 
 •	"my grandmother's ring but make it 2401" 
 ________________________________________
 2. Common Currency
+
 Understated luxury.
+
 The sort of place where people spend five figures and leave with something that looks deceptively simple.
 ________________________________________
 3. Transfer Orbit
+
 Jewelry designed for people constantly moving between worlds, stations, and social circles.
+
 Very Drift.
 ________________________________________
 4. First Dividend
+
 Popular with newly successful professionals.
+
 Everybody says they're too commercial.
+
 Everybody shops there anyway.
 ________________________________________
 5. Better Versions
+
 High-end personal accessories.
+
 Their marketing slogan:
 "You were always going to become this person."
 ________________________________________
@@ -94,27 +106,34 @@ ________________________________________
 Local-Cool / Quiet Status
 
 The jewelry equivalent of Quiet Signal.
+
 Drift natives adore it.
+
 Visitors usually don't understand it.
 ________________________________________
 7. Seen Leaving
 
 Named after a gossip column phrase.
+
 Sells:
 •	ear tech 
 •	adaptive bracelets 
 •	social wearables 
+
 The kind of thing Naima would wear.
 ________________________________________
 8. Third Place
 
 Jewelry and accessories designed around cafés, lounges, terraces, and social spaces.
+
 Peak Drift culture.
 ________________________________________
 9. Someone Like You
 
 Dangerously fashionable.
+
 A favorite among influencers and people who hate influencers.
+
 ________________________________________
 10. Local Knowledge
 
