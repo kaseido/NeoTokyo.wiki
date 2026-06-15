@@ -1,5 +1,7 @@
 ## An Ounce of Prevention
 
+[Session 2: We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here)
+
 [Session 1: Home Sweet Home](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Home-Sweet-Home)
 
 ## Tsar Light, Tsar Bright
