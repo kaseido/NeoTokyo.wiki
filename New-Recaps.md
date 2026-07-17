@@ -1,5 +1,9 @@
 ## An Ounce of Prevention
 
+[Session 4: Tactical Bunny Drop](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Tactical-Bunny-Drop)
+
+[Session 3: A Four-Hour Tour](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-A-Four%E2%80%90Hour-Tour)
+
 [Session 2: We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here)
 
 [Session 1: Home Sweet Home](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Home-Sweet-Home)
