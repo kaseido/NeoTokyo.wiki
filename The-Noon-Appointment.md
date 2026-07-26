@@ -1,5 +1,6 @@
-The Noon Appointment
-Part 1
+## The Noon Appointment
+## Part 1
+
 Kira Kirilovna had understood poison before she understood politics.
 Politics required adults to explain themselves. They produced papers, witnesses, family trees, legal opinions, uniforms, sermons, and then, after all that, usually lied. Poison had better manners. It entered quietly. It did only what it had been prepared to do. It respected proportion, timing, chemistry, and consequence.
 By twelve, Kira could identify most court sedatives by smell. By thirteen, she could tell which antidotes in the palace infirmary had been replaced with harmless substitutes. By fourteen, she had stopped asking why her mother's private staff wore gloves.
