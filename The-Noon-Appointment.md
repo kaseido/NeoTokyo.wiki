@@ -458,7 +458,7 @@ At the end, he understood the most important thing.
 
 “Yes, I chose her.”
 
-**## Part Two**
+## Part Two
 
 Martine's cell had a chair, a sink, and a table bolted to the floor.
 
@@ -820,7 +820,7 @@ Kira did not look back.
 
 Martine laughed behind her.
 
-**## Part Three**
+## Part Three
 
 Kat found Kira in the chapel that had been reopened by necessity.
 
