@@ -10,6 +10,8 @@
 
 ## Tsar Light, Tsar Bright
 
+[The Noon Appointment](https://github.com/kaseido/NeoTokyo/wiki/The-Noon-Appointment)
+
 [Session 8: The Crown and The Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
 
 [Session 7: A Hunting We Will Go](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-A-Hunting-We-Will-Go)
