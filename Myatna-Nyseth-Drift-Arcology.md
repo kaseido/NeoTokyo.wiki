@@ -1,21 +1,64 @@
 # Myatna-Nyseth Drift Arcology
 
-A small city on the open ocean, MNDA, colloquially referred to as "The Drift," is a conglomerate of tech corp subsidiaries, many focused on ocean biotech. It is officially neutral ground for all corps with a presence there, quite safe, engineer-level middle class comfortable, and unusually healthy. Currently home to the team, it is also the birthplace of planetary COO Chance Aspect.
+The Myatna-Nyseth Drift Arcology, almost universally called **the Drift**, is a medium-small floating city offshore from Haiphong. Built entirely on interconnected marine platforms, it has grown by accretion rather than according to a single master plan: older hexagonal platforms have acquired extensions, neighboring platforms have been joined by bridges and transit links, and residential, commercial, corporate, hospitality, and light-industrial districts have gradually grown together into an urban archipelago.
 
-**Exanic Engineering**, an aerospace subsidiary of Lavigne Aerospace Group, was based here until the corp collapsed after the Breen attack. 
+The Drift began as an offshore corporate and research center, with particular strengths in marine technology, biotechnology, ocean terraforming, engineering, and logistics. It remains officially neutral ground among corporations with operations there, but long ago ceased to be simply a collection of corporate campuses. Tens of thousands of people live and work on the Drift, supporting an ordinary urban economy of housing, shops, restaurants, entertainment, professional services, schools, workshops, hotels, transport, and businesses with no particular connection to the corporations that originally brought development offshore.
 
-Nguyen Holdings owns a subsidiary here, [TreeHouse](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse) engaged in ocean terraforming and scientific research. 
+Compared with nearby Haiphong, the Drift is prosperous, clean, and relatively lightly industrialized. Its population skews toward engineers, researchers, technical workers, corporate professionals, and the service economy supporting them, producing a broad and comfortable professional middle class. Excellent environmental systems and the concentration of marine and biotech expertise have also given the Drift a reputation as an unusually healthy place to live.
 
-**The Emerald Blossom Resort** is the best hotel in town, rooms NB300/night. 
+The city is not socially uniform. Affluent waterfront neighborhoods and corporate campuses coexist with dense mid-rise residential districts, ordinary commercial streets, older mixed-use platforms, hotels and entertainment areas, working docks, warehouses, and newer speculative development. Individual platforms retain distinct architectural and neighborhood identities, reflecting different periods of construction and repeated expansion.
 
-**Nightshade** is the premier intimate concert venue.
+The Drift is also the birthplace of planetary COO Chance Aspect and is currently home to the team.
 
-**Beat Flickers** is the currently popular CityWave club with the 20-something "want to be seen looking corporate-cool" set. 
+## Geography and Transport
 
-**Terabase Express Corporation** does corporate and high-end commercial real estate. 
+The Drift lies in open water offshore from Haiphong, whose industrial skyline, shipyards, and refinery flares are visible across the water. The two cities are economically closely connected but physically and culturally distinct.
 
-**Arniger Global Logistics** delivers even here - and offshore. 
+Water is part of the Drift's transportation network. Passenger ferries, water taxis, workboats, autonomous freight vessels, private craft, and platform-service ships move constantly among the city's docks and between the Drift and the mainland. Bridges connect adjacent platforms, while roads, pedestrian routes, and elevated public transit carry traffic through the larger clusters.
 
+The surrounding waters remain heavily trafficked by commercial and industrial shipping associated with Haiphong, alongside local Drift traffic and recreational boating. Air access is available for corporate and private craft, but personal air travel is not the city's ordinary means of transportation.
+
+Because the Drift has expanded incrementally, there is no clean division between "downtown," residential districts, corporate territory, and the waterfront. Newer development has frequently grown around, over, and between older infrastructure.
+
+## Government and Corporate Status
+
+The Drift is officially neutral ground for corporations with a recognized presence there. No single corporation owns or governs the city as a company enclave, although major corporate landholders and employers exercise considerable influence.
+
+Corporate campuses and privately controlled facilities maintain their own security, while the shared city functions as comparatively safe neutral territory. The result is characteristically Drift: substantial private power, relatively little visible civic grandeur, and a strong practical preference for arrangements that keep the platforms working and commerce moving.
+
+## Major Organizations and Businesses
+
+### [TreeHouse](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse)
+
+A Nguyen Holdings subsidiary engaged in ocean terraforming, biotechnology, and scientific research. Its campus is one of the Drift's significant research centers.
+
+### Exanic Engineering
+
+An aerospace subsidiary of Lavigne Aerospace Group formerly based on the Drift. Exanic ceased operations following the collapse of its parent corporation after the Breen attack.
+
+### Emerald Blossom Resort
+
+The Drift's premier luxury hotel and resort. Rooms begin at NB300/night.
+
+### Nightshade
+
+An intimate concert venue and one of the Drift's established nightlife institutions.
+
+### Beat Flickers
+
+A fashionable CityWave club popular with twenty-somethings cultivating a corporate-cool image.
+
+### Terabase Express Corporation
+
+Corporate and high-end commercial real estate.
+
+### Arniger Global Logistics
+
+Freight and delivery service operating throughout the Drift, including offshore destinations.
+
+## Shopping
+
+See **Shopping on the Drift**.
 
 
 # Shopping on The Drift
