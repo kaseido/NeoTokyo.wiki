@@ -20,4 +20,22 @@ The Cupcake has been extensively surveyed from orbit and intermittently studied 
 
 It is one of the first things visitors notice from space and one of the places almost nobody on NeoTokyo has any reason to visit.
 
-The Outback may not have much indoor plumbing, but it has a damn good [Rollerball](https://github.com/kaseido/NeoTokyo/wiki/Rollerball) team.
+The Outback may not have much indoor plumbing, but it has a damn good [Rollerball](https://github.com/kaseido/NeoTokyo/wiki/Rollerball) team:
+
+## Rollerball
+
+The Outback's principal contribution to organized planetary culture is the **Outback Dropbears Because Fuck Alliteration and Fuck You Too™ (all rights reserved)**, one of NeoTokyo's better Rollerball teams.
+
+That is the team's full legal name.
+
+BTS employees are contractually required to use full team names in broadcasts, promotional materials, standings, and other official references. The joke stopped being funny to BTS management almost immediately. Nobody has yet been willing to renegotiate all the affected contracts.
+
+The Dropbears are owned by **Vladimir "Vlad the Impala" Thompson**, three-time Great Hunt Grand Champion, entrepreneur, professional provocateur, and unofficial "Mayor" of the Outback.
+
+There is no Mayor of the Outback.
+
+This has not prevented Vlad from issuing mayoral proclamations, receiving visiting dignitaries in that capacity, endorsing candidates elsewhere on NeoTokyo "on behalf of the people of the Outback," or periodically threatening to impose tariffs.
+
+Whether anyone in the Outback actually recognizes his authority depends heavily on whether the question is serious. Vlad has money, extensive personal connections, considerable fame, and the rare ability to get people who otherwise want nothing to do with one another into the same place. Consequently, when something affecting the whole region needs organizing, people have an annoying tendency to call the Mayor.
+
+He is an ultimate-grade troll.
