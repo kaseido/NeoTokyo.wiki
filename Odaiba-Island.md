@@ -24,15 +24,21 @@ Before the Breen attack, flights left hourly for Yamato Station in geosynchronou
 
 The Federation slow-walked permits for a replacement station, leaving the partially completed facility barely occupied. Following the transfer of Odaiba, the project was taken over by a Ferengi casino-construction firm, which intends to complete it rapidly.
 
-The spaceport remains one of the obvious ways onto Odaiba, although the political transition has left entry, customs, and security arrangements fragmented and rapidly changing.
+## Government and Security
 
-## The Metro
+Odaiba is under Ferengi sovereignty, but the transfer is only a few months old and government has not yet caught up with commerce. Former Federation administrative systems are being dismantled, transferred, abandoned, or repurposed while Ferengi authorities and businesses establish replacements. Private security is common, and the rapidly expanding Gorn waterfront operates with considerable practical autonomy.
 
-[The Metro](https://github.com/kaseido/4thInternational/wiki/Old-Dome#the-metro) connects Odaiba with the Mainland.
+There is currently no single authoritative answer to many ordinary questions involving customs, permits, entry procedures, or jurisdiction. Which rules apply may depend as much on the facility, operator, or point of entry as on island-wide law.
 
-The Odaiba station was closed during the political transfer while the former Federation border-control infrastructure was removed. With no single replacement customs regime yet established, transport between Odaiba and the Mainland remains improvised and inconsistent.
+Odaiba is not, however, poorly observed. Federation-era sensors coexist with private security systems, commercial surveillance, Ferengi customer tracking, port and spaceport records, and the ordinary cameras and devices of a densely inhabited city. These systems were not designed to function together and are becoming more fragmented during the transition. It is considerably easier to be seen on Odaiba than to know who else has seen you.
 
-Corporate aircraft, commercial shipping, private boats, and increasingly numerous Gorn vessels all provide alternatives. Exactly who has authority to inspect whom, where, and for what changes considerably depending on the point of entry.
+## Geography and Transport
+
+Most development occupies the island's central and harbor-facing districts, including the former Federation enclave, commercial spaceport, residential neighborhoods, and working waterfront. Portions of the outer coastline remain rugged and comparatively undeveloped, with native NeoTokyo terrain surrounding and sometimes intruding into the built city.
+
+Odaiba is accessible by commercial spaceflight, private and corporate aircraft, passenger and cargo vessels, and the rapidly expanding Gorn harbor. Small craft are commonplace around Landfall Bay. Local roads and transit continue to operate, although routes and services inherited from the Federation are being reorganized.
+
+[The Metro](https://github.com/kaseido/4thInternational/wiki/Old-Dome#the-metro) connects Odaiba with the Mainland. The Odaiba station was closed during the political transfer while the former Federation border-control infrastructure was removed. With no single replacement customs regime yet established, transport between Odaiba and the Mainland remains improvised and inconsistent.
 
 ## Places
 
