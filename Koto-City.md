@@ -1,6 +1,6 @@
 # Koto City
 
-A super dense, skyscraper-heavy, city of 3.2 million people, filling the rest of the peninsula south of [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome) and spilling out into the harbor. 
+A super dense, skyscraper-heavy, city of 3.2 million people, surrounding [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome) and spilling out into the harbor. 
 
 Koto City began as the castoffs of Old Dome: gangs and corps that couldn't make it in the founding city and former capital. Turns out, though, that when some people are free of the heavy hand of Japanese traditionalism, they flourish. Koto City gradually evolved a wealthy urban core, the shanties gradually replaced by middle-class housing. Nonetheless, Koto City was Old Dome/The Spire's uncouth upstart cousin for generations. 
 
