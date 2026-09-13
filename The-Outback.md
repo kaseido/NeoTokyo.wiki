@@ -18,9 +18,9 @@ Its upper tableland extends far beyond much of the supporting massif, producing 
 
 The Cupcake has been extensively surveyed from orbit and intermittently studied for centuries. Physically reaching much of the summit remains difficult, dangerous, expensive, and—outside scientific research—profoundly pointless. A handful of research facilities and the remains of various failed schemes are about the extent of permanent human occupation.
 
-It is one of the first things visitors notice from space and one of the places almost nobody on NeoTokyo has any reason to visit.
+The Great Hunt takes place on the Muffintop.
 
-The Outback may not have much indoor plumbing, but it has a damn good [Rollerball](https://github.com/kaseido/NeoTokyo/wiki/Rollerball) team:
+A celebrated Outback institution and major BTS sporting spectacle, operating in a small controlled portion of the Cupcake's enormous summit ecosystem. Vlad “The Impala” Thompson is a three-time Grand Champion.
 
 ## Rollerball
 
