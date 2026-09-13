@@ -1,7 +1,23 @@
 # The Outback
 
-Once you're past the [Baikonur Industrial Zone](https://github.com/kaseido/NeoTokyo/wiki/Baikonur-Industrial-Zone), things get a lot less settled. 
+The Outback is the vast, sparsely settled continental interior separating the Landfall-derived coastal civilizations from Imperial Rus'. Terraforming never fully took here. Instead of a single biome, the region is an ecological mess of cold steppe, badlands, salt basins, highlands, seasonal wetlands, surviving native ecosystems, and patches where imported Terran life established itself with varying degrees of success.
 
-Ten generations of people who didn't believe in anti-radiation meds. Your basic Mad Max post-apoc. Frenemies with the Dirty Hippies: as likely to buy produce as to burn villages to the ground. 
+Humans live there anyway.
 
-They may not have indoor plumbing, but they've got a damn good [Rollerball](https://github.com/kaseido/NeoTokyo/wiki/Rollerball) team. 
+Three centuries of failed settlements, abandoned terraforming projects, extraction camps, religious communities, people fleeing governments and corporations, and people whose grandparents were fleeing the people fleeing governments and corporations have left the Outback scattered with small settlements and cultures that can differ wildly over relatively short distances. There are roads, airstrips, mines, research stations, trading posts, and towns; there is very little that resembles continuous government.
+
+The old stereotype is ten generations of people who didn't believe in anti-radiation meds: your basic Mad Max post-apoc. That's unfair, but not so unfair that you should assume the next settlement has indoor plumbing.
+
+Outback communities have a long and complicated relationship with the Dirty Hippies and other ecological settlements. Trade, intermarriage, territorial disputes, mutual aid, raiding, and occasionally burning one another's villages to the ground have all occurred often enough that nobody considers any of them contradictory.
+
+## The Cupcake
+
+Deep in the least successfully terraformed part of the Outback is one of NeoTokyo's dominant geological features: **the Cupcake**, a colossal high mesa visible from orbit.
+
+Its upper tableland extends far beyond much of the supporting massif, producing the unmistakable overhanging "muffin top" that gave it its ridiculous common name. The summit is high and large enough to possess its own climate and largely isolated native ecology, including lakes, high-altitude wetlands, and species found nowhere else on the planet.
+
+The Cupcake has been extensively surveyed from orbit and intermittently studied for centuries. Physically reaching much of the summit remains difficult, dangerous, expensive, and—outside scientific research—profoundly pointless. A handful of research facilities and the remains of various failed schemes are about the extent of permanent human occupation.
+
+It is one of the first things visitors notice from space and one of the places almost nobody on NeoTokyo has any reason to visit.
+
+The Outback may not have much indoor plumbing, but it has a damn good [Rollerball](https://github.com/kaseido/NeoTokyo/wiki/Rollerball) team.
