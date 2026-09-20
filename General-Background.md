@@ -11,7 +11,7 @@ The calendar begins with the date of planetfall: 1 Rand, 1 Fire: June 20, 2077CE
 The months are: Rand, Bezos, Minsky, Ghengis, Moskva, Thatcher, Kirin, Von Braun, Tereshkova, Gye-Lyong, Yamato, and Musk, in order. 
 There was a general consensus to name the months after the ships in the first settler fleet, and the rest of the slots were left to a contest. Netwatch has long been quietly supporting a movement to get Minsky renamed Cochrane.  
 
-We begin on 289 Rand 3 Water, Stardate 43476.4 - June 23, 2366.
+The first campaign began on 289 Rand 3 Water, Stardate 43476.4 - June 23, 2366. "Raptor's Crinolines" ended on 304 Rand 1 Fire, New Year's Day. 
 
 ## [Culture & Entertainment](https://github.com/kaseido/NeoTokyo/wiki/Culture-&-Entertainment)
 
