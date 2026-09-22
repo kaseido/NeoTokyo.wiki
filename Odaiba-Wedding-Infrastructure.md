@@ -12,4 +12,20 @@ More boutique, an Odaiba original. Specializes in incorporating multiple planeta
 
 Formerly an extremely earnest Federation cooperative selling made-to-measure ceremonial clothing at transparent labor-cost pricing. Recently purchased by a Ferengi operator who has retained every single piece of Federation ethical-marketing language while introducing premium appointments, financing, influencer packages, and a bridal VIP lounge.
 
+## Consultants
+
+## 
+
 ## Venues
+
+### The Meridian Odaiba 
+
+is the polished luxury choice: one of the big waterfront hotels looking across Tokyo Bay, accustomed to diplomatic and interspecies events. It has configurable atmosphere suites, submerged event spaces, docks, excellent guest logistics, and absolutely no sense of adventure. Everything will work. Everything will be gorgeous. Lane will immediately want to corrupt it.
+
+### Hotel Umi
+
+is smaller, aggressively fashionable, and built partly into the bay rather than merely overlooking it. Its signature event space is a two-level ballroom with a transparent partition between terrestrial and aquatic environments—the floor continues visually through the waterline. Guests can circulate between environments through transition chambers if physically capable. This is the obvious Lane/Madison temptation.
+
+###The Odaiba Marine Conservatory. 
+
+Not a hotel at all. A botanical/aquatic research garden with submerged galleries and an outdoor waterfront terrace. More difficult guest logistics; substantially more interesting ceremony. Hotel block elsewhere, transports required.
