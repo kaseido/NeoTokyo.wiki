@@ -26,6 +26,6 @@ is the polished luxury choice: one of the big waterfront hotels looking across T
 
 is smaller, aggressively fashionable, and built partly into the bay rather than merely overlooking it. Its signature event space is a two-level ballroom with a transparent partition between terrestrial and aquatic environments—the floor continues visually through the waterline. Guests can circulate between environments through transition chambers if physically capable. This is the obvious Lane/Madison temptation.
 
-### The Odaiba Marine Conservatory. 
+### The Odaiba Marine Conservatory 
 
 Not a hotel at all. A botanical/aquatic research garden with submerged galleries and an outdoor waterfront terrace. More difficult guest logistics; substantially more interesting ceremony. Hotel block elsewhere, transports required.
