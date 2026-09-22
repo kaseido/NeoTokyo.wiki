@@ -12,9 +12,9 @@ More boutique, an Odaiba original. Specializes in incorporating multiple planeta
 
 Formerly an extremely earnest Federation cooperative selling made-to-measure ceremonial clothing at transparent labor-cost pricing. Recently purchased by a Ferengi operator who has retained every single piece of Federation ethical-marketing language while introducing premium appointments, financing, influencer packages, and a bridal VIP lounge.
 
-## Consultants
+## Consultancy: Common Ground Events
 
-## 
+### Torvin
 
 ## Venues
 
