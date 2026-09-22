@@ -56,4 +56,5 @@ A deliberately unobtrusive Federation-era brutalist complex whose architecture h
 
 Unlike most former Federation facilities on the island, Netwatch remains operational. Its isolation from the surrounding transformation is conspicuous largely because almost everything around it is changing so quickly.
 
+## [Wedding Infrastructure](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Wedding-Infrastructure)
  
