@@ -104,13 +104,13 @@ Parnassus is associated with Koto City's Gorn fishing community and the maritime
 
 Little Tangshan is a neighborhood with strong local loyalties and established Triad connections. The Dragon Head exercises considerable informal authority through relationships with residents, businesses, and community institutions.
 
-### Gotham
+## Gotham
 
 Gotham is distinguished by its late-23rd-century Gothic Deco Revival architecture. Its venerable businesses and academic institutions coexist with vampire clubs, themed gangs, and vigilante activity.
 
 Ishikawa University maintains facilities in Gotham, including its criminology department. The district's name is an obscure historical cultural reference, although most residents associate it with the neighborhood's architecture and subcultures.
 
-### Finlandia
+## Finlandia
 
 Finlandia is an offshore neighborhood accommodating aquatic and terrestrial residents. Its infrastructure integrates submerged and dry spaces, with circulation and access designed for different species.
 
@@ -124,7 +124,7 @@ Some older buildings have been adapted to changing shorelines and water levels. 
 
 Newer offshore neighborhoods such as Finlandia incorporate amphibious access into their original design rather than adapting existing buildings.
 
-## The Landfall Bay Region
+# The Landfall Bay Region
 
 Koto City is connected economically and socially to several distinct settlements around Landfall Bay.
 
