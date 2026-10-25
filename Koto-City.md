@@ -142,4 +142,4 @@ Several hundred miles northwest of Koto City, **the Drift** is a separate artifi
 
 # Organizations, Institutions, and Businesses
 
-Koto City is home to numerous corporate headquarters, universities, cultural institutions, businesses, and entertainment establishments. For a directory of notable organizations and locations, see **[[Koto City Directory](https://github.com/kaseido/NeoTokyo/wiki/Koto-City-Directory)](https://github.com/kaseido/NeoTokyo/wiki/Koto-City-Directory)**.
+Koto City is home to numerous corporate headquarters, universities, cultural institutions, businesses, and entertainment establishments. For a directory of notable organizations and locations, see **[Koto City Directory](https://github.com/kaseido/NeoTokyo/wiki/Koto-City-Directory)**
