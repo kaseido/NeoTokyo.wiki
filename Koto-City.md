@@ -39,56 +39,10 @@ Koto City has an extensive network of surface roads, elevated routes, service co
 Travel between settlements around Landfall Bay has historically been commonplace. Odaiba was the principal exception during its centuries as a Federation enclave, when crossing its borders required authorization. Its Metro station, formerly a secure border crossing, closed following the transfer to Ferengi administration in 2380.
 
 # Neighborhoods and Districts
-## Cochrane Field
 
-**Location:** Koto City, NeoTokyo  
-**Type:** Spaceport and orbital launch facility
+## [Cochrane Field](https://github.com/kaseido/NeoTokyo/wiki/Cochrane-Field)
 
-Cochrane Field is one of Koto City's orbital transportation facilities, serving spacecraft operations connecting NeoTokyo with destinations beyond the planet. Its importance has grown with the development of commercial transport to Leverage Station.
-
-The field was the site of the inaugural flight of **Ong Troi Orbital**, a subsidiary of Nguyen Acquisitions. The company's shuttle *Thuận Thiên* ("Heaven's Will") departed Cochrane Field carrying workers from Forgrave Amalgamated Construction to Leverage Station, where Forgrave had secured substantial interior construction work.
-
-The successful flight marked an important milestone for Ong Troi Orbital and its CEO, **Đạt Sang Võ**, establishing the company's operational role in the growing Leverage Station economy.
-
-### Commercial significance
-
-Leverage Station's development as a Ferengi-operated entertainment and commercial destination creates demand for passenger, personnel, and logistical transportation. Ong Troi Orbital's early involvement positions Cochrane Field as one of the terrestrial points of connection to that expanding market.
-
-Unlike Yamato Station's comparatively conventional Federation-oriented facilities, Leverage Station has been developed with entertainment and commercial attraction as central ambitions.
-
-### See also
-
-- Koto City
-- Ong Troi Orbital
-- Leverage Station
-- Nguyen Acquisitions
-
-## Bai Center for the Performing Arts
-
-**Location:** NeoTokyo  
-**Type:** Performing arts and cultural venue
-
-The **Bai Center for the Performing Arts** is among NeoTokyo's most celebrated architectural and cultural institutions. Its design reinterprets traditional Japanese architectural elements in striking, unconventional forms, incorporating influences that are distinctly alien without abandoning the visual language from which the building draws its inspiration.
-
-The Center is both a major cultural venue and one of the planet's prestigious settings for formal receptions, high-profile gatherings, and private events.
-
-### History
-
-The Bai family's establishment of the Center was an act of philanthropy with a substantial political dimension. By committing family assets to a prominent public cultural institution, the family helped protect those assets against possible expropriation by the Continuing Committee.
-
-The political calculation did not diminish the architectural ambition or cultural value of the project. The resulting institution became one of NeoTokyo's most admired buildings.
-
-### Public and social life
-
-The Center occupies a prominent place in the social and political life of NeoTokyo's elite. Its events can bring together corporate leadership, public officials, prominent entertainers, visiting offworld figures, and other influential guests.
-
-That concentration of cultural prestige and political influence makes the Bai Center more than a performance venue. It is also an important setting for the informal relationships and negotiations that shape life on NeoTokyo.
-
-### See also
-
-- Continuing Committee
-- Koto City
-- NeoTokyo
+## [Bai Center for the Performing Arts](https://github.com/kaseido/NeoTokyo/wiki/Bai-Center-for-the-Performing-Arts)
 
 ## Old Koto
 
