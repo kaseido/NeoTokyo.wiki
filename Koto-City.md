@@ -1,19 +1,16 @@
 # Koto City
 
-
-# Koto City
-
 **Koto City** is NeoTokyo's largest metropolis, with a population of approximately 3.2 million. Situated on the western shore of Landfall Bay, it is the planet's corporate and financial capital, home to the headquarters of its major megacorporations and the provisional headquarters of the Ferengi-authorized planetary government.
 
 The first city on NeoTokyo built outside an enclosed habitat, Koto City grew from worker favelas into a metropolis whose streets, buildings, and infrastructure reflect centuries of incremental development rather than a single comprehensive plan.
 
-## History
+# History
 
 Koto City emerged when terraforming made permanent outdoor habitation possible. Its earliest settlements housed workers who had previously depended on enclosed environments. As the settlements expanded and coalesced, commercial development and improvements in infrastructure transformed them into an urban center.
 
 Over subsequent generations, Koto became the center of NeoTokyo's corporate economy. Its population and built environment expanded through successive periods of construction and redevelopment, eventually extending beyond the original shoreline into Landfall Bay.
 
-## Urban Form and Navigation
+# Urban Form and Navigation
 
 Koto City's streets and buildings frequently occupy different generations of infrastructure. Elevated roads pass through newer construction, pedestrian routes cross several vertical levels, and public thoroughfares sometimes survive within private commercial complexes.
 
@@ -35,14 +32,14 @@ For example:
 
 Adjacent buildings may have widely separated numbers, while successive numbers can be kilometers apart. Demolition, replacement construction, and restricted access complicate navigation further. Some addresses are deliberately excluded from public records.
 
-### Transportation
+## Transportation
 
 Koto City has an extensive network of surface roads, elevated routes, service corridors, and Metro infrastructure. Older routes have often been retained or repurposed as the city developed.
 
 Travel between settlements around Landfall Bay has historically been commonplace. Odaiba was the principal exception during its centuries as a Federation enclave, when crossing its borders required authorization. Its Metro station, formerly a secure border crossing, closed following the transfer to Ferengi administration in 2380.
 
-## Neighborhoods and Districts
-# Cochrane Field
+# Neighborhoods and Districts
+## Cochrane Field
 
 **Location:** Koto City, NeoTokyo  
 **Type:** Spaceport and orbital launch facility
@@ -66,7 +63,7 @@ Unlike Yamato Station's comparatively conventional Federation-oriented facilitie
 - Leverage Station
 - Nguyen Acquisitions
 
-# Bai Center for the Performing Arts
+## Bai Center for the Performing Arts
 
 **Location:** NeoTokyo  
 **Type:** Performing arts and cultural venue
@@ -93,17 +90,17 @@ That concentration of cultural prestige and political influence makes the Bai Ce
 - Koto City
 - NeoTokyo
 
-### Old Koto
+## Old Koto
 
 Old Koto contains some of the city's oldest surviving streets and property divisions, inherited from the original worker settlements. Much of the original construction has been replaced, but the district remains a functioning part of the modern city rather than a preserved historical quarter.
 
 The Stupa is among its established landmarks.
 
-### Parnassus
+## Parnassus
 
 Parnassus is associated with Koto City's Gorn fishing community and the maritime economy of Landfall Bay.
 
-### Little Tangshan
+## Little Tangshan
 
 Little Tangshan is a neighborhood with strong local loyalties and established Triad connections. The Dragon Head exercises considerable informal authority through relationships with residents, businesses, and community institutions.
 
