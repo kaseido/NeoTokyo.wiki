@@ -14,8 +14,8 @@ A novelty team, dressing in costumes from classic CRE cartoons - but they're not
 * the Shimizu (now Sprawl) Shoguns.
 * the Spire Samurai: Owned by Nguyen Acquisitions.
 * the Koto City (formerly Spire) Samurai, also owned by Nguyen Acquisitions. 
-* the Lavigne Lightning (terminated 2374, franchise transferred to the Haiphong Howitzers: Owned by Dekyan Zhukov)
-* the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved)
+* the Lavigne Lightning (terminated 2374, franchise transferred to the Haiphong Howitzers: Nguyen Acquisitions seized it from Dekyan Zhukov's holdings)
+* the Outback Dropbears Because Fuck Alliteration and Fuck You Too (TM, all rights reserved): 
 
 Yes, that's the official team name, because BTS employees are contractually obligated to use full team names at all times. And nobody wants to re-negotiate all those contracts. 
  
