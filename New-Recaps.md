@@ -18,7 +18,7 @@
 
 [Session 1: A Quiet Sunday (what is that?)](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-A-Quiet-Sunday-(what-is-that%3F))
 
-## An Ounce of Prevention
+# An Ounce of Prevention
 
 [Session 5: Home Field Advantage](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Home-Field-Advantage)
 
@@ -30,7 +30,7 @@
 
 [Session 1: Home Sweet Home](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Home-Sweet-Home)
 
-## Tsar Light, Tsar Bright
+# Tsar Light, Tsar Bright
 
 [The Noon Appointment](https://github.com/kaseido/NeoTokyo/wiki/The-Noon-Appointment)
 
@@ -50,9 +50,9 @@
 
 [Session 1: Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6)
 
-## Clash of Titans
+# Clash of Titans
 
-### The Kill
+## The Kill
 
 [Session 17: Pull His Legs Off! ](https://github.com/kaseido/NeoTokyo/wiki/Session-17:-Pull-His-Legs-Off!)
 
@@ -64,7 +64,7 @@
 
 [Session 13: Sea Hunt](https://github.com/kaseido/NeoTokyo/wiki/Session-13:-Sea-Hunt)
 
-### Port Romanov
+## Port Romanov
 
 [Session 12: Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush)
 
@@ -72,7 +72,7 @@
 
 [Session 10: Everybody's Got Ideas](https://github.com/kaseido/NeoTokyo/wiki/Session-10:-Everybody%E2%80%99s-Got-Ideas)
 
-### The Drift
+## The Drift
 
 [Session 9: Rus’ To Judgement ](https://github.com/kaseido/NeoTokyo/wiki/Session-Nine:-Rus%E2%80%99-To-Judgement)
 
@@ -86,7 +86,7 @@
 
 [Session 5: That’s Why They Called It BADI](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-That%E2%80%99s-Why-They-Called-It-BADI)
 
-### Threats and Plans
+## Threats and Plans
 
 [Session 4: Wetrunner](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Wetrunner)
 
@@ -96,7 +96,7 @@
 
 [Session 1: Death and Taxes](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Death-and-Taxes)
 
-## Digit Alice and the Jade Dragonfly
+# Digit Alice and the Jade Dragonfly
 [Session 9: Smells Like Fish](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-Smells-Like-Fish)
 
 [Session 7: High Fashion Fishing](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-High-Fashion-Fishing)
