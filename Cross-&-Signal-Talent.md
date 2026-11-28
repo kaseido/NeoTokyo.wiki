@@ -13,3 +13,17 @@ Cross booked Starscream into rooms where people would come to hear what she was 
 Star opened the door for [Jade Khansa](Haywood-Heights#jade-khansa), and Cross took her on early in her career. Jade's success brought other up-and-coming artists to the agency. Young acts weighing a Mouse offer had someone else to call.
 
 Cross & Signal still does business with Cheerful Rodent. Its roster includes enough artists the Mouse wants that Cross can walk away from a bad deal.
+
+## Miss Cross
+
+> Her husband knows her first name. You are not her husband.
+
+The agency’s principal agent, business manager, fixer, and talent liaison looks about forty. She has high cheekbones, an easy smile, and a very still gaze. Her wardrobe is executive flash: sculptural shoulders and lapels, oil-slick fabrics, liquid-gold accents, and heavy gold-and-chrome jewelry. Her architectural updo is threaded with silver and gold. The pins double as micro-transceivers.
+
+Cross wears most of her communications gear in plain sight. Her solid-silver left eye has a gold iris and doubles as her main comms lens, with live contract readouts, a teleprompter, and a sentiment HUD. Gold-and-platinum lines along her throat and jaw house a vocal modulator for pitch shifting, mimicry, and directional audio. Her ear cuffs filter noise and let her monitor several channels through a conversation. Her rings and metallic nails can pull up or project a contract, schedule, or press kit on the spot.
+
+Star trusts her with business pitches as well as bookings. When Star brought in two backup bandmates and offered Bizzgal an internship, Cross was the person she emailed. During the Battle of Tentacle Temple, Cross held her own in a firefight after a netrunner duel disrupted her network. The network was restored that afternoon.
+
+At Finlandia, Cross represents Starscream’s polycule and their adopted daughter in negotiations.
+
+*Miss Cross’s character profile contributed by Silensy.*
