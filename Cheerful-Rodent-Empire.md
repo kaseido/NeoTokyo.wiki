@@ -17,6 +17,10 @@ Generally believed to have been popular on Old Earth in the Eugenics Wars - Thir
 
 Teams field 10 players at a time: five strikers, three (motorcycle) drivers, and two catchers, on an oval rollerskating track. The goal is for the catchers to recover a steel ball shot out onto the track, hand it off to a striker, who has to get it into a small basket guarded by the opposing team, with the drivers acting as tugs and blockers. A fairly significant level of violence is encouraged. 
 
+## Polly Roger and the Plunderbunny
+
+The Cheerful Rodent Empire's pirate serial has a themed restaurant on the Drift. Polly Roger's has climbable rigging, animatronic shoulder parrots with volume switches under their hats, and treasure-chest cocktails. At the premiere, guests had a pillow fight and a Premier Plunder Feast before the first screening of **The Mermaid's Ransom**. [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#premiere-night-at-polly-rogers)
+
 ## Goody!
 
 IP enforcement arm: mostly they bust up unlicensed music stalls and braindance parlors, but they've got some heavy capacity. You never know when you might need a suborbital strike against movie pirates. 
