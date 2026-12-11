@@ -68,7 +68,7 @@ liaison for the Myatna-Nyseth Drift Arcology.
 
 ### Nibbles and Mothball
 
-Undercover in Shenzen, investigating the Xuě māo.
+Undercover in [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou), investigating the [Xiao Ma](#the-xiao-ma), also called Xuě māo in the field notes.
 
 ## Human(-oids) of Interest
 
