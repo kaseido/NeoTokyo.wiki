@@ -58,6 +58,8 @@ Rina asked Crimson Frost to help gather an initial group of twenty stray cats in
 
 ## Notable Cats
 
+See [Named Cats](https://github.com/kaseido/NeoTokyo/wiki/Named-Cats) for the linked roster across 2380 and 2365.
+
 ### Grandfather
 
 Head of the Clowder, based in The Wreck.
