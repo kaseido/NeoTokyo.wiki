@@ -4,7 +4,7 @@
 
 - [Lane and Madison’s wedding](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Wedding-Infrastructure#wedding-planning-in-play)
 - [Drift household](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) · [Dax's Luck and the Conti Investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation)
-- [The Clowder](https://github.com/kaseido/NeoTokyo/wiki/Cats#clowder) · [Port Romanov colony proposal](https://github.com/kaseido/NeoTokyo/wiki/Cats#proposed-port-romanov-colony)
+- [The Clowder](https://github.com/kaseido/NeoTokyo/wiki/Cats#clowder) · [Named Cats](https://github.com/kaseido/NeoTokyo/wiki/Named-Cats) · [Port Romanov colony proposal](https://github.com/kaseido/NeoTokyo/wiki/Cats#proposed-port-romanov-colony)
 
 ## Interlude: Pollycrisis!
 
