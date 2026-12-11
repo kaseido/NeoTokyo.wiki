@@ -52,6 +52,10 @@ The Xiao Ma (Snow Cats) are a [Shenzhou](https://github.com/kaseido/NeoTokyo/wik
 
 Rina wanted to take on the Xiao Ma after dealing with Zhukov. The Clowder sent **Mothball** and **Nibbles** to wait for Rina's signal. Once the Zhukov mission was over, she cleared them to enter Shenzhou by the docks aboard the returning *Kraken*. [Session 15 — Sub Rosa](https://github.com/kaseido/NeoTokyo/wiki/Session-15:-Sub-Rosa) · [Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6)
 
+## Proposed Port Romanov colony
+
+Rina asked Crimson Frost to help gather an initial group of twenty stray cats in Port Romanov for uplift evaluation. Rina offered Clowder care for the cats who weren't selected. Crimson Frost welcomed the idea of having the Okhrana round them up. [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#ceridwens-offer-and-the-port-romanov-colony)
+
 ## Notable Cats
 
 ### Grandfather
