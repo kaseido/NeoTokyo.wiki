@@ -3,6 +3,7 @@
 - [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers)
 - [Silverwake](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake)
 - [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1)
+- [Session 9: The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2)
 
 ## Bridal Shops
 
