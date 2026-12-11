@@ -2,6 +2,8 @@
 
 ## Interlude: Pollycrisis!
 
+[Session 8: The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1)
+
 ## The Sea Orchid
 
 [Session 7: The Sullen Squall ](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall)
