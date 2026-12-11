@@ -46,9 +46,11 @@ There was a Clowder just after New Years, in response to the expulsion of Netwat
 
 ## The Xiao Ma
 
-The Xiao Ma, or Snow Cats, are a group forked from the Shimizu cats ages ago, and form the ruling faction of the Triad in the city of Shenzhou. Their technology focused more on biological modification than cybernetic, generating full biological synthesis. However, hybridization is only granted after a period of successful fieldwork within the Triad, and includes implantation of the cat brain into the hybrid body. 
+The Xiao Ma (Snow Cats) are a [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou#the-triad) Triad faction whose leaders are biological human-cat hybrids. Their biotech and field teams developed outside the Clowder's knowledge. Shiori's appearance led the Drift colony to suspect a long-ago fork from the original Shimizu University designs.
 
-Previously unknown to the Clowder, who are taking a dim view of the whole "brain transplant" thing. Rina recommends a war of conquest. The Clowder is likely to agree - but only *after* collecting significant intelligence from a couple Clowder spies. 
+**Shiori**, a geneticist who had worked for the Xiao Ma, fled Shenzhou with her daughter and took a job as a paramedic and liaison with the Drift colony. Two Xiao Ma human-cat teams attacked the colony's warehouse. Shiori agreed to submit to Clowder and Triad judgment in exchange for protection for her daughter. Kaito agreed to protect the kit, and Rina handed Shiori over to TreeHouse security. Nymphie later arranged for Moopsie to question Shiori about the biotech before the Clowder took custody. [Session 14 — Kraken Right Along](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along) · [Session 15 — Sub Rosa](https://github.com/kaseido/NeoTokyo/wiki/Session-15:-Sub-Rosa)
+
+Rina wanted to take on the Xiao Ma after dealing with Zhukov. The Clowder sent **Mothball** and **Nibbles** to wait for Rina's signal. Once the Zhukov mission was over, she cleared them to enter Shenzhou by the docks aboard the returning *Kraken*. [Session 15 — Sub Rosa](https://github.com/kaseido/NeoTokyo/wiki/Session-15:-Sub-Rosa) · [Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6)
 
 ## Notable Cats
 
