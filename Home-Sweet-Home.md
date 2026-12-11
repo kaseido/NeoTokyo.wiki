@@ -71,3 +71,7 @@ When a Training Area is upgraded, Solos using the area gain an additional benefi
 ## Upgraded Workshop
 
 Can spend Upgrade, Fabrication, or Invention Expertise across three projects at once.
+
+# Recent household events
+
+- [Dax's Luck and the Conti Investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation), from the garage recording through the household’s follow-up.
