@@ -20,6 +20,6 @@ Nymphie told Rina she was enjoying the quiet and the chance to do science again 
 
 Tower Global Communications' Collection & Enforcement Division left Rina a voicemail about the data she and an unidentified companion took during [the tour in Silverwake](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake). It offered to close the matter and drop the search for her companion for **NB25,000** and formal assurance that neither Lane Bly and associates nor another commercial client had commissioned the job.
 
-Rina sent back a graded homeschool penetration-testing report and called it homework. Tower treated that as the assurance it wanted and repeated its demand. Rina countered by asking Tower to pay *her* NB25,000. Tower said it would escalate. Rina warned Randa through the Clowder and checked that the Clowder had received the data. The demand was unresolved when the session ended.
+Rina sent back a graded homeschool penetration-testing report and called it homework. Tower treated that as the assurance it wanted and repeated its demand. Rina countered by asking Tower to pay *her* NB25,000. Tower said it would escalate. Rina warned Randa through the Clowder and checked that the Clowder had received the data. The demand was unresolved when the session ended. Tamsyn's later findings are in [Dax's Luck and the Conti Investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation).
 
 Continued in [Session 9: The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2).
