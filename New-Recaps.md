@@ -1,5 +1,11 @@
 # The Invisible Hand
 
+## Current threads
+
+- [Lane and Madison’s wedding](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Wedding-Infrastructure#wedding-planning-in-play)
+- [Drift household](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) · [Dax's Luck and the Conti Investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation)
+- [The Clowder](https://github.com/kaseido/NeoTokyo/wiki/Cats#clowder) · [Port Romanov colony proposal](https://github.com/kaseido/NeoTokyo/wiki/Cats#proposed-port-romanov-colony)
+
 ## Interlude: Pollycrisis!
 
 [Session 9: The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2)
