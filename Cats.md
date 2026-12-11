@@ -66,6 +66,10 @@ liaison for the Haiphong Colony, based in the old Exanic warehouse.
 
 liaison for the Myatna-Nyseth Drift Arcology.
 
+### Bystry
+
+See [Bystry's appointment at the Drift House](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#bystrys-appointment-at-the-drift-house) for Nymphie's evaluation and Rina and Rook's plan for his uplift backpack.
+
 ### Nibbles and Mothball
 
 Undercover in [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou), investigating the [Xiao Ma](#the-xiao-ma), also called Xuě māo in the field notes.
