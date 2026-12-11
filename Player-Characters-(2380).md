@@ -41,6 +41,8 @@ Slipped and fell from the roof of a luxury hotel while helping Rook escape, has 
 
 ## Erissa Rook
 
+Rook and Ryder compare notes about his missing car and the person trying to reach her in [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#ryders-car-and-the-message-about-rook).
+
 ## Bedwyr "the Vole" Volante
 
 Bedwyr was a trust fund baby before the Bad Thing happened. Now he's determined to make it on his own and prove himself worthy. Of something. Interested in all the chisme. The more you know, the more you know! Pansexual, picky, but likes to flirt.
