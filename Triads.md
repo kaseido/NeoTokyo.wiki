@@ -18,4 +18,8 @@ Zhua Tsi-Na is the leader of the Wo Shing Wo group of the Triad.
 
 ### The White Paper Fan (Administrator)
 
-Tardis Oh is the White Paper Fan - the Administrator - of the Wo Shing Wo.  He's - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren. 
+Tardis Oh is the White Paper Fan - the Administrator - of the Wo Shing Wo.  He's - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren.
+
+## Chiu Chao
+
+A major maritime-cargo branch with a presence in Shenzhou, Koto City, Haiphong and the Drift. In Shenzhou, the Xiao Ma (Snow Cats) took over most of the local organization from within. According to Metropolitan Police task-force head Shui Cheng, the older Chiu Chao organization retains control of the ports. See [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou#the-triad) for the local power struggle and [Cats](https://github.com/kaseido/NeoTokyo/wiki/Cats#the-xiao-ma) for the Xiao Ma's relationship with the Clowder.
