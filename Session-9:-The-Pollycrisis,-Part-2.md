@@ -28,6 +28,8 @@ Rina showed Lane the garage recording. The door simply opened and a repossession
 
 Rook said she hadn't seen her mother since she was twelve and had long assumed she was dead. She suspected a con. Ryder floated the idea that the missing car was leverage to get him to cooperate. The session left the sender's identity, the reason for the repossession, and any connection between the two open.
 
+Continued in inter-session play in [Dax's Luck and the Conti Investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation).
+
 ## Premiere night at Polly Roger's
 
 Lane, Madison, Rina, Rook, Ryder, Tamsyn, Miyu-7 and YuYu took a robotaxi to the Drift's [Polly Roger's](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire#polly-roger-and-the-plunderbunny). YuYu came in cosplay. Children climbed the rigging, parents drank cocktails from treasure chests, and a greeter pointed out the volume switches under the animatronic parrots' tiny pirate hats.
