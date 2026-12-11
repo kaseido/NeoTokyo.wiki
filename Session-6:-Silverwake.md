@@ -316,3 +316,6 @@ Lane brings up having looked up the owner of the yacht, and notes a history betw
 The Dead Drop’s door – secured – flies open with a bang. In walks Planetary COO Chance Aspect, backed with four extremely serious guards ready for anything. 
 “Tell me, does *anyone* in this place have a single functioning brain cell?”
 
+## Follow-up
+
+Tower Global Communications responds to Rina's visit in [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#tower-calls-in-the-debt).
