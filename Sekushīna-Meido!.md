@@ -9,3 +9,5 @@ Leaned on by Bai Jie to frame Paragon and Carbide for the contract-terminations 
 ## The Drift household's inquiry
 
 The inquiry begins when YuYu tells Lane why Miyu-7 is working extra shifts. [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall) covers Lane's first inquiries. [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#lane-and-tardis-at-the-dragonfly-alice) follows her conversation with Tardis Oh.
+
+Miyu-7 explains how she sees her position in the household in [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#all-hands-at-the-drift-house). Lane and Nymphie also discuss ways to help her pursue a synth body.
