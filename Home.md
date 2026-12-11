@@ -1,43 +1,26 @@
-![](https://github.com/kaseido/NeoTokyo/blob/main/Really%20The%20Drift.png?raw=true)
+CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek universe.
 
-Welcome to the wiki for CyberTrek: a TTRPG campaign using the Cyberpunk RED system to tell stories set on the planet of NeoTokyo in the Star Trek universe. 
+## Playing now · 2380
 
-NeoTokyo also occasionally showed up in my Star Trek Adventures campaigns, where it originated some years ago. 
+- [Session recaps · 2380](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps) — what happened, in session order by arc.
+- [Active story threads](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps#current-threads) — the wedding, the Conti investigation, and the Clowder's current plans.
+- [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) — the team's home, floor plans, and upgrades.
+- [House rules](https://github.com/kaseido/NeoTokyo/wiki/House-Rules-and-Addenda) — rules and addenda for play.
 
-Our current campaign is set in [2380](https://memory-alpha.fandom.com/wiki/2380); a previous campaign took place [15 years earlier](https://memory-alpha.fandom.com/wiki/2365). 
+## People and cats
 
+- [Player characters](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380)) · [Recurring NPCs](https://github.com/kaseido/NeoTokyo/wiki/Recurring-NPCs-(2380)) · [Named cats](https://github.com/kaseido/NeoTokyo/wiki/Named-Cats)
 
-# 2380 
+## Explore NeoTokyo
 
-## [New Recaps](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps)
+- [Places](https://github.com/kaseido/NeoTokyo/wiki/Places) — cities, neighborhoods, arcologies, and other locations.
+- [Factions and organizations](https://github.com/kaseido/NeoTokyo/wiki/Factions-and-organizations) — corporations, governments, Triads, universities, and the Clowder.
+- [Setting guide](https://github.com/kaseido/NeoTokyo/wiki/General-Background) — the calendar, planetary system, history, and culture.
 
-## [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
+## Earlier campaign · 2365
 
-## [Recurring NPCs](https://github.com/kaseido/NeoTokyo/wiki/Recurring-NPCs-(2380))
+- [Episode recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps) · [Cast](https://github.com/kaseido/NeoTokyo/wiki/People-(2365))
 
-## [Drift Home](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home)
+NeoTokyo also appeared in earlier Star Trek Adventures campaigns.
 
-## [Places](https://github.com/kaseido/NeoTokyo/wiki/Places)
-
-## [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions)
-
-## [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities)
-
-## [Gangs](https://github.com/kaseido/NeoTokyo/wiki/Gangs)
-
-### [Triad](https://github.com/kaseido/NeoTokyo/wiki/Triads)
-
-## [Mega Corps](https://github.com/kaseido/NeoTokyo/wiki/The-MegaCorps)
-
-## [Cats](https://github.com/kaseido/NeoTokyo/wiki/Cats)
-
-## [General Background](https://github.com/kaseido/NeoTokyo/wiki/General-Background)
-
-## [House Rules and Addenda](https://github.com/kaseido/NeoTokyo/wiki/House-Rules-and-Addenda)
-
-
-# 2365
-
-### [People (2365)](https://github.com/kaseido/NeoTokyo/wiki/People-(2365))
-
-### [Episode Recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps)
+![The Drift](https://github.com/kaseido/NeoTokyo/blob/main/Really%20The%20Drift.png?raw=true)
