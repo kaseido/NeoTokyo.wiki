@@ -41,7 +41,7 @@ Slipped and fell from the roof of a luxury hotel while helping Rook escape, has 
 
 ## Erissa Rook
 
-Rook and Ryder compare notes about his missing car and the person trying to reach her in [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#ryders-car-and-the-message-about-rook).
+Rook and Ryder compare notes about his missing car and the person trying to reach her in [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#ryders-car-and-the-message-about-rook). The story continues in [Dax's Luck and the Conti Investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation).
 
 ## Bedwyr "the Vole" Volante
 
