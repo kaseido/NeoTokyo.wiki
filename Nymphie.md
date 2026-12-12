@@ -1,6 +1,6 @@
 **Kylie Bentzen**, known in 2365 as **NeuralNymph**, is a cybernetics researcher, synth surgeon, and longtime cat uplifter. She co-directs DeepLab R&D with [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie) at Fusion Solutions, a [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) subsidiary.
 
-![Nymphie](https://github.com/kaseido/NeoTokyo/blob/main/Yes%20I%20am%20almost%20obsessed%20with%20her_..jpg)
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-nymphie.png" alt="Nymphie at her workbench" width="360">
 
 ## 2365 · Shimizu University and the cats
 
