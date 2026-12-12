@@ -1,9 +1,15 @@
 # Yekaterina Volkova
 
-![alt](https://raw.githubusercontent.com/kaseido/NeoTokyo/refs/heads/main/hthjtyuyuyuyuyuyuy.jpg)
+**Tsarina of Imperial Rus’, reigning as Ekaterina VII.** Known to the crew as Kat.
 
-Daughter (but not Heir Apparent to the Crown-in-Exile) of Tsar Aleksandr IX of [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus'). Possibly former Princess. 
+![Yekaterina Volkova](https://raw.githubusercontent.com/kaseido/NeoTokyo/refs/heads/main/hthjtyuyuyuyuyuyuy.jpg)
 
-Starting to apprentice to [Dr. Kniffin](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Zuri-Kniffin), considering becoming a counselor. Or maybe overthrowing her brother and saving her father. Or maybe both. 
+## Before the throne
 
-Rescued by the team from an arranged marriage to [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov) with the connivance of the Okhrana on the desperate request of [Kira Kirilovna](https://github.com/kaseido/NeoTokyo/wiki/Kira-Kirilovna). They're now in exile together, and planning a mutual Coming-Out Party, and not the kind that puts you on the marriage market. 
+Kat is the daughter of Tsar Aleksandr IX and Lyubov. [Kira Kirilovna](https://github.com/kaseido/NeoTokyo/wiki/Kira-Kirilovna) asked the crew to help save her from an arranged marriage to [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov). With Okhrana help, the two escaped to the Drift. There, Kat began apprenticing with [Dr. Kniffin](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Zuri-Kniffin) and considered becoming a counselor.
+
+## Accession
+
+In Port Romanov, the dying Aleksandr IX disavowed Yuri and named Kat his heir. Grand Patriarch Filaret blessed her as Tsarina, and she addressed the city from Landing Park as the restored Galactic Orthodox Church challenged Armitage's account of what had happened. Kat invited the crew back for a formal coronation and spoke of ruling with Kira. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar) · [The Noon Appointment](https://github.com/kaseido/NeoTokyo/wiki/The-Noon-Appointment)
+
+Kat has also approached Rina about an alliance between Imperial Rus’ and the Clowder, offering land for a colony and cooperation against the Xiao Ma. Rina took the proposal to Grandfather, who appointed an ambassador. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
