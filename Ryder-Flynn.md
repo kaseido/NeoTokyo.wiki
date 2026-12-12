@@ -1,5 +1,7 @@
 *Trill pilot, Nomad, and street racer.*
 
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-ryder-flynn.png" alt="Ryder Flynn watching his car being repossessed" width="420">
+
 [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
 
 ## Background
