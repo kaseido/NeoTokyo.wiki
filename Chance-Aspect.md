@@ -7,7 +7,7 @@
 
 Age 40. 
 
-As of New Year's Day, Chief Operations Officer of NeoTokyo, under Ferengi jurisdiction, perhaps as the culmination of a revenge plot over the death of her one true love in 2375 General Strike. 
+On [New Year’s Day 304](https://github.com/kaseido/NeoTokyo/wiki/History#new-years-day-304), Chance became planetary COO as NeoTokyo joined the Ferengi Alliance. She released evidence of BADI and Starfleet’s roles in the Peace Day massacre, dissolved the Continuing Committee, restored the Declaration of Rights, and announced elections. The broadcast also marked a personal reckoning for the murder of her partner, Night. [Financial Aspects](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-seven--financial-aspects)
 
 Rescued her idiot sister Tragic from a life of indentured servitude over an insurance scam. 
 
