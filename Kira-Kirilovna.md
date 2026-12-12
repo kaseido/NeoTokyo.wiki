@@ -1,5 +1,5 @@
 # Kira Kirilovna
-![alt](https://raw.githubusercontent.com/kaseido/NeoTokyo/refs/heads/main/kira%202.jpg)
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-kira-kirilovna.png" alt="Kira Kirilovna" width="320">
 
 Duchess Kira Kirilovna is [Tsarina Ekaterina VII](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova)’s partner and former lady-in-waiting. She asked the crew to help Kat escape an arranged marriage to Zhukov, returned with her to Port Romanov, and stood beside her when Kat addressed the city as Tsarina at Landing Park. Kat has spoken of ruling together after the formal coronation. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar) · [The Noon Appointment](https://github.com/kaseido/NeoTokyo/wiki/The-Noon-Appointment) 
 
