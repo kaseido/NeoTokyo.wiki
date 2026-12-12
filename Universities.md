@@ -1,6 +1,6 @@
 # Universities
 
-## [Shimizu University](https://github.com/kaseido/4thInternational/wiki/Shimizu-University) (Destroyed 2374)
+## [Shimizu University](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-University) (Destroyed 2374)
 
 ## [The Kaneko Institute of Fashion and Design](https://github.com/kaseido/NeoTokyo/wiki/The-Kaneko-Institute-of-Fashion-and-Design)
 
@@ -21,7 +21,7 @@ Ishikawa’s AI research unit has ties to the [Accelerationists](https://github.
 
 ## The Pennington School
 
-Highly respected programs in media and creative writing, with a substantial offworlder population. Located in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). It's some arcane legal thing that's been in dispute for a century. 
+Highly respected programs in media and creative writing, with a substantial offworlder population. Located in [Old Dome](https://github.com/kaseido/NeoTokyo/wiki/Old-Dome). Bizarrely refuses to relocate to someplace nice, like [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City). It's some arcane legal thing that's been in dispute for a century. 
 
 The original; the [Earth campus](https://memory-alpha.fandom.com/wiki/Pennington_School) is a lamestream branch. 
 
