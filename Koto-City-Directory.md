@@ -5,11 +5,11 @@
 
 ## Universities
 
-### [Ishikawa University](https://github.com/kaseido/4thInternational/wiki/Universities#ishikawa-university) 
+### [Ishikawa University](https://github.com/kaseido/NeoTokyo/wiki/Universities#ishikawa-university) 
 
-### [Singularity University](https://github.com/kaseido/4thInternational/wiki/Universities#singularity-university)
+### Singularity University
 
-### [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design)
+### [Kaneko Institute of Fashion and Design](https://github.com/kaseido/NeoTokyo/wiki/The-Kaneko-Institute-of-Fashion-and-Design)
 
 ## Businesses
 
@@ -43,11 +43,11 @@ Braindance studio specializing in synth-on-sqishie porn.
 
 ### St. Stalin's Takoyaki
 
-Japanese/Mexican fusion, owned and operated by the [Crown In Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown-In-Exile)
+Japanese/Mexican fusion, owned and operated by the [Crown In Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile)
 
 ### Tragic (Closed)
 
-[Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)'s jewelry and body art gallery, in a very ritzy neighborhood not far from [KFID](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design). 
+[Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)'s jewelry and body art gallery, in a very ritzy neighborhood not far from [KFID](https://github.com/kaseido/NeoTokyo/wiki/The-Kaneko-Institute-of-Fashion-and-Design). 
 
 ## Clubs
 
