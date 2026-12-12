@@ -33,7 +33,6 @@
 ## Universities and research
 
 - [Universities](https://github.com/kaseido/NeoTokyo/wiki/Universities) — NeoTokyo's universities and research institutes.
-- [Shimizu University](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-University) — the former university and the lab where the cybercat project began.
 
 ## Clowder, independent groups, and faiths
 
