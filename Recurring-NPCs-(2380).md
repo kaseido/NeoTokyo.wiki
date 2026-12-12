@@ -3,10 +3,10 @@ Find people by the group the crew knows them through. For background on those gr
 ## Drift household and close associates
 
 - <a name="dr-madison"></a>**[Dr. Madison](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Madison)** · Lane's fiancée. A mermaid and TreeHouse oceanographer specializing in metallurgy and deep-sea construction.
-- **[Miyu-7](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#all-hands-at-the-drift-house)** · Household staff through Sekushīna Meido! Her extra shifts and plans for a synth body prompted Lane to look into the agency.
+- **[Miyu-7](https://github.com/kaseido/NeoTokyo/wiki/Miyu%E2%80%907-and-YuYu#miyu-7)** · Household staff through Sekushīna Meido! Her extra shifts and plans for a synth body prompted Lane to look into the agency.
 - **[Randa Maxess](https://github.com/kaseido/NeoTokyo/wiki/Randa-Maxess)** · Rina’s friend from Midnight Mayhem and her partner in the Tower Global Communications job.
 - **[Tamsyn Bancroft](https://github.com/kaseido/NeoTokyo/wiki/Tamsyn-Bancroft)** · The household accountant. She drew up the wedding financing proposal and flagged the unexpected deposit in the [Conti investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation).
-- **[YuYu](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#premiere-night-at-polly-rogers)** · Household staff through Sekushīna Meido! She learned to read from Polly Roger and got the whole house to go to the premiere.
+- **[YuYu](https://github.com/kaseido/NeoTokyo/wiki/Miyu%E2%80%907-and-YuYu#xi%C7%8Eo-yu-yuyu)** · Household staff through Sekushīna Meido! She learned to read from Polly Roger and got the whole house to go to the premiere.
 
 ## Drift neighborhood
 
@@ -17,6 +17,8 @@ Find people by the group the crew knows them through. For background on those gr
 
 - **[Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)** · Planetary COO. Brought the interested parties together aboard the [Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall) to settle the Sea Orchid affair.
 - **[Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev)** · The crew knows him through Netwatch and its research into the cats. He requested asylum and citizenship after the Netwatch evacuation.
+
+- **[Alice Digitalice](https://github.com/kaseido/NeoTokyo/wiki/Alice-Digitalice)** · Emergent AI based at the former Netwatch headquarters on Odaiba. Helped the crew make contact with the Others.
 
 ## Nguyen Acquisitions, TreeHouse, and former BADI
 
