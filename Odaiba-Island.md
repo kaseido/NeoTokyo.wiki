@@ -42,7 +42,7 @@ Most development occupies the island's central and harbor-facing districts, incl
 
 Odaiba is accessible by commercial spaceflight, private and corporate aircraft, passenger and cargo vessels, and the rapidly expanding Gorn harbor. Small craft are commonplace around Landfall Bay. Local roads and transit continue to operate, although routes and services inherited from the Federation are being reorganized.
 
-[The Metro](https://github.com/kaseido/4thInternational/wiki/Old-Dome#the-metro) connects Odaiba with the Mainland. The Odaiba station was closed during the political transfer while the former Federation border-control infrastructure was removed. With no single replacement customs regime yet established, transport between Odaiba and the Mainland remains improvised and inconsistent.
+[The Metro](https://github.com/kaseido/NeoTokyo/wiki/Old-Dome#the-metro) connects Odaiba with the Mainland. The Odaiba station was closed during the political transfer while the former Federation border-control infrastructure was removed. With no single replacement customs regime yet established, transport between Odaiba and the Mainland remains improvised and inconsistent.
 
 ## Places
 
