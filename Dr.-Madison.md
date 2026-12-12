@@ -1,5 +1,7 @@
 *TreeHouse oceanographer, metallurgist, and mermaid.*
 
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-dr-madison.png" alt="Dr. Madison sitting on the shore" width="360">
+
 Doctor Madison goes by Madison, with no surname. Her TreeHouse colleagues also call her Doc or Mads. She has curly red hair, light tattoos across her arms and shoulders, and a color-shifting tail that runs from rose gold to deep mauve. She chose a permanent mermaid conversion. Cybernetic gills let her breathe underwater, she uses a mobility frame on land, and she sleeps in an immersion bed.
 
 ## Work at TreeHouse
