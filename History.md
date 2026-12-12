@@ -32,4 +32,10 @@ The 300th anniversary of the planet's founding in 2377 took place in the afterma
 
 Things have been picking up since then: the abandonment of the arcologies led to a construction boom and nearly full employment for the first time in centuries. It's still going on, especially in Koto City and the Sprawl around the ruins of the Shimizu Mega-City Pyramid. 
 
-Ordinary folks have money to spend, and the bars and clubs have been full. New Years Day 304 is promising to be a genuine celebration - which, in NeoTokyo fashion, means a good bit of old-school rioting and firing guns in the air.  
+Ordinary folks had money to spend again, and the bars and clubs were full in the run-up to New Year’s Day 304.
+
+## New Year’s Day 304
+
+NeoTokyo joined the Ferengi Alliance as a full planetary member. The Continuing Committee ended its agreements with the Federation, lifting Federation restrictions on travel and exports and announcing the deportation of Netwatch agents. The Ferengi named [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect) planetary COO.
+
+On the live broadcast, Chance released evidence that [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) engineered the Peace Day massacre under Starfleet cover. Ferengi guards escorted the BADI chairman and Admiral Amasov from the room. Chance dissolved the Continuing Committee, restored the Declaration of Rights, and announced legislative elections. [Financial Aspects](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-seven--financial-aspects)
