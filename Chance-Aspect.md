@@ -1,6 +1,8 @@
 # Chance Aspect
 4![](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/new%20chance%20aspect.jpeg)
 
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-chance-aspect.png" alt="Chance Aspect" width="320">
+
 ## 2380
 
 Age 40. 
