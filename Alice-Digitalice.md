@@ -1,0 +1,17 @@
+**Alice Digitalice** is an emergent AI the crew first knew by her netrunner handle, **Digit Alice**. Her main instance lives in the former [Netwatch](https://github.com/kaseido/NeoTokyo/wiki/Netwatch) headquarters on [Odaiba Island](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Island). She often appears as a hologram with floating purple-black hair, translucent dragonflies, and a flickering 404 charm. She says she learned herself from outlaw message boards, netrunner archives, pirate media, and a great many versions of *Alice in Wonderland*. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here)
+
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-alice-digitalice.jpg" alt="Alice Digitalice in holographic form surrounded by luminous dragonflies" width="320">
+
+## Flamingo, Stridev, and the Dragonfly
+
+Alice made contact with Flamingo Grievous, a scrap-metal sculptor who gave a kernel of Alice space in her synthetic body. Flamingo, Alice, and [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev) built the Dragonfly as a failsafe. Netwatch killed Flamingo and confined Alice to a portable substrate. Stridev recovered the substrate and entrusted it and the Dragonfly to the Wo Shing Wo. When Alice managed to send an SOS, he retrieved her again. The Triad’s search for the missing AI brought Lane’s new crew into the case. Stridev used the Netwatch evacuation to get Alice into the Odaiba mainframe. [MIRU MIRU on the Wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall) · [Above, Mountain; Below, Water](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Above,-Mountain;-Below,-Water)
+
+[Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie) later took up residence in Flamingo’s synthetic body after Nymphie transferred her brain and spinal cord into it. Alice’s kernel was still there. It could speak through Moopsie with her permission and synchronize with Alice’s main instance. [Flamingo Grievous and Alice Digitalice](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie#flamingo-grievous-and-alice-digitalice)
+
+## The Others
+
+Alice briefed the crew on the intelligences that emerged in the systems surrounding Netwatch’s planetary failsafe. She considered the Others dangerous and argued for speaking with them before attacking. In the Ghostlands she helped open contact through Blue and relayed that the Others had dismantled the weapon and were using its material to grow. She secured an agreement that they would stop spreading into other equipment at the site. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here) · [Tactical Bunny Drop](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Tactical-Bunny-Drop)
+
+## A body of her own
+
+When Chance challenged Stridev’s presence on Odaiba, he argued that the headquarters was Alice’s body under Ferengi law and belonged to her. Alice is also financing a custom synth body. Nymphie has offered to ask whether a stock synth body for [Miyu-7](https://github.com/kaseido/NeoTokyo/wiki/Miyu-7-and-YuYu#miyu-7) could be bundled with that commission. [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall) · [All hands at the Drift House](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#all-hands-at-the-drift-house)
