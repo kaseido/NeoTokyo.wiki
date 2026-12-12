@@ -1,46 +1,48 @@
-# Imperial Rus'
+Imperial Rus’ is NeoTokyo’s northern realm, ruled by [Tsarina Ekaterina VII](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova) from [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov). Its founders left the Landfall settlements soon after the 2077 landing to escape the coastal zaibatsu. Centered on the river valleys and lake country, their settlements grew over centuries into a network of villages, farms, and estates, with a few large centers of government and industry.
 
-NeoTokyo's only "nation," dating back to shortly after Landfall, when anti-corporate Dark Enlightenment types ran as far from the coastal zaibatsu authority as they could possibly go. Since nobody else either missed them or wanted millions of hectares of un-terraformed snow and tundra, they were left for centuries to do their own thing - which was mostly hunt, fuck, drink, and cosplay. 
+[Continental atlas](https://github.com/kaseido/NeoTokyo/wiki/General-Background#imperial-rus) · [Places](#places) · [Visitor information](#for-tourists)
 
-[Tsarina Ekaterina VII](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova) is the reigning sovereign. Aleksandr IX named her heir before his death, and she accepted the throne in Port Romanov. The government is a fairly low-key feudal bureaucracy nominally reporting to the sovereign. The economy is largely subsistence-based, with some light industry. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
+## Geography and settlement
 
-## For Tourists
+The Romanov River links the western part of the realm to **Kutuzov Bay**. Port Romanov stands inland on the river, northeast of [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou). The two cities share the bay, with separate harbor approaches. Novy Sibir lies farther east in the northern lake country. The [Baikonur Industrial Zone](https://github.com/kaseido/NeoTokyo/wiki/Baikonur-Industrial-Zone) lies south of the capital, where the settled north begins to give way to the interior.
 
-### Why Is Everybody Wrinkly?
+Settlement follows the water and the roads between valleys. Farms occupy river terraces and spread inland along tributaries. Villages cluster beside roads, around lake shores, and in the clearings between stretches of managed woodland. Market towns link these chains of villages to the larger cities. Away from the main routes, farms thin out and wide tracts of forest, tundra, and native terrain separate one settled valley from the next. Toward the [Outback](https://github.com/kaseido/NeoTokyo/wiki/The-Outback), roads can extend beyond the last year-round villages.
 
-The first thing a tourist from the Landfall Territories will notice is that Russians are remarkably weathered and physically aged in appearance. The second thing is that generally no one is cybered. Access to cybernetic and cosmetic enhancements is, like everything from apartment size to uniform decorations, regulated by the Table of Ranks that applies to everyone from barefoot peasant to the Tsar. Even the Imperial Family is expected to conform to a rugged ideal, not to the plastic eternal youthfulness of Landfall culture.  
+Landfall’s early arcologies concentrated people around a single bay. Rus’ spread across multiple watersheds. Port Romanov, with about 500,000 residents, is the largest city by far. Much of rural life still revolves around small communities and subsistence farming. Baikonur gives the realm a distinct center of corporate research and heavy fabrication alongside its light industry and tourism.
 
-### Rus'Net
+## The Crown and government
 
-Global data feeds are heavily jammed. Under Aleksandr IX, all you got was The Tsar's Own Truth, all two channels of it, Education and Enlightenment: propaganda with a bit of news, and ballet, classical concerts and telenovelas, respectively. 
+Ekaterina VII succeeded Aleksandr IX, who named her heir before his death. The state is a feudal bureaucracy whose officials answer to the sovereign. The **Table of Ranks** applies from the villages to the palace and regulates privileges ranging from apartment size and uniform decorations to access to cybernetic and cosmetic enhancements. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
 
-If you try to hack Rus'Net, you'll discover that the Novy Kreml really is a world-class digital fortress - moments before the Okhrana shows up to politiely knock on your door - backed by troopers in Metalgear. 
-
-### Tourist Industry
-
-There is, however, a solid domestic tourist-support industry, as it's the single largest source of hard currency, even ahead of Techtronika hunting weapons. Free roaming is not permitted: all tourism must be booked with an hour-by-hour agenda and a local "guide." Guides range from obviously hostile secret police to eager and enthusiastic young people - who are also hostile secret police. Tipping is expected. 
-
-Nowadays, there are weekly commercial flights to the Landfall cities, and some minor commerce back and forth, but the Crown-In-Exile has largely been successful in keeping the megacorps out, in part by keeping its people too poor to buy consumer crap.
+The [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile) encompasses the royal family and state administration. In the Landfall cities it is also known for its memes and Imperial Balls, which give the **Okhrana**, the Imperial secret police, cover for networking and recruitment.
 
 ### What's With All The Tentacles?
 
-Fifteen years ago then-Tsar Boris IV converted from the Galactic Orthodox faith that had been the state religion since Landing, to the [Church of the Outer Gods](https://github.com/kaseido/NeoTokyo/wiki/The-Church-of-the-Outer-Gods), after a sequence of strange events involving the Church and a onetime popstar, [Starscream](https://github.com/kaseido/NeoTokyo/wiki/Starscream), formerly Starlight Fairy of [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura). Boris died under circumstances which led to his canonization within the church, shortly after its establishment as the state religion. 
+Galactic Orthodoxy was the state religion from the founding of Rus’ until Boris IV converted to the [Church of the Outer Gods](https://github.com/kaseido/NeoTokyo/wiki/The-Church-of-the-Outer-Gods). His conversion followed a series of events involving the Church and the former pop star [Starscream](https://github.com/kaseido/NeoTokyo/wiki/Starscream), once Starlight Fairy of [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura). The Church canonized Boris after his death. Under its rule, inquiries about the Old Believers could carry a death sentence, even for foreigners.
 
-Under the Church of the Outer Gods, inquiring about the Old Believers could carry a death sentence, even for foreigners. During the succession crisis, Filaret was installed as Grand Patriarch and blessed the new Tsarina in the name of the restored Galactic Orthodox Church. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar) 
- 
+During the succession crisis, Filaret became Grand Patriarch and blessed the new Tsarina in the name of the restored Galactic Orthodox Church. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
+
+## For Tourists
+
+### Tourist Industry
+
+Weekly commercial flights connect Rus’ to the Landfall cities, with limited trade between them. Tourism is the realm’s largest source of hard currency, ahead of Techtronika’s hunting weapons. Visitors book an hour-by-hour itinerary and a local guide. Guides range from openly hostile secret police to eager young people who are also secret police. Tipping is expected.
+
+### Why Is Everybody Wrinkly?
+
+Visitors from Landfall often notice how visibly people age here and how few have conspicuous cyberware. The Table of Ranks controls access to enhancements, and the Imperial family is expected to embody the same rugged ideal of appearance.
+
+### Rus'Net
+
+Global data feeds are heavily jammed. Under Aleksandr IX, the Tsar’s Own Truth offered two channels, Education and Enlightenment, carrying official news, ballet, classical concerts, and telenovelas. The Novy Kreml runs a heavily defended network of its own.
+
 ### They Are Always Watching
 
-Most people in the Landfall territories only know of Imperial Rus' through the Crown-In-Exile memes and parties, and would certainly never consider that all that silliness is ops by the remarkably effective secret police, the Okhrana. They're not on par with the best megacorp digital security, but they more than make up for it in old-school methods. That little old lady sweeping the street? Implanted agent, filing reports on everyone passing by. Also packing. 
-
-Assume everything you say is being overheard and reported, unless you take extraordinary precautions. Some open zones do exist, specifically so foreign corpos can do limited private business. You'll have to guess where they are, though: the Okhrana is not here to maximize hard currency transactions. 
-
-
-
-## [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile)  
+The Okhrana’s reputation rests on informants and surveillance. The little old lady sweeping the street may, in fact, be filing reports. Some areas permit foreign companies to conduct limited private business, and visitors should expect close oversight elsewhere.
 
 ## Places
-### [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
 
-### [Baikonur Industrial Zone](https://github.com/kaseido/NeoTokyo/wiki/Baikonur-Industrial-Zone)
-### Krasny Bor Forest
-### Lake Imadra
+- [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov), the capital on the Romanov River.
+- **Novy Sibir**, a settlement in the northern lake country east of Port Romanov.
+- [Baikonur Industrial Zone](https://github.com/kaseido/NeoTokyo/wiki/Baikonur-Industrial-Zone), the research and industrial district south of Port Romanov.
+- **Krasny Bor Forest** and **Lake Imadra**, landmarks in Imperial Rus’.
