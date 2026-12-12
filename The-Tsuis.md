@@ -1,0 +1,13 @@
+**Da and Hua Tsui** are information brokers and co-CEOs of Avant Specialized Services, a former BADI unit now owned by [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions). Da worked in strategic planning and Hua in events management. Hua describes Da as the more reserved of the two.
+
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/the%20tsuis%20revised.jpg" alt="Da and Hua Tsui" width="320">
+
+## 2365 · The Rackhams and BADI
+
+The earlier records associate **Da** with Taliesin Rackham, a real-estate securities manager at Odaiba Securities, and Ishikawa Katsu, a strategic planning executive at [Bai–St. Pierre Pharmaceuticals](https://github.com/kaseido/NeoTokyo/wiki/St-Pierre-Pharmaceuticals). They associate **Hua** with Viridia Rackham, who managed Old Dome development at Odaiba, and Ishikawa Noriko, Antoine le Tellier St. Pierre’s personal assistant. Paragon traced Viridia’s biometrics back to Mikayla Lomax, an Old Dome orphan. [Daz Lomax](https://github.com/kaseido/NeoTokyo/wiki/Daz-Lomax) was involved in the Rackhams’ real-estate scheme, which cost them their Odaiba positions. The precise relationship between Da and Hua remained a mystery to the crew. [The Highly Leveraged Job, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Episode-5:-The-Highly-Leveraged-Job,-Part-1) · [Part 2](https://github.com/kaseido/NeoTokyo/wiki/Episode-Five:-The-Highly-Leveraged-Job,-Part-2)
+
+By the Six Little Romulans job, both were working for BADI. At Tsukayama’s gallery, Da offered Starscream information in exchange for keeping the encounter from their former employers. Starscream secured a truce for the evening. [The Six Little Romulans Job, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Episode-23:The-Pint-Size-Job--The-Six-Little-Romulans-Job,-Part-Two)
+
+## 2380 · Avant under Tiffany Nguyen
+
+After [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen) acquired Avant from BADI’s wreckage, Hua sold [Lane Bly](https://github.com/kaseido/NeoTokyo/wiki/Lane-Bly) a warning on condition she keep the source confidential. Avant still answered to [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov), who had arranged the sale to put his people inside Tiffany’s company. Lane got the warning to Tiffany through [Eloise Zemke](https://github.com/kaseido/NeoTokyo/wiki/Eloise-Zemke). The Tsuis now run Avant together and represented Tiffany’s interests at the wedding security meeting in Finlandia. [That’s Why They Called It BADI](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-That%E2%80%99s-Why-They-Called-It-BADI) · [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#wedding-security-in-finlandia)
