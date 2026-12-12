@@ -6,6 +6,8 @@ CEO Andrea Moreau: Stressed, sleep-deprived, generally annoyed with the world. Y
 
 Leaned on by Bai Jie to frame Paragon and Carbide for the contract-terminations of the pair of maids who arrived at Harb Bai's house just after their robbery.
 
+See [Miyu-7 and YuYu](https://github.com/kaseido/NeoTokyo/wiki/Miyu%E2%80%907-and-YuYu) for the two staff assigned to the Drift House.
+
 ## The Drift household's inquiry
 
 The inquiry begins when YuYu tells Lane why Miyu-7 is working extra shifts. [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall) covers Lane's first inquiries. [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#lane-and-tardis-at-the-dragonfly-alice) follows her conversation with Tardis Oh.
