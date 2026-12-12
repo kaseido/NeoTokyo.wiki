@@ -4,6 +4,8 @@ Dismembered quickly in the aftermath of the dissolution of the Continuing Commit
 
 Formerly the leading military power on NeoTokyo, and eyebrows-deep in conspiracies, including both the orbital bombardment of Odaiba Island and the deal with Starfleet Security to assist in suppressing the General Strike of 2375. 
 
+On [New Year’s Day 304](https://github.com/kaseido/NeoTokyo/wiki/History#new-years-day-304), Chance Aspect released evidence obtained by [Deadman](https://github.com/kaseido/NeoTokyo/wiki/Deadman) from the Federation servers on Odaiba. It showed that BADI engineered the Peace Day massacre under Starfleet cover. Ferengi guards escorted BADI’s chairman and Admiral Amasov out of the accession broadcast. [Financial Aspects](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-seven--financial-aspects)
+
 After the other major corps picked off the best bits, the carcass reorganized into several much less powerful corps:
 
 ## Molon Labe
