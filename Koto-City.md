@@ -20,7 +20,7 @@ The Breen Line is a major corridor of commercial redevelopment dating from the p
 
 The result is a distinctive combination of monumental modern development and inherited urban infrastructure. Roads and pedestrian routes can pass through buildings whose construction substantially postdates them, while older public spaces remain accessible within commercial properties.
 
-Glass Corner is one of the recognizable locations along the Breen Line.
+Glass Corner is one of the recognizable locations along the Breen Line. [Ishikawa University](https://github.com/kaseido/NeoTokyo/wiki/Universities#ishikawa-university) has its main campus here and teaches most of its cybersecurity courses there.
 
 ### Addresses
 
@@ -62,13 +62,13 @@ Little Tangshan is a neighborhood with strong local loyalties and established Tr
 
 Gotham is distinguished by its late-23rd-century Gothic Deco Revival architecture. Its venerable businesses and academic institutions coexist with vampire clubs, themed gangs, and vigilante activity.
 
-Ishikawa University maintains facilities in Gotham, including its criminology department. The district's name is an obscure historical cultural reference, although most residents associate it with the neighborhood's architecture and subcultures.
+[Ishikawa University](https://github.com/kaseido/NeoTokyo/wiki/Universities#ishikawa-university) maintains facilities in Gotham, including its criminology department. The district's name is an obscure historical cultural reference, although most residents associate it with the neighborhood's architecture and subcultures.
 
 ## Finlandia
 
 Finlandia is an offshore neighborhood accommodating aquatic and terrestrial residents. Its infrastructure integrates submerged and dry spaces, with circulation and access designed for different species.
 
-Ishikawa University's amphibious satellite campus is located here. Its faculty includes an uplifted dolphin who teaches cybersecurity.
+[Ishikawa University](https://github.com/kaseido/NeoTokyo/wiki/Universities#ishikawa-university)’s amphibious satellite campus is located here. Its faculty includes an uplifted dolphin who teaches cybersecurity.
 
 ### Novikov Integrated Solutions
 
