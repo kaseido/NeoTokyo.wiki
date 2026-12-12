@@ -1,81 +1,51 @@
-# General Background
+## NeoTokyo at a glance
 
-## Calendar
+The first settlers landed in **2077** and lived under domes. By **2380**, their settlements had grown into dense cities around Landfall Bay, ports along the Western Sea, and a northern realm of villages, farms, and estates. Much of the continental interior remains beyond the reach of terraforming.
 
-Twelve months of 30 days, divided into five weeks of six days. Since the first generations lived under domes, and thus weren't influenced by agricultural seasons, they didn't care if their calendar didn't sync with the solar year. 
+[![Continental atlas of NeoTokyo. Landfall Bay opens south. Haiphong and the Drift are on the western coast south of Shenzhou. Imperial Rus’ spans the north, the Cupcake stands in the Outback, and wetlands drain into the Eastern Ocean.](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/NeoTokyo-Continental-Atlas.png)](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/NeoTokyo-Continental-Atlas.png)
 
-Days of the week are Fire (ka-youbi), Water (sui-youbi), Wood (moku-youbi), Earth (do-youbi), Money (kin-youbi), Sun (nichi-youbi). Weeks are numbered. So, the second week ends on 2 Sun, the following day being 3 Fire. 
+*Continental atlas, c. 2380–2381. Select the map to open it at full size.*
 
-The calendar begins with the date of planetfall: 1 Rand, 1 Fire: June 20, 2077CE, 14 years after [Zephram Cochrane](https://memory-alpha.fandom.com/wiki/Zefram_Cochrane)'s [first warp flight](https://memory-alpha.fandom.com/wiki/First_Contact_Day). 
+[Landfall Bay](#landfall-bay) · [Haiphong and the Drift](#haiphong-and-the-drift) · [Shenzhou and Kutuzov Bay](#shenzhou-and-kutuzov-bay) · [Imperial Rus’](#imperial-rus) · [The Outback and the eastern wetlands](#the-outback-and-the-eastern-wetlands) · [Government in 2380](#government-in-2380)
 
-The months are: Rand, Bezos, Minsky, Ghengis, Moskva, Thatcher, Kirin, Von Braun, Tereshkova, Gye-Lyong, Yamato, and Musk, in order. 
-There was a general consensus to name the months after the ships in the first settler fleet, and the rest of the slots were left to a contest. Netwatch has long been quietly supporting a movement to get Minsky renamed Cochrane.  
+## Landfall Bay
 
-The first campaign began on 289 Rand 3 Water, Stardate 43476.4 - June 23, 2366. "Raptor's Crinolines" ended on 304 Rand 1 Fire, New Year's Day. 
+Landfall Bay opens south. On its **western shore**, [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City) grew around [Old Dome](https://github.com/kaseido/NeoTokyo/wiki/Old-Dome), the original settlement. Koto is now the largest metropolis, the center of corporate finance, and the seat of the provisional planetary government. Its waterfront extends into and under the bay.
 
-## [History & Governance](https://github.com/kaseido/NeoTokyo/wiki/History)
+Across the bay on the **eastern shore** are the inhabited ruins of [Shimizu’s Mega-City Pyramid](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-Mega-City-Pyramid), known as the Wreck. [The Sprawl](https://github.com/kaseido/NeoTokyo/wiki/The-Sprawl) grew inland from the ruins after the war. The Floating City extends into the bay from the Sprawl side.
 
-## Planetary System
+[Odaiba Island](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Island) lies inside the bay, close to Koto. The old Metro linked it to Old Dome and Shimizu. While Odaiba was a Federation enclave, using the station meant going through a border checkpoint. The station closed after the island passed to Ferengi administration in 2380.
 
-The system cataloged as 4057 Wei Xiu contains four planets, only one Class M, and an asteroid belt. 
+## Haiphong and the Drift
 
-The primary is an F2 V yellow-white main sequence star with a mass 1.36 that of Sol and a luminosity 4.25 times that of Sol. 
+Follow the coast around the southwestern headland from Landfall Bay to [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong), the mainland port for [the Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology). The maglev from Old Dome takes about six hours to Haiphong. From the port, the Drift is a separate leg out onto the Western Sea. It is a floating city in open water and home to the crew.
 
-There are three rocky inner planets, the third with three small moons. 
+North of Haiphong, small harbors punctuate a long stretch of rough coastline before Shenzhou.
 
-NeoTokyo is 4057 Wei Xiu IV, orbiting at 1.92 AU. Its year is 1.9 times that of Earth (in part why the NeoTokyo calendar doesn't sync with the planetary year). It has two oceans covering 24% of the planetary surface. 13% of the surface is under perpetual ice caps. Gravity is slightly higher than Earth's. Average insolation is much higher than Earth's: filtering sunglasses or artificial eyes are strongly recommended for those spending significant time outdoors, another reason why the first settlers lived in arcologies. 
+## Shenzhou and Kutuzov Bay
 
-## Economy
+[Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou) is a northern port with its own municipal government and police. Maritime trade links it to the Landfall cities. The lack of an overland route to Landfall has helped it retain considerable autonomy from the southern corporations.
 
-**Prices** are expressed in NeoBucks, which technically are a weighted basket of the twenty most widely used cryptocurrencies. You might be paid in any damn thing: you’ll want to check to ensure the brightly colored shells or soybean futures contracts or vials of designer drugs have a generally recognized (and favorable!) price in NeoBucks. 
+Shenzhou has its own harbor on the seaward side of **Kutuzov Bay**. On the inland side, the **Romanov River** opens a separate approach to [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov), upstream and northeast of Shenzhou. The two ports share a bay, and the river leads into territory governed by the Crown.
 
-**NeoBucks** are convertible into latinum for offplanet trade, but the exchange rate isn’t great: NeoBucks aren’t Monopoly money, but they’re derived from planetary economic activity, which means in practice that they’re worth whatever the NeoTokyo Branch of the Bank of Ferenginar feels like buying them for today (and what do they do with the NeoBucks they buy, you ask? Nobody really knows how much of the planetary economy is actually controlled by Ferengi interests). 
+## Imperial Rus’
 
-## Galactic Politics
+[Imperial Rus’](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus%27) is the northern realm of Tsarina Ekaterina VII, with its capital at Port Romanov. Early settlers broke away from coastal corporate authority and developed a dispersed pattern of settlement. Villages, farms, and estates follow river valleys, lake shores, and roads. Large areas between those corridors remain lightly settled.
 
-If NeoTokyo had a constitution, it would read in full: None Of That Crap Is Any Business of Ours. 
-The corps made good money supplying weapons to Earth Starfleet during the Earth-Romulan and Kzinti Wars, and missed the Klingon War completely as several corps had good trading relations with prominent Klingon Great Houses, and it was over before the Federation could do much military-procurement outsourcing. 
+Novy Sibir lies farther east in the northern lake country. South of Port Romanov, the [Baikonur Industrial Zone](https://github.com/kaseido/NeoTokyo/wiki/Baikonur-Industrial-Zone) hosts corporate research and heavy fabrication within Imperial territory.
 
-Active trade with the Orion Syndicate has often drawn Starfleet patrols and their swaggering, tin-plated captains – but that’s a cost of doing business. Same with the Ferengi, but there great power politics has generally worked to minimize interference with legitimate business. 
+## The Outback and the eastern wetlands
 
-## Travel and Trade
+[The Outback](https://github.com/kaseido/NeoTokyo/wiki/The-Outback) covers much of the interior. Terraforming took unevenly, leaving native ecosystems alongside cold steppe, badlands, and salt basins. A few research stations and isolated communities persist far from the main settlement corridors. Conditions and services can change sharply from one valley to the next.
 
-Offworld travel is rare, and generally undertaken by senior corp execs to other nonaligned worlds for business and/or pleasure. Many Federation core worlds prohibit entry by anyone with biological or technological augmentation – and many Federation citizens are loudly-to-violently prejudiced against them. 
+The **Cupcake** is the colossal overhanging mesa at the center of the map. Its summit has its own climate and native ecology, including high-altitude lakes and wetlands. Permanent human occupation there is largely limited to research facilities. Farther east, lakes, rivers, and extensive native wetlands drain into the Eastern Ocean.
 
-Digital export – of music, holonovelas, entertainment of all sorts – is commonplace, and a major source of independent, non-corporate wealth. Offworld luxuries can be obtained for a price. 
+## Government in 2380
 
-**Transporter** travel is limited to private corp networks: senior exec residential enclaves, factories, corp-owned medical centers and retreats. Use of another corp’s transporters is effectively impossible: theoretically you could bribe security and the transporter operators at both ends, but the risk of an “accident” generally outweighs any benefits. 
+NeoTokyo joined the **Ferengi Alliance** as a full planetary member in 2380. Chance Aspect became planetary COO, dissolved the Continuing Committee, restored the Declaration of Rights, and announced legislative elections. The provisional planetary government is based in Koto. For travel and business, local authority still matters. Odaiba is under Ferengi administration, Shenzhou has its own municipal institutions, and Imperial Rus’ has its own sovereign and administration.
 
-There’s a decaying maglev train network covering much of the planet: it’s run as a do-gooder non-profit, which generates about as much capital for maintenance as you’d expect. It’s entirely safe, just sadly a century or more past its prime. 
+[History & Governance](https://github.com/kaseido/NeoTokyo/wiki/History) · [Places](https://github.com/kaseido/NeoTokyo/wiki/Places) · [Factions and organizations](https://github.com/kaseido/NeoTokyo/wiki/Factions-and-organizations)
 
-## Tech
+## Earlier setting notes
 
-**Replicator** tech is available. This will have some effect on prices: open-source designs for food, clothing, and simple objects can be obtained more cheaply than in the manual, but otherwise prices still apply, as you’re mostly paying for the IP, more than manufacturing and shipping, anyway.
-
-Netwatch kills-on-detection any AI beginning to bootstrap itself to Singularity: they may be trans humanists, but they’ll prevent post human emergence – legend has it, even with a planetary self-destruct of last resort.
-
-Generally, NeoTokyo tech forked from Federation tech at the invention of warp drive, following an arc much more like that of prewar Humanity.
-
-## [Aliens](https://github.com/kaseido/NeoTokyo/wiki/Aliens)
-
-## Food
-
-### Agriculture
-
-Native plants aren't directly edible by terrestial life. However, they can be farmed and processed, which is the basis for kibble. Chickens and pigs can be fed kibble, so they're readily available as well.
-
-Terrestrial plants can be grown in hydroponic facilities, which don't scale to planetary populations. So fruit and veg is for the quite wealthy, particularly those in arcologies, where the facilities are already in place. 
-
-Ruminants are way out: there's no way to grow terrestrial grain crops at scale. 
-
-Continental Brands controls nearly all of the farms. 
-
-There are a lot of off-the-grid Dirty Hippie farms. If they get too big, Continental either burns them out or takes them over. They turn a blind eye to experimental terraforming and crop hybridization: they're happy to buy up anything useful that comes from black market/off the grid R&D, and recognize that that work is paid for by an income stream of black market truck farms. 
-
-### Replicators
-
-The high volume money is in replicator feedstock, a market Continental Brands owns pretty much all of. 
-
-The next step up is replicated flour: low-complexity, high-volume, sold to consumers, but largely to restaurants and bakeries. Easy stuff. 
-
-The high-NB money, however, is in licensing replicator-pattern IP. It's capital- and skill-intensive, and not Continental's thing, historically. The market is a mix of small R&D firms, and some Lifetech Consolidated subsidiaries. One hit pattern can make a startup firm's fortune. So far no firm has hit enough winners to enable them to consolidate the market, and Lifetech hasn't consistently bet on winners. There are still indie fortunes to be made here, by chefs, programmers, and marketers alike. 
+The [previous edition of the guide](https://github.com/kaseido/NeoTokyo/wiki/General-Background/c76c3d547a5f8b983c560583b7a8976503b48401) collects the calendar, planetary system, economy, travel, technology, and food notes.
