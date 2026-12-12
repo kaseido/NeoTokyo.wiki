@@ -3,6 +3,7 @@
 - [Imperial Rus’](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus%27) — the state, its government, and its capital, [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov).
 - [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile) — the royal family, headed by [Tsarina Ekaterina VII](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova).
 - [Okhrana](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov#the-okhrana) — Imperial Rus’ secret police.
+- [Novikov Integrated Solutions](https://github.com/kaseido/NeoTokyo/wiki/Novikov-Integrated-Solutions) — the Finlandia security firm working with the crew on the wedding.
 - [Netwatch](https://github.com/kaseido/NeoTokyo/wiki/Netwatch) — the Federation-backed watchdog expelled in 2380 and the facilities it left behind.
 - [History and governance](https://github.com/kaseido/NeoTokyo/wiki/History) — planetary government and the political changes that shaped it.
 
@@ -21,7 +22,6 @@
 ### Companies in current stories
 
 - [NongHyup Financial Group](https://github.com/kaseido/NeoTokyo/wiki/NongHyup-Financial-Group) — Chairman Park’s bank and the family at the center of the Sea Orchid case.
-- [Novikov Integrated Solutions](https://github.com/kaseido/NeoTokyo/wiki/Koto-City#novikov-integrated-solutions) — the wedding security firm. Its client relations VP offered Rina an internship.
 - [Tower Global Communications](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#tower-calls-in-the-debt) — the telecom that pursued Rina after the Silverwake visit. See [Tamsyn’s findings](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#tamsyns-findings) for the judgment.
 - [Micronics Integrated Shipping Solutions](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#micronics-approaches-ryder) — the Shenzhou firm that approached Ryder in the Conti inquiry.
 
