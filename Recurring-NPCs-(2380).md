@@ -29,7 +29,7 @@ Find people by the group the crew knows them through. For background on those gr
 
 ## Koto City contacts and rollerball
 
-- **[Novikov Integrated Solutions](https://github.com/kaseido/NeoTokyo/wiki/Koto-City#novikov-integrated-solutions)** · Ceridwen Melchor, Leonid Klymenko, and Liam Kehoe. The crew knows NIS through Silverwake and the wedding. Ceridwen offered Rina an internship.
+- **[Novikov Integrated Solutions](https://github.com/kaseido/NeoTokyo/wiki/Novikov-Integrated-Solutions)** · Ceridwen Melchor, Leonid Klymenko, and Liam Kehoe. The crew knows NIS through Silverwake and the wedding. Ceridwen offered Rina an internship.
 - **[Dome Demons](https://github.com/kaseido/NeoTokyo/wiki/Rollerball#dome-demons)** · Kolya Markov manages the team, Dr. Zina Butina is his psychiatrist, and Polina Melnik is the Demons’ star player.
 
 ## DeepLab and the Wreck
