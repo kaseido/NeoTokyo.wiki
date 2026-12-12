@@ -30,7 +30,7 @@ Find people by the group the crew knows them through. For background on those gr
 
 ## Imperial Rus’
 
-- **[Yekaterina Volkova (Kat)](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova)** · Imperial daughter the team helped escape an arranged marriage. Later approached Rina about an alliance with the Clowder.
+- **[Yekaterina Volkova (Kat)](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova)** · Tsarina of Imperial Rus’, reigning as Ekaterina VII. The crew helped her escape an arranged marriage and later backed her return to Port Romanov. She approached Rina about an alliance with the Clowder.
 - **[Kira Kirilovna](https://github.com/kaseido/NeoTokyo/wiki/Kira-Kirilovna)** · Kat's companion and former lady-in-waiting. Asked the team to help Kat escape and began training with Jiefan.
 - **[Crimson Frost](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)** · Okhrana contact for the crew's work in Imperial Rus’. Also offered to help Rina gather cats for a Port Romanov colony.
 
