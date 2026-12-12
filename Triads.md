@@ -10,7 +10,7 @@ The very black ops branch of the Triads: their cover is an insurance and securit
 
 ## [Wo Shing Wo](https://en.wikipedia.org/wiki/Wo_Shing_Wo)
 
-The Wo Shing Wo controls the Little Tangshan neighborhood in [Koto City](https://github.com/kaseido/4thInterstellar/wiki/Koto-City).
+The Wo Shing Wo controls the Little Tangshan neighborhood in [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City).
 
 ### The Dragon Head 
 
