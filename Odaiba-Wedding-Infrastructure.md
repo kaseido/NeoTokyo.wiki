@@ -1,3 +1,9 @@
+## Wedding resources
+
+- [Save Us a Toast](https://bly-line-save-us-a-toast.loneswan5.chatgpt.site/) — Lane and Madison’s wedding website.
+- [Tovrin’s wedding portfolio (PDF)](https://github.com/kaseido/NeoTokyo/blob/main/Common_Ground_Portfolio_FINAL.pdf) — The Common Ground Events portfolio, with venue options and a preliminary celebration brief.
+- [Tamsyn’s financial prospectus (PDF)](https://github.com/kaseido/NeoTokyo/blob/main/Tamsyn_Bancroft_Wedding_Finance_Memorandum.pdf) — Confidential in-world memorandum for Lane and Madison on the budget, financing, and reception rights.
+
 ## Wedding planning in play
 
 - [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers)
