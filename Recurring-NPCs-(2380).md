@@ -20,6 +20,8 @@ Find people by the group the crew knows them through. For background on those gr
 
 - **[Alice Digitalice](https://github.com/kaseido/NeoTokyo/wiki/Alice-Digitalice)** · Emergent AI based at the former Netwatch headquarters on Odaiba. Helped the crew make contact with the Others.
 
+- **[Saejin Tars](https://github.com/kaseido/NeoTokyo/wiki/Saejin-Tars)** · Federation temporal investigator who helped resolve the Sea Orchid affair.
+
 ## Nguyen Acquisitions, TreeHouse, and former BADI
 
 - **[Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)** · Corporate patron and Dome Demons owner. She hired Ryder and backed the crew's work against Zhukov.
@@ -31,8 +33,8 @@ Find people by the group the crew knows them through. For background on those gr
 
 ## Koto City contacts and rollerball
 
-- **[Novikov Integrated Solutions](https://github.com/kaseido/NeoTokyo/wiki/Novikov-Integrated-Solutions)** · Ceridwen Melchor, Leonid Klymenko, and Liam Kehoe. The crew knows NIS through Silverwake and the wedding. Ceridwen offered Rina an internship.
-- **[Dome Demons](https://github.com/kaseido/NeoTokyo/wiki/Rollerball#dome-demons)** · Kolya Markov manages the team, Dr. Zina Butina is his psychiatrist, and Polina Melnik is the Demons’ star player.
+- **[Novikov Integrated Solutions](https://github.com/kaseido/NeoTokyo/wiki/Novikov-Integrated-Solutions)** · [Ceridwen Melchor](https://github.com/kaseido/NeoTokyo/wiki/Ceridwen-Melchor), Leonid Klymenko, and Liam Kehoe. The crew knows NIS through Silverwake and the wedding. Ceridwen offered Rina an internship.
+- **[Dome Demons](https://github.com/kaseido/NeoTokyo/wiki/Rollerball#dome-demons)** · [Kolya Markov](https://github.com/kaseido/NeoTokyo/wiki/Kolya-Markov) manages the team, Dr. Zina Butina is his psychiatrist, and [Polina Melnik](https://github.com/kaseido/NeoTokyo/wiki/Polina-Melnik) is the Demons’ star player.
 
 ## DeepLab and the Wreck
 
@@ -50,7 +52,7 @@ Find people by the group the crew knows them through. For background on those gr
 ## Triads and Shenzhou
 
 - **[Zhua Tsi-Na, the Dragon Head](https://github.com/kaseido/NeoTokyo/wiki/Triads#the-dragon-head)** · Leads the Wo Shing Wo in Little Tangshan. Tardis suggested that Lane speak with her directly at the wedding reception.
-- **[Tardis Oh](https://github.com/kaseido/NeoTokyo/wiki/Triads#the-white-paper-fan-administrator)** · Wo Shing Wo administrator and Lane's contact at the Dragonfly Alice. Advised her on approaching the Dragon Head about Sekushīna Meido!
+- **[Tardis Oh](https://github.com/kaseido/NeoTokyo/wiki/Tardis-Oh)** · Wo Shing Wo administrator and Lane's contact at the Dragonfly Alice. Advised her on approaching the Dragon Head about Sekushīna Meido!
 - **[Shui Cheng](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou#politics)** · Leads the Shenzhou Metropolitan Police anti-corruption task force. Detained the crew, then asked for help against the Xiao Ma.
 - **[Vanguard Qiang](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou#the-triad) and [Qing Long](https://github.com/kaseido/NeoTokyo/wiki/Session-15:-Sub-Rosa)** · Xiao Ma representatives who turned up uninvited in the crew's Shenzhou hotel suite with a bottle of brandy.
 
