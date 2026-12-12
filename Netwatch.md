@@ -1,4 +1,4 @@
-**Netwatch** was the Federation-backed organization charged with suppressing emergent machine intelligence and other technologies it considered capable of running out of control. Planetary COO [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect) expelled it from NeoTokyo by her first edict, on New Year’s Day 304. Its former headquarters on [Odaiba](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Island) still matters to the current campaign.
+**Netwatch** was the Federation-backed organization charged with suppressing emergent machine intelligence and other technologies it considered capable of running out of control. Its agents were ordered deported on [New Year’s Day 304](https://github.com/kaseido/NeoTokyo/wiki/History#new-years-day-304) as part of NeoTokyo’s accession to the Ferengi Alliance. Its former headquarters on [Odaiba](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Island) remained important after the expulsion. [Financial Aspects](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-seven--financial-aspects)
 
 ## 2380 · After the expulsion
 
