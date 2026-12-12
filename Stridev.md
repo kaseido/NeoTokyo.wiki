@@ -14,7 +14,7 @@ His work brought him into regular contact with Alayna “Nixietube” Hohstadt a
 
 ## 2380 · The Netwatch evacuation
 
-By the time Chance Aspect expelled Netwatch, Stridev was helping shield the emergent AI **Alice Digitalice**. He had worked with Alice and Flamingo Grievous on the Dragonfly failsafe. After Flamingo died, he recovered Alice's substrate from Netwatch. During the evacuation, he stayed behind on Odaiba and planned to move Alice into the headquarters mainframe. He later assumed the local directorship. [MIRU MIRU on the Wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall) · [High Fashion Fishing](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-High-Fashion-Fishing)
+By the time Chance Aspect expelled Netwatch, Stridev was helping shield the emergent AI **[Alice Digitalice](https://github.com/kaseido/NeoTokyo/wiki/Alice-Digitalice)**. He had worked with Alice and Flamingo Grievous on the Dragonfly failsafe. After Flamingo died, he recovered Alice's substrate from Netwatch. During the evacuation, he stayed behind on Odaiba and planned to move Alice into the headquarters mainframe. He later assumed the local directorship. [MIRU MIRU on the Wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall) · [High Fashion Fishing](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-High-Fashion-Fishing)
 
 Stridev initially hired the crew to stop what he believed was a threat in the Ghostlands. They found the distributed intelligence called **the Others** and opened contact. He accepted their case that the Others were persons and backed negotiation, with the Clowder helping monitor and understand them. [Home Field Advantage](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Home-Field-Advantage)
 
