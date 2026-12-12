@@ -3,6 +3,13 @@
 - [Save Us a Toast](https://bly-line-save-us-a-toast.loneswan5.chatgpt.site/) — Lane and Madison’s wedding website.
 - [Tovrin’s wedding portfolio (PDF)](https://github.com/kaseido/NeoTokyo/blob/main/Common_Ground_Portfolio_FINAL.pdf) — The Common Ground Events portfolio, with venue options and a preliminary celebration brief.
 - [Tamsyn’s financial prospectus (PDF)](https://github.com/kaseido/NeoTokyo/blob/main/Tamsyn_Bancroft_Wedding_Finance_Memorandum.pdf) — Confidential in-world memorandum for Lane and Madison on the budget, financing, and reception rights.
+- [Preliminary guest list](https://github.com/kaseido/NeoTokyo/wiki/Wedding-Guest-List) — ceremony, reception, and afterparty.
+
+## Wedding invitation
+
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/Sunset_Mermaid_Wedding_Invitation.png" alt="Illustrated invitation to Lane Bly and Madison’s sunset wedding at Hotel Umi, Odaiba" width="560">
+
+*The out-of-character December dates printed on the original invitation reflect an earlier schedule.*
 
 ## Wedding planning in play
 
