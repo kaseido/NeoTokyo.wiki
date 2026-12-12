@@ -2,7 +2,7 @@
 
 Overall the best university on NeoTokyo, though Ishikawa University begs to differ, ocasionally with artillery. 
 
-Located in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/4thInternational/wiki/Shimizu-Mega-City-Pyramid)
+Located in the [Shimizu Mega-City Pyramid](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-Mega-City-Pyramid)
 
 ## The Yang Shi-Ja School For Cultural Design
 
@@ -12,7 +12,7 @@ Song Ah-Kai Professor of Personal Design Fan Feng-Rong
 
 ## The Land School/Cybernetic Culture Research Unit
 
-Ground zero of [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). Chance held her nose and got a Masters in Accelerationist Studies from them. [Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi)) is currently in the Masters program in Synthetic Computing ("we can't say AI, but AI"). 
+Ground zero of [Accelerationists](https://github.com/kaseido/NeoTokyo/wiki/Accelerationists). Chance held her nose and got a Masters in Accelerationist Studies from them. [Friction](https://github.com/kaseido/NeoTokyo/wiki/Friction-(Matsui-Nishi)) is currently in the Masters program in Synthetic Computing ("we can't say AI, but AI"). 
 
 Students in the Cybertech Masters program are required to design, build, and install a cybersuite in a cat, and then monitor them in an urban environment for at least a week. 
 
@@ -20,14 +20,14 @@ The Unit has been running a cyberfeline techno-sociology program for at least a 
 
 ## Staff (as of 2365)
 
-### [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/4thInternational/wiki/Alayna-Hohstadt-(%22Nixietube%22))
-[Friction](https://github.com/kaseido/4thInternational/wiki/Friction-(Matsui-Nishi))'s advisor. 
+### [Alayna Hohstadt ("Nixietube")](https://github.com/kaseido/NeoTokyo/wiki/Alayna-Hohstadt-(%22Nixietube%22))
+[Friction](https://github.com/kaseido/NeoTokyo/wiki/Friction-(Matsui-Nishi))'s advisor. 
 
 ### Astrid Madigan ("Sister Chromatid")
 
 Biochemist specializing in synth/flesh neurochemical interfaces. NeuralNymph poached her from Singularity University in Koto City. Full-on Singularitarian, but not one of the preachy ones. A graduate of the Cybernetics Lab and veteran of the kittyborg capstone. Knows Friction from the clubs and Chance from arguing on net forums.
 
-### [Kylie Bentzen](https://github.com/kaseido/4thInterstellar/wiki/Kylie-Bentzen-(%22NeuralNymph%22)) ("NeuralNymph")
+### [Kylie Bentzen](https://github.com/kaseido/NeoTokyo/wiki/Nymphie) ("NeuralNymph")
 Grad student. Adorable. Newly promoted manager of the Cybertech Lab. 
 
 ### Camden Zemke (“Marmorealist”)
