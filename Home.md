@@ -15,7 +15,7 @@ CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek
 
 - [Places](https://github.com/kaseido/NeoTokyo/wiki/Places) — cities, neighborhoods, arcologies, and other locations.
 - [Factions and organizations](https://github.com/kaseido/NeoTokyo/wiki/Factions-and-organizations) — corporations, governments, Triads, universities, and the Clowder.
-- [Setting guide](https://github.com/kaseido/NeoTokyo/wiki/General-Background) — the calendar, planetary system, history, and culture.
+- [Setting guide](https://github.com/kaseido/NeoTokyo/wiki/General-Background) — the continental atlas, regions, travel connections, and who governs where.
 
 ## Multimedia
 
