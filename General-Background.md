@@ -58,7 +58,7 @@ Netwatch kills-on-detection any AI beginning to bootstrap itself to Singularity:
 
 Generally, NeoTokyo tech forked from Federation tech at the invention of warp drive, following an arc much more like that of prewar Humanity.
 
-## [Aliens](https://github.com/kaseido/4thInterstellar/wiki/Aliens)
+## [Aliens](https://github.com/kaseido/NeoTokyo/wiki/Aliens)
 
 ## Food
 
