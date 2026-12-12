@@ -6,6 +6,8 @@ Partnered with Starscream in ownership of the startup Rollerball team in Old Dom
 
 ## CEO [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)
 
+Executive assistant to Tiffany Nguyen · [Eloise Zemke](https://github.com/kaseido/NeoTokyo/wiki/Eloise-Zemke).
+
 ## Subsidiaries
 
 ### Avant Specialized Services
