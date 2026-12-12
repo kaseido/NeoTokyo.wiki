@@ -1,6 +1,6 @@
 Doctor Moopsie is a physician to the [Clowder](https://github.com/kaseido/NeoTokyo/wiki/Cats), [Rina’s](https://github.com/kaseido/NeoTokyo/wiki/Bombalurina) childhood doctor, and co-director of DeepLab R&D with [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie). She currently inhabits the synthetic body of her late wife, Flamingo Grievous.
 
-![Flamingo Grievous’s synthetic body, now inhabited by Doctor Moopsie](https://github.com/kaseido/NeoTokyo/blob/main/flamingo%20grievous.jpg)
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-doctor-moopsie.png" alt="Doctor Moopsie in Flamingo Grievous’s synthetic body" width="320">
 
 ## The Clowder’s doctor in the Wreck
 
