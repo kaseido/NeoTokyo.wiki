@@ -1,0 +1,11 @@
+**Tamsyn Bancroft** is the Drift household’s accountant and financial adviser. [Eloise Zemke](https://github.com/kaseido/NeoTokyo/wiki/Eloise-Zemke) put her in touch with [Lane Bly](https://github.com/kaseido/NeoTokyo/wiki/Lane-Bly). Tamsyn came to the crew’s going-away party to see whether she could handle them all at once. By Midnight Mayhem, she and Lane were mixing business appointments with some very pointed flirting. [Coming Out, Dropping In](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-Coming-Out,-Dropping-In) · [Midnight Mayhem](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Midnight-Mayhem) · [Silverwake](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake)
+
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-tamsyn-bancroft.png" alt="Tamsyn Bancroft" width="360">
+
+## The wedding prospectus
+
+Tamsyn told Lane the household could afford the wedding through conventional financing. She saw an opportunity in the reception, though. With Odaiba opening to mainland tourists, the guest list gave the couple a case for tourism sponsorship. Lane asked for a prospectus, and [Madison](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Madison) made it clear she wanted the ceremony to stay intimate. Tamsyn’s assignment became reception financing and promotion alongside Tovrin’s work as wedding planner. Lane and Madison later agreed over dinner with Tamsyn to proceed with the marketing plan. [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers) · [Silverwake](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake) · [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2)
+
+## Dax’s Luck and the Conti inquiry
+
+Tamsyn flagged an unexpected household deposit marked for [Ryder Flynn](https://github.com/kaseido/NeoTokyo/wiki/Ryder-Flynn). Lane asked her to trace it. Tamsyn’s inquiries turned up a separate judgment against Rina by Tower Global Communications and a record of seized assets. The record left the assets unnamed. The connection to Dax’s Luck was still open when she reported back. [Dax’s Luck and the Conti Investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#tamsyns-findings)
