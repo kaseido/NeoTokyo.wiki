@@ -10,7 +10,7 @@ Bombalurina is her family name for everyday use. Her adoptive parents chose **Ri
 
 ## Life on the Drift
 
-Rina looks after the [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home)'s network and security. When the team investigated the [Sea Orchid](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall), she found evidence in TreeHouse's data that the stolen orchid and the Park family's specimen were the same flower. She can also be counted on to bring Cat priorities to a meeting full of humans. She arranged for Florian Bathory to meet [Yori](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along) and acts as [Bystry](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#bystrys-appointment-at-the-drift-house)'s medical proxy.
+Rina looks after the [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home)'s network and security. When the team investigated the [Sea Orchid](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall), she found evidence in TreeHouse's data that the stolen orchid and the Park family's specimen were the same flower. She can also be counted on to bring Cat priorities to a meeting full of humans. She arranged for [Florian Bathory](https://github.com/kaseido/NeoTokyo/wiki/Florian-Bathory) to meet [Yori](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along) and acts as [Bystry](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#bystrys-appointment-at-the-drift-house)'s medical proxy.
 
 Rina met [Randa Maxess](https://github.com/kaseido/NeoTokyo/wiki/Randa-Maxess) at Midnight Mayhem. They became fast friends and worked together on the Tower Global Communications job.
 
