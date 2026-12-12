@@ -1,6 +1,6 @@
-# Institutions
+*Archived reference from the [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive). See [Factions and organizations](https://github.com/kaseido/NeoTokyo/wiki/Factions-and-organizations) for the working index.*
 
-## [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch)
+# Institutions
 
 ## [Religions and Temples](https://github.com/kaseido/4thInternational/wiki/Religions-and-Temples)
 
