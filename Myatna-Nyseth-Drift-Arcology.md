@@ -56,6 +56,12 @@ Corporate and high-end commercial real estate.
 
 Freight and delivery service operating throughout the Drift, including offshore destinations.
 
+## The crew’s neighborhood
+
+- **Mei “Miso” Alvarez and Viktor “Vik” Sato** · The crew’s favorite baristas at the Dead Drop, a café where the crew also meets contacts. Stridev named them as leverage during a mission briefing, and Lane later insisted he take them off his list. At the Sullen Squall, Chance asked Vik to brief the assembled guests. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here) · [Home Field Advantage](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Home-Field-Advantage) · [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall)
+- **Kai “Squid” Moreno** · Delivers food from the Venerable Southern Colonel and is an unabashed Bombalurina fan. He brought extra rolls on one visit and a freshly caught catfish on another. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here)
+- **Dr. Mstislav “Misty” Chen** · Moopsie vetted him for Rina’s jaw surgery. Lane also called him when Ryder tried to quit Hyperworms cold turkey. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here) · [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2)
+
 ## Shopping
 
 See [Shopping on the Drift](https://github.com/kaseido/NeoTokyo/wiki/Shopping-On-The-Drift)
