@@ -1,3 +1,5 @@
+*2365 campaign reference. See the [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive) for the cast, episodes, and setting.*
+
 # People (2365)
 
 ## Player Characters
