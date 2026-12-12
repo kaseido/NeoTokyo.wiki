@@ -1,31 +1,11 @@
-# Netwatch
+**Netwatch** was the Federation-backed organization charged with suppressing emergent machine intelligence and other technologies it considered capable of running out of control. Planetary COO [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect) expelled it from NeoTokyo by her first edict, on New Year’s Day 304. Its former headquarters on [Odaiba](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Island) still matters to the current campaign.
 
-Expelled from the planet by the first edict of the NeoTokyo COO, Chance Aspect, on New Years Day 304. 
+## 2380 · After the expulsion
 
-A key part of the Federation's willingness to tolerate NeoTokyo was the installation of Netwach, an "independent organization" charged with monitoring and preventing a technological singularity: emergent true AI, grey goo, paperclip maximizers, etc. 
+Stridev stayed behind during the evacuation and assumed the local directorship. The Odaiba mainframe became home to **Alice Digitalice**, the emergent AI Netwatch had tried to contain. The crew later took the device recovered in the Sea Orchid investigation to the former headquarters for analysis. When Chance challenged his continued presence, Stridev argued that the facility was Alice’s body under Ferengi law. He requested asylum and citizenship, and Rina offered Clowder sponsorship. The recaps record the request and the offer. [MIRU MIRU on the Wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall) · [High Fashion Fishing](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-High-Fashion-Fishing) · [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall)
 
-Some believe that Netwatch is actually a branch of Starfleet Intelligence, or the Vulcan security agency, the [V'Shar](https://memory-alpha.fandom.com/wiki/V%27Shar).
+The crew also found a legacy of Netwatch beneath the Ghostlands. Alice explained that the computing systems supporting a planetary failsafe had given rise to **the Others**, a distributed intelligence. The Others dismantled the device. The crew opened contact with them, and Stridev accepted that they were persons and backed negotiation with the Clowder’s help. He also acknowledged that some of Netwatch’s autonomous systems might still be active. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here) · [Home Field Advantage](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Home-Field-Advantage)
 
-They stop out emergent AI with _extreme_ prejudice. Constant low-key Net warfare with various flavors of [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists). They know who your favorite barista is, and *will* assassinate them if you start working with singularity-level code. 
+## 2365 · The earlier campaign
 
-Many agents live in the offworld compound of Odaiba, and transporter to secure work sites near universities and research centers. 
-
-The story of a planetary-scale self-destruct of last resort is probably just an urban legend. Right? 
-
-Just the same, it was notable that the bombardment of the Federation enclave on Odaiba Island *completely missed* known Netwatch offices...
-
-## Agents as of 2365
-
-### The Director
-
-Do NOT mention her brother. 
-
-### [Iolanthe Barrett](https://github.com/kaseido/4thInternational/wiki/Minor-NPCs#iolanthe-barrett)
-
-### [Thieu Linvaa](https://github.com/kaseido/4thInternational/wiki/Thieu-Linvaa)
-
-### [Stridev](https://github.com/kaseido/4thInternational/wiki/Stridev)
-
-### [Kareen Brianon](https://memory-alpha.fandom.com/wiki/Kareen_Brianon)
-
-Anti-android extremist and field agent, newly recruited as of 2366.
+Netwatch monitored cybernetics research at [Shimizu University](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-University), including the work on augmented cats and their developing network. The Fourth Interstellar crew dealt with the organization during the search for a missing analyst and again during the investigation of dangerous nanotechnology. Netwatch detained and questioned the crew, and its director admitted that Paragon’s contact had died under interrogation. Later, the cats agreed to share sensory data with a Netwatch researcher while keeping the location of their network hub private. [The Going Too Farr Job, Part 3](https://github.com/kaseido/NeoTokyo/wiki/Episode-Seven:-The-Going-Too-Farr-Job,-Part-3) · [Raptured](https://github.com/kaseido/NeoTokyo/wiki/Episode-Sixteen:-Raptured) · [The Heart of the World](https://github.com/kaseido/NeoTokyo/wiki/Episode-30:-The-Heart-of-the-World)
