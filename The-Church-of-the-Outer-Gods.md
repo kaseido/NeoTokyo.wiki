@@ -1,82 +1,21 @@
-# The Church of the Outer Gods
-## Structure
+The **Church of the Outer Gods** is a NeoTokyo religious movement with corporate holdings. It became the state religion of [Imperial Rus’](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus%27) under Boris IV and lost that position during the 2380 succession crisis. The Galactic Orthodox Church was restored under Tsarina Ekaterina VII. [Imperial Rus’](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus%27) · [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
 
-### Arkham Consolidated Holdings 
+## 2380 · The fall of the Church in Imperial Rus’
 
-The corporate vehicle for the Church, publicly traded on all the major exchanges. 
+Boris IV converted Imperial Rus’ from Galactic Orthodoxy to the Church of the Outer Gods during the Great Revelation. The Church canonized him after his death. Under Aleksandr IX, Grand Patriarch Armitage held court at the [Grand Cathedral in Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov#grand-cathedral-of-the-outer-gods), under the temporal authority of Arkham Consolidated’s Cormac Kiselyov. [Imperial Rus’](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus%27) · [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov)
 
-### Level Seven Enterprises, LLC. 
+When Aleksandr was incapacitated, Armitage announced that the Church had assumed responsibility for the continuity of government. He backed Crown Prince Yuri and tried to discredit Aleksandr’s final proclamation, which disavowed Yuri and named his daughter Ekaterina heir. The crew helped get the proclamation and the evidence against the Church out to the public. Armitage died in the cathedral, and Yuri implicated him, Grand Duchess Martine, and Dekyan Zhukov in a broadcast interrogation. [A Hunting We Will Go](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-A-Hunting-We-Will-Go) · [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
 
-The Church's operations in Old Dome. 
+**Filaret** was installed as Grand Patriarch of the restored Galactic Orthodox Church and blessed [Ekaterina VII](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova) as Tsarina at Landing Park. The recaps establish the Church’s loss of state power in Rus’. The disposition of its corporate holdings and the fate of its branches elsewhere remain open. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
 
-Starscream owns 48% of the stock.
+## Corporate structure
 
-### Divine Madness of Imperial Rus' Inc. 
+- **Arkham Consolidated Holdings** · The Church’s publicly traded corporate parent, led by Magistros **Cormac Kiselyov**. In 2365, he described Old Dome as a place for recruiting and publicity, with more substantial operations in wealthier cities. He said orders came from “the Old One,” whose identity was unclear. [Hitting the Fan(s)](https://github.com/kaseido/NeoTokyo/wiki/Episode-Fourteen:-Hitting-The-Fan(s))
+- **Level Seven** · The Old Dome operation, identified in the records as Level Seven Enterprises and in the bakery investigation as Level Seven Operations. [Starscream](https://github.com/kaseido/NeoTokyo/wiki/Starscream) inherited Archimandrite Ambrosio’s 12% stake. The earlier faction notes put her later holding at 48%. [The Test Kitchen Job, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Episode-Nine:-The-Test-Kitchen-Job,-Part-1) · [The Flaky Pastry Job](https://github.com/kaseido/NeoTokyo/wiki/Episode-Thirteen:-The-Flaky-Pastry-Job)
+- **Divine Madness of Imperial Rus’ Inc.** · Holding company for the former state religion. Its ownership and status after the succession crisis are unconfirmed.
 
-Holding company for the state religion. Information as to stock ownership is not available. 
+## 2365 · Old Dome and Starscream
 
+The crew first encountered the Church while looking for Jade Khansa. Starscream interrupted the ceremony where Jade was to be sacrificed, and the two got out. Vicar-General Asenath accepted Starscream as a goddess and sought her guidance. Armitage, then an archpriest, had been the local face of the Church. Deacon Hepzibah was one of the clergy the crew approached as Starscream tried to reshape the local branch. [The Threshold Job](https://github.com/kaseido/NeoTokyo/wiki/Episode-Eight:-The-Threshold-Job) · [The Test Kitchen Job, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Episode-Nine:-The-Test-Kitchen-Job,-Part-1) · [The Flaky Pastry Job](https://github.com/kaseido/NeoTokyo/wiki/Episode-Thirteen:-The-Flaky-Pastry-Job)
 
-## Personnel
-
-### Cormac Kiselyov
-
-Magistros of Arkham Consolidated Holdings, in effect planetary CEO (or Pope, if you'd rather) of the Church. Location unknown. 
-
-
-### Grand Patriarch of Port Romanov and All Imperial Rus', Armitage
-
-Personally inducted Saint Boris IV, who forcibly converted Imperial Rus' to the faith. 
-
-Excellent friends of the Crown Prince, Yuri. That is not a character reference.
-
-Still likes them young. 
-
-
-
-# 2365
-
-### Vicar-General Asenath
-
-First to declare allegiance to her new goddess. Militant. Cyber-psycho is such a prejudicial term - and besides, her sanity is a sacrifice to the Outer Gods. Respect that. 
-
-### Archpriest Armitage
-
-The Church Face. Likes them young. 
-
-### Deacon Hepzibah
-
-Great chanting voice. Might be the brains of the local franchise?
-
-### Archimandrite Ambrosio
-
-Deceased: seems nobody bothered to drag him out of the waterfront temple. 
-
-### Brother Tempest
-
-Creepy, even by Cthulhu-cultist standards.
-
-Great chanting voice. Might be the brains of the local franchise?
-
-### Acolyte Amelie
-
-"An anime Wednesday Addams who didn't get the memo that Halloween costumes are supposed to be sexy"
-
-### Vasili Andreykov 
-
-Too good for Russian tentacles. 
-
-### Ezra Dewitt
-
-Muscle. 
-
-### Jade Khansa
-
-Rescued from a fate worse than - well, probably was - death. Worships Starscream. Going to be a handful for her deprogrammer. 
-
-### The Old One
-
-A synthesized avatar? Representing the planetary leadership. 
-
-### Lavinia From Accounting (Lavinia Gaspare-Salvatore)
-
-You're 12% behind on your quarterly recruitment targets!
+The crew traced a bakery’s flour contract to Arkham Consolidated while investigating nanotechnology in its products. The inquiry drew Netwatch’s attention and showed the crew how the Church operated through ordinary commercial contracts as well as public rituals and recruitment. At the Battle of Tentacle Temple, Starscream used a public performance to challenge Lady Chaos’s claim to the local congregation and get Stephane-Louis out alive. [The Flaky Pastry Job](https://github.com/kaseido/NeoTokyo/wiki/Episode-Thirteen:-The-Flaky-Pastry-Job) · [Raptured](https://github.com/kaseido/NeoTokyo/wiki/Episode-Sixteen:-Raptured) · [The Battle of Tentacle Temple, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Episode-Seventeen:-The-Battle-of-Tentacle-Temple-Part-2,-Part-2)
