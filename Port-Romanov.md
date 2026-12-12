@@ -4,7 +4,7 @@ Capital of [Imperial Rus'](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus
 
 Built on the bullseye pattern like Moscow, bisected by the Moskva River, which descends from the Mountains of the Boyars farther northeast.
 
-Home to the [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile), both the royal family and state administration of Imperial Rus' and a [Sov](https://github.com/kaseido/NeoTokyo/wiki/Sovs) (ironically) that's long been a rallying point in the corporate territories for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment, and meme-making weirdos. Frequent sponsored shindigs blurring the line between Imperial Ball larp and recruitment into the Okhrana.  
+Home to the [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile), the royal family and state administration of Imperial Rus’. The Crown has long been a rallying point in the corporate territories for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment, and meme-making weirdos. Frequent sponsored shindigs blurring the line between Imperial Ball larp and recruitment into the Okhrana.  
 
 ## Landing Park
 
