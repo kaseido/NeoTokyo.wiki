@@ -8,6 +8,10 @@ The earlier records associate **Da** with Taliesin Rackham, a real-estate securi
 
 By the Six Little Romulans job, both were working for BADI. At Tsukayama’s gallery, Da offered Starscream information in exchange for keeping the encounter from their former employers. Starscream secured a truce for the evening. [The Six Little Romulans Job, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Episode-23:The-Pint-Size-Job--The-Six-Little-Romulans-Job,-Part-Two)
 
+## Late 303 · The Crinolines investigation
+
+Kodiak called in a favor to get Lane’s team a meeting with Da and Hua. By sorting the harassment posts by time, the Tsuis recognized a pattern consistent with a local client paying a fixer in installments around business hours. A gallery fit the pattern, which pointed Lane toward Tragic Aspect. The Tsuis then identified the fixer as Unlikely Alias. [Something Fishy This Way Comes](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-five--something-fishy-this-way-comes) · [Fashion Show-Down](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-six--fashion-show-down)
+
 ## 2380 · Avant under Tiffany Nguyen
 
 After [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen) acquired Avant from BADI’s wreckage, Hua sold [Lane Bly](https://github.com/kaseido/NeoTokyo/wiki/Lane-Bly) a warning on condition she keep the source confidential. Avant still answered to [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov), who had arranged the sale to put his people inside Tiffany’s company. Lane got the warning to Tiffany through [Eloise Zemke](https://github.com/kaseido/NeoTokyo/wiki/Eloise-Zemke). The Tsuis now run Avant together and represented Tiffany’s interests at the wedding security meeting in Finlandia. [That’s Why They Called It BADI](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-That%E2%80%99s-Why-They-Called-It-BADI) · [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#wedding-security-in-finlandia)
