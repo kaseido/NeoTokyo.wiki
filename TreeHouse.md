@@ -18,5 +18,8 @@ Marine biologist
 Undersea engineering
 
 ## Security
-### Florian Bathory, Chief of Security 
+### Florian Bathory, Chief of Security
+
+[Florian Bathory](https://github.com/kaseido/NeoTokyo/wiki/Florian-Bathory) leads TreeHouse security and brought the crew into the Sea Orchid investigation.
+
 ### Quentin Calder, analyst
