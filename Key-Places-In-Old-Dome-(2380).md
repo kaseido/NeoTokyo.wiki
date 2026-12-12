@@ -22,7 +22,7 @@ Old Dome Level 4, 12 by 28.
 
 "OLD DOME'S FINEST BULLETS & BOOZE": Hooters-style restaurant on the ground floor, with huge holographic monitors playing rollerball matches. 
 
-Downstairs is a shooting range, with *everything.* 
+Downstairs is a shooting range, with *everything.* This is where Kodiak briefed Lane’s team on the Rollers and offered to call in a favor if they arranged a fight for Level 9. [The Gangs (Are) All Here](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-two--the-gangs-are-all-here)
 
 ## [Takazawa](https://www.takazawa-y.co.jp/)
 
