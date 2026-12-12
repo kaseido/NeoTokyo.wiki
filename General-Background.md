@@ -4,9 +4,9 @@ The first settlers landed in **2077** and lived under domes. By **2380**, their 
 
 [![Continental atlas of NeoTokyo. Landfall Bay opens south. Haiphong and the Drift are on the western coast south of Shenzhou. Imperial Rus’ spans the north, the Cupcake stands in the Outback, and wetlands drain into the Eastern Ocean.](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/NeoTokyo-Continental-Atlas.png)](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/NeoTokyo-Continental-Atlas.png)
 
-*Continental atlas, c. 2380–2381. Select the map to open it at full size.*
+*Continental atlas, c. 2380–2381. Select the map to open it at full size. The lower-right inset shows the shores and settlements of Landfall Bay in detail.*
 
-[Landfall Bay](#landfall-bay) · [Haiphong and the Drift](#haiphong-and-the-drift) · [Shenzhou and Kutuzov Bay](#shenzhou-and-kutuzov-bay) · [Imperial Rus’](#imperial-rus) · [The Outback and the eastern wetlands](#the-outback-and-the-eastern-wetlands) · [Government in 2380](#government-in-2380)
+[Landfall Bay](#landfall-bay) · [Haiphong and the Drift](#haiphong-and-the-drift) · [Shenzhou and Kutuzov Bay](#shenzhou-and-kutuzov-bay) · [Imperial Rus’](#imperial-rus) · [The Outback and the eastern wetlands](#the-outback-and-the-eastern-wetlands) · [Getting around](#getting-around) · [Government in 2380](#government-in-2380)
 
 ## Landfall Bay
 
@@ -39,6 +39,16 @@ Novy Sibir lies farther east in the northern lake country. South of Port Romanov
 [The Outback](https://github.com/kaseido/NeoTokyo/wiki/The-Outback) covers much of the interior. Terraforming took unevenly, leaving native ecosystems alongside cold steppe, badlands, and salt basins. A few research stations and isolated communities persist far from the main settlement corridors. Conditions and services can change sharply from one valley to the next.
 
 The **Cupcake** is the colossal overhanging mesa at the center of the map. Its summit has its own climate and native ecology, including high-altitude lakes and wetlands. Permanent human occupation there is largely limited to research facilities. Farther east, lakes, rivers, and extensive native wetlands drain into the Eastern Ocean.
+
+## Getting around
+
+| Journey | What to know |
+| --- | --- |
+| **Around Landfall Bay** | The [Metro](https://github.com/kaseido/NeoTokyo/wiki/Old-Dome#the-metro) serves the settlements around the bay. Koto and Old Dome are on the west side, with the Wreck and the Sprawl across the water to the east. |
+| **Mainland to Odaiba** | Odaiba’s Metro station closed during the transfer to Ferengi administration. Mainland trips are improvised while replacement customs arrangements remain unsettled. [Odaiba Island](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Island) |
+| **Old Dome to the Drift** | Take the maglev to Haiphong, about **six hours** from Old Dome, then transfer to a passenger ferry or water taxi for the offshore leg. [Haiphong](https://github.com/kaseido/NeoTokyo/wiki/Haiphong) · [The Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology) |
+| **Landfall to Shenzhou** | The established connection is by sea, up the Western Sea coast. Shenzhou has its own municipal government and police. [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou) |
+| **Shenzhou to Port Romanov** | Cross to the inland side of Kutuzov Bay and follow the Romanov River upstream into Imperial Rus’. Vessels can also enter the river directly from the bay. [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov) |
 
 ## Government in 2380
 
