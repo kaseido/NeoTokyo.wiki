@@ -16,7 +16,7 @@ Just acquired from the carcass of BADI.
 
 Officially a marketing and strategic planning subsidiary, but actually a front for a black-ops mercenary company. 
 
-[Da and Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/Da-Tsui) are now co-CEOs. 
+[Da and Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/The-Tsuis) are now co-CEOs. 
 
 ### Fusion Solutions
 
