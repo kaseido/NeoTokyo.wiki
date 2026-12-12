@@ -30,7 +30,13 @@ Slipped and fell from the roof of a luxury hotel while helping Rook escape, has 
 
 Bedwyr was a trust fund baby before the Bad Thing happened. Now he's determined to make it on his own and prove himself worthy. Of something. Interested in all the chisme. The more you know, the more you know! Pansexual, picky, but likes to flirt.
 
-## Brax 
+## Brax
+
+Kimi brought Brax into the team for the Romulan couture show investigation. During the confrontation at Chance Aspect’s apartment, Brax grabbed Bruce and spun him out of the path of Tragic’s shot. He went home to his mother after the case. [Dragonfly Alice](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-zero--dragonfly-alice) · [Financial Aspects](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-seven--financial-aspects)
+
+## Bruce “Runway Rambler” Yokohama
+
+Fashion writer and [Lane Bly](https://github.com/kaseido/NeoTokyo/wiki/Lane-Bly)’s reporting partner. His old contact Cydonia Wren brought them the Crinolines job. He turned a leaked couture collection into a deal with the designer and put the team in touch with Swapfile. He left for Romulus with Cydonia after the show. [Dragonfly Alice](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-zero--dragonfly-alice) · [The Ironically Named Peace Day](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-three--the-ironically-named-peace-day) · [Above, Mountain; Below, Water](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Above,-Mountain;-Below,-Water)
 
 ## Kimi (Sierra-Foxtrot-19-Jaakkima) 
 
@@ -43,3 +49,5 @@ After a sloppy gap in guard shifts gave Kimi a window to aggressively renegotiat
 ...unless, of course, you thought you could make some easy cash by beating it out of the local medics.
 
 "Oh no, I'm not going to kick you out. ...that would be Kimi's job."
+
+During the Crinolines investigation, Deadman offered to help Kimi find out more about the Sierra Foxtrot Initiative. The Tsuis held part of the answer. Deadman told Kimi their deal still stood just before he died outside the clinic. [Something Fishy This Way Comes](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-five--something-fishy-this-way-comes)
