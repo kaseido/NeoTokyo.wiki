@@ -72,6 +72,10 @@ When a Training Area is upgraded, Solos using the area gain an additional benefi
 
 Can spend Upgrade, Fabrication, or Invention Expertise across three projects at once.
 
+# Household staff
+
+[Miyu-7 and YuYu](https://github.com/kaseido/NeoTokyo/wiki/Miyu%E2%80%907-and-YuYu) work at the Drift House through [Sekushīna Meido!](https://github.com/kaseido/NeoTokyo/wiki/Sekush%C4%ABna-Meido!). Their shared page covers their roles at home, Miyu-7’s plans for a synth body, and YuYu’s Polly Roger premiere.
+
 # Recent household events
 
 - [Dax's Luck and the Conti Investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation), from the garage recording through the household’s follow-up.
