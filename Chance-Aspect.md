@@ -26,15 +26,15 @@ Formerly chief ideologist for [the Fourth Interstellar](https://github.com/kasei
 
 ## 2365
 
-Chance is barely scraping out a living as a blogger, but that’s okay. Even when she’s got a lease somewhere, she’s usually sleeping on the floor of a 4I hangout, or on [Night's](https://github.com/kaseido/4thInternational/wiki/Night) sofa. Mostly Night’s sofa. Well, nearly entirely.
+Chance is barely scraping out a living as a blogger, but that’s okay. Even when she’s got a lease somewhere, she’s usually sleeping on the floor of a 4I hangout, or on [Night's](https://github.com/kaseido/NeoTokyo/wiki/Night) sofa. Mostly Night’s sofa. Well, nearly entirely.
 
-Grew up on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology), where her parents still work as aerospace engineers. MNDA is a tech enclave, without the extremes of wealth and poverty that are the NeoTokyo norm. Her parents, like most MNDAnes, are corpier-than-thou and a bit fashy, of the “those people should just get off their drugs and their media and get a job” sort. 
+Grew up on the [Myatna-Nyseth Drift Arcology](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology), where her parents still work as aerospace engineers. MNDA is a tech enclave, without the extremes of wealth and poverty that are the NeoTokyo norm. Her parents, like most MNDAnes, are corpier-than-thou and a bit fashy, of the “those people should just get off their drugs and their media and get a job” sort. 
 
-Accompanying her parents on a corp trip to [Lavigne](https://github.com/kaseido/4thInternational/wiki/Lavigne-Arcology), one of the older arcologies, she saw what most of the world is like, and became radicalized, to her parents’ unending dismay. They supported her through school, thinking that anything called the “London School of Economics” ought to straighten her out and qualify her for a good analyst job. They didn’t realize her dissertation was on neo-communist economics of post-scarcity planetary autarkies…
+Accompanying her parents on a corp trip to [Lavigne](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Arcology), one of the older arcologies, she saw what most of the world is like, and became radicalized, to her parents’ unending dismay. They supported her through school, thinking that anything called the “London School of Economics” ought to straighten her out and qualify her for a good analyst job. They didn’t realize her dissertation was on neo-communist economics of post-scarcity planetary autarkies…
 
-Age 26, enough older than Night and [Friction](https://github.com/kaseido/4thInternational/wiki/Friction) to matter a bit socially. Adores Night, and would definitely take that into a relationship, but Night’s apparently ace. 
+Age 26, enough older than Night and [Friction](https://github.com/kaseido/NeoTokyo/wiki/Friction-(Matsui-Nishi)) to matter a bit socially. Adores Night, and would definitely take that into a relationship, but Night’s apparently ace. 
 
-The [4I](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar)'s political theoretician – and actually one of the leading anarcho-socialist theoreticians in known space. 
+The [4I](https://github.com/kaseido/NeoTokyo/wiki/The-Fourth-Interstellar)'s political theoretician – and actually one of the leading anarcho-socialist theoreticians in known space. 
 
 LSE Press published her dissertation, and her second book, on pricing of artisan goods in pre-Enlightenment Vulcan and the Andorian Heroic Age, won the Stelkath Prize for Comparative Economics. That's her financially set for - basically forever, given her kibble-and-couch lifestyle.
 
@@ -42,19 +42,19 @@ LSE Press published her dissertation, and her second book, on pricing of artisan
 
 ### Cryptic Aspect
 
-Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2373)
+Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Aerospace-Group#exanic-engineering). (Deceased 2373)
 
 ### MaryLou Aspect
 
-Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2373)
+Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Aerospace-Group#exanic-engineering). (Deceased 2373)
 
 ### Tragic Aspect
 
 Youger sister. Currently owning her indenture to Chance for bailing her out from the consequences of an insurance scam. Will be starting a PhD in applied ethics as a condition of her probation. 
 
-Formerly jewelry boutique owner, with a side gig teaching at the [Kaneko Institute of Fashion and Design](https://github.com/kaseido/4thInternational/wiki/Universities#kaneko-institute-of-fashion-and-design). 
+Formerly jewelry boutique owner, with a side gig teaching at the [Kaneko Institute of Fashion and Design](https://github.com/kaseido/NeoTokyo/wiki/The-Kaneko-Institute-of-Fashion-and-Design). 
 
 ### Severe Aspect
 
-a [Whitebread](https://github.com/kaseido/4thInternational/wiki/Whitebreads) aerospace engineer working for [Lavigne Aerospace Group](https://github.com/kaseido/4thInternational/wiki/Corps#lavigne-aerospace-group).
+a [Whitebread](https://github.com/kaseido/NeoTokyo/wiki/Whitebreads) aerospace engineer working for [Lavigne Aerospace Group](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Aerospace-Group).
 
