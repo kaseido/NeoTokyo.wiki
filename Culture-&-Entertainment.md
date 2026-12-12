@@ -2,13 +2,13 @@
 
 
 # Bands
-## [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura)
+## [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura)
 
-## [Monsters of Malice](https://github.com/kaseido/4thInternational/wiki/Monsters-of-Malice)
+## [Monsters of Malice](https://github.com/kaseido/NeoTokyo/wiki/Monsters-of-Malice)
 
-## [Paradise Blossoms](https://github.com/kaseido/4thInternational/wiki/Paradise-Blossoms)
+## Paradise Blossoms
 
-## [DJ Cutoff Frequency](https://github.com/kaseido/4thInternational/wiki/DJ-Cutoff-Frequency)
+## DJ Cutoff Frequency
 
 ## The Merry Stripes
 
@@ -16,7 +16,7 @@
 
 ## Asylum of Sin
 			
-regulars at [Crimson](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-crimson)
+regulars at [Crimson](https://github.com/kaseido/NeoTokyo/wiki/Key-Places-In-Old-Dome-(2365)#the-crimson)
 
 ## Format of Progress	
 	
@@ -26,22 +26,22 @@ Fashwave
 
 ## Ironbound	
 		
-[Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
+[Rollers](https://github.com/kaseido/NeoTokyo/wiki/Rollers)
 
 ## Comedy of Slaughter		
-[Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
+[Rollers](https://github.com/kaseido/NeoTokyo/wiki/Rollers)
 
 ## Inception of Jade
 
 ## Caged Droids	
 		
-fetish chrome jobs, regulars at [Crimson](https://github.com/kaseido/4thInternational/wiki/Nightclubs-and-Pubs#the-crimson)
+fetish chrome jobs, regulars at [Crimson](https://github.com/kaseido/NeoTokyo/wiki/Key-Places-In-Old-Dome-(2365)#the-crimson)
 
 ## Elaborate Shame
 
 ## Flux Artillery			
 
-[Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
+[Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand)
 
 ## Mighty Echo
 
@@ -55,13 +55,13 @@ Dark Enlightenment, all male
 
 ## The Rococo Basilisks	
 
-Singularitarian art-rock full-body-mods, war on [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch)
+Singularitarian art-rock full-body-mods, war on [Netwatch](https://github.com/kaseido/NeoTokyo/wiki/Netwatch)
 
 # Tracks
 Sphinx, Nostalgia, Euphoric Rogues, Mind Glitter, Turmoil, Dynamite Royale, Idle Crows, Oblivion, Deceit, Ritual of Comfort, Nuclear Storm, Fragment of Heaven, Enemies of Boogie, Explosive Glamour, Parade of Solitude, Temple of Torment, Typical Nation, Fire Tonight, Pride of Refusal, Basement Creatures, Cane Rack, Dance of Perfection, Magnets, Exchange of Fire, Hard Broadcast, Decoy
 
 # Fashion
 
-The [Old Thirties](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar#the-old-thirties) tend to classic space-prole: worn jumpsuits and heavy boots. 
+The [Old Thirties](https://github.com/kaseido/NeoTokyo/wiki/The-Fourth-Interstellar#the-old-thirties) tend to classic space-prole: worn jumpsuits and heavy boots. 
 
-The [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand) is Japanese-style Nazi fetish, with a subset of vampire
+The [Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand) is Japanese-style Nazi fetish, with a subset of vampire
