@@ -11,7 +11,7 @@ Virago stops gawking and heads over, making a small bow to Night before sitting 
 
 Night explains the standard rule on her jobs: she takes a 25% cut. Ten of that is for her, the rest goes to the local [Party](https://github.com/kaseido/4thInternational/wiki/The-Fourth-Interstellar) fund. She makes a pitch for party membership, and its benefits: “Anybody want to join the long fight for freedom and justice?” Carbide chuckles and notes, “If I let you sign me up, Iso would kick my ass. He’s been trying to get me to sign longer than you’ve been alive.” 
 
-Night asks Virago about their [sov](https://github.com/kaseido/4thInternational/wiki/Sovs) status. They reply that they’re sov-less now. Night strongly warns them to sign with somebody. They agree to go 4I sov, and Night prints them out a passport. Whew. 
+Night asks Virago about their sov status. They reply that they’re sov-less now. Night strongly warns them to sign with somebody. They agree to go 4I sov, and Night prints them out a passport. Whew. 
 
 She starts to describe the job, when they hear the crack of a sniper rifle, twice. Then the doors crash open, and a boostergang pours in. Starscream spots all four gangers immediately, but has no clue who they are. Night and Carbide recognize the [Iron Sights](https://github.com/kaseido/4thInternational/wiki/Rollers#the-iron-sights), a fashy gang. 
 
