@@ -27,7 +27,7 @@ The Dome Demons play out of Old Dome and are owned by [Nguyen Acquisitions](http
 
 - **Kolya Markov** · Team manager, sports celebrity, and occasional bodyguard to Tiffany Nguyen. He backed Ryder’s Midnight Mayhem entry with his Bugatti and brought Rook to the Imperial Ball. [Midnight Mayhem](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-Midnight-Mayhem) · [Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush)
 - **Dr. Zina Butina** · Markov’s personal psychiatrist. She joined him when Tiffany sent help for Moopsie, and helped prepare him for the Imperial Ball. [Running the Tap](https://github.com/kaseido/NeoTokyo/wiki/Session-Eight:-Running-The-Tap) · [Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush)
-- **Polina Melnik** · The Demons’ star player. She helped the crew in Port Romanov and urged Rook to put on more weight before playing with the auxiliary team. [Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush) · [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers)
+- **Polina Melnik** · The Demons’ star player. She helped the crew in Port Romanov and urged Rook to train harder with the auxiliary team, warning that she’d get smooshed at her weight. [Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush) · [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers)
 
 ## Year 303 Season Rankings
 
