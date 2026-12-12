@@ -16,6 +16,10 @@ The former Federation embassy complex remains largely vacant, as do portions of 
 
 The Gorn maritime presence has also expanded dramatically. What began as a small, closely monitored fishing port is becoming a substantial working harbor, with Gorn fishing, cargo, and commercial vessels sharing rapidly improvised facilities along the waterfront.
 
+## The Federation enclave in late 303
+
+Starfleet tightly controlled access to the island. A Gorn fishing crew that supplied Starfleet helped Lane’s team get [Deadman](https://github.com/kaseido/NeoTokyo/wiki/Deadman) ashore long enough to reach Federation servers. The evidence surfaced on [New Year’s Day 304](https://github.com/kaseido/NeoTokyo/wiki/History#new-years-day-304), when Chance Aspect exposed BADI and Starfleet’s roles in the Peace Day massacre. [Something Fishy This Way Comes](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-five--something-fishy-this-way-comes) · [Financial Aspects](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-seven--financial-aspects)
+
 ## Spaceport
 
 Odaiba's commercial spaceport serves the island and the Landfall Bay region.
