@@ -1,3 +1,5 @@
+*Adversaries from the earlier campaign. See the [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive).*
+
 
 
 ### [Daz Lomax](https://github.com/kaseido/4thInternational/wiki/Daz-Lomax)
