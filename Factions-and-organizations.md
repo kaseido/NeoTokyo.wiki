@@ -22,9 +22,8 @@
 - [Tower Global Communications](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#tower-calls-in-the-debt) — the telecom that pursued Rina after the Silverwake visit. See [Tamsyn’s findings](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#tamsyns-findings) for the judgment.
 - [Micronics Integrated Shipping Solutions](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#micronics-approaches-ryder) — the Shenzhou firm that approached Ryder in the Conti inquiry.
 
-## Gangs and Triads
+## Triads
 
-- [Gangs](https://github.com/kaseido/NeoTokyo/wiki/Gangs) — street gangs and crews, including the Sailor Scouts.
 - [Triads](https://github.com/kaseido/NeoTokyo/wiki/Triads) — branches and contacts, including the Wo Shing Wo in Little Tangshan and Chiu Chao in Shenzhou.
 - [Xiao Ma (Snow Cats)](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou#the-triad) — the Snow Cats, their takeover within the local Chiu Chao, and who still controls Shenzhou's ports.
 
