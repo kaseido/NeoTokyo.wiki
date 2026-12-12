@@ -1,28 +1,19 @@
-# Nymphie (born Kylie Bentzen)
+**Kylie Bentzen**, known in 2365 as **NeuralNymph**, is a cybernetics researcher, synth surgeon, and longtime cat uplifter. She co-directs DeepLab R&D with [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie) at Fusion Solutions, a [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) subsidiary.
 
-![](https://github.com/kaseido/NeoTokyo/blob/main/Yes%20I%20am%20almost%20obsessed%20with%20her_..jpg)
+![Nymphie](https://github.com/kaseido/NeoTokyo/blob/main/Yes%20I%20am%20almost%20obsessed%20with%20her_..jpg)
 
-## Currently Co-Director, DeepLab R&D
+## 2365 · Shimizu University and the cats
 
+Starscream met Kylie as an exuberant grad student at [Shimizu University](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-University) during the search for [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev). Kylie handed her a purring tabby named Romeo, then unzipped his fur to show her the rubberized body underneath. Romeo was part of her research into how people could move between artificial bodies while retaining their sense of self. Kylie took over as lab manager after the disappearance of Winslett and Taku from the lab, and was its director while still finishing her dissertation. [The Going Too Farr Job, Part 3](https://github.com/kaseido/NeoTokyo/wiki/Episode-Seven:-The-Going-Too-Farr-Job,-Part-3) · [The Test Kitchen Job, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Episode-Nine:-The-Test-Kitchen-Job,-Part-2)
 
-## Formerly Black Market Synth Surgeon, The Wreck 
-Until recently, the closest thing The Ruin had to a doctor - but not for baseline humans. You're an exotic? A Synth? Uplifted? Come on down. She's no Trauma Team type, though: you come to her to get patched up and get your cyberwear fixed. Lots of cybered cats around, but hell, she's weird.
+Working with Mister Snuggles and Starscream’s crew, she helped plan a hub to share and process the [cats’](https://github.com/kaseido/NeoTokyo/wiki/Cats) sensory data. She knew how seriously Netwatch took work that blurred the line between minds and computers. After Netwatch detained her and the crew, Starscream helped her connect with Dr. Desai. Nymphie later managed to talk shop with Stridev and Nixietube, and proposed bringing them into the crew’s discussions with the cats. [The Fans Hit Back](https://github.com/kaseido/NeoTokyo/wiki/Episode-Fifteen:-The-Fans-Hit-Back) · [Raptured](https://github.com/kaseido/NeoTokyo/wiki/Episode-Sixteen:-Raptured) · [The Peace and Quiet Job](https://github.com/kaseido/NeoTokyo/wiki/Episode-Eighteen:-The-Peace-and-Quiet-Job) · [Día de la Panadería](https://github.com/kaseido/NeoTokyo/wiki/Episode-Twenty-Two:-Dia-de-la-Panaderia) · [The Heart of the World](https://github.com/kaseido/NeoTokyo/wiki/Episode-30:-The-Heart-of-the-World)
 
-Ten years later, the Breen destruction of the Shimizu Arcology hit her hard: pretty much everyone she knew and every place she loved was gone.  She's been living in The Wreck that remained for the past six years, and is... Not All Right. 
+## 2380 · The Wreck and the Clowder
 
-##Formerly Director, Cybertech Lab at Shimizu University. 
+The Breen destruction of the [Shimizu Arcology](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-Mega-City-Pyramid) took much of her old life with it. She made a home and a black-market practice in the Wreck, patching up synths, exotics, and uplifted patients and repairing their cyberware. She keeps cat hours. Her most trusted ally is **Liv**, a bike courier who knows the Wreck well enough to guide outsiders through it and can get a kidney across town in a hurry.
 
-Longtime cat uplifter. Once upon a time was a cheerful, slightly goofy grad student, but that was before some trauma that resulted in her directorship and all too great a familiarity with Netwatch (her barista lived, but there were some fatal interrogations).
+When Rina came looking for Alice Digitalice and Stridev, Nymphie pointed the crew toward Ishikawa University’s MIRU lab to examine the Dragonfly, offered cyberware upgrades in exchange for help finding Stridev, and called in Liv to guide them to Moopsie. When Moopsie lost Flamingo Grievous, Nymphie carried out the transfer of Moopsie’s brain and spinal cord into Flamingo’s synthetic body. [PsPsPs](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-PsPsPs) · [MIRU MIRU on the Wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall) · [Death and Taxes](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Death-and-Taxes)
 
-# Associates
+## DeepLab and the Drift household
 
-## Liv
-
-By the time she was 15, she gave up on trying to get people to call her "The Deliverator."
-
-Nymphie's most trusted ally. Just a chick with a bike who makes deliveries in the Sprawl. That's all.
-
-But if you need a kidney in under 15 minutes? She'll get it there, if it means cutting through a war zone.
-
-## [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie)
-
+Rina brought Nymphie in when the merkraken needed help at Zhukov’s undersea facility. The site became a research and care facility, and Nymphie and Moopsie took on the co-directorship of DeepLab R&D. By the time Nymphie visited the Drift household to see [Bystry](https://github.com/kaseido/NeoTokyo/wiki/Named-Cats), she told Rina she was enjoying the quiet and the chance to do science again. She assessed Bystry after his run-in with Ryder’s Hyperworms and worked through the uplift plan with Rina, his medical proxy. She has also offered Lane options for a replacement body for Miyu-7. [Squid Game](https://github.com/kaseido/NeoTokyo/wiki/Session-16:-Squid-Game) · [Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6) · [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1) · [Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2)
