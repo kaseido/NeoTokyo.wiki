@@ -1,25 +1,19 @@
-# The (former) Continuing Committee
+# The Continuing Committee and its aftermath
 
-Formerly the ruling council of NeoTokyo since the wars of the 2330s. Disbanded by the Planetary COO on New Years Day 304. 
-This doesn't mean the corps have lost all influence, though - or aren't plotting revenge. 
+The Temporary Committee came to power after the wars of the 2330s. It became the Continuing Committee after suppressing the Last Uprising. The Planetary COO dissolved it on New Year’s Day 304. This page records the corporate landscape around that transition. For companies the crew deals with in play, see [Corporations and employers](https://github.com/kaseido/NeoTokyo/wiki/Factions-and-organizations#corporations-and-employers). [History and governance](https://github.com/kaseido/NeoTokyo/wiki/History)
 
-After the dissolution of the Continuing Committee and associated early fallout, the major corps are: 
+## Major corporations after the dissolution
 
-* [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) - entertainment
-* [ConBrands](https://github.com/kaseido/NeoTokyo/wiki/ConBrands) - food
-* [Exacorp](https://github.com/kaseido/4thInterstellar/wiki/Exacorp) - information technologies
-* [Izanami](https://github.com/kaseido/4thInterstellar/wiki/Izanami) - terraforming
-* [Lifetech Consolidated](https://github.com/kaseido/4thInterstellar/wiki/Lifetech-Consolidated) - biomedical
-* [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) - diversified conglomerate
-* [NyongHyup Financial Group](https://github.com/kaseido/4thInterstellar/wiki/NongHyup-Financial-Group) - finance
+- [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) · Entertainment
+- [ConBrands](https://github.com/kaseido/NeoTokyo/wiki/ConBrands) · Food
+- [Exacorp](https://github.com/kaseido/NeoTokyo/wiki/Exacorp) · Information technology
+- [Izanami](https://github.com/kaseido/NeoTokyo/wiki/Izanami) · Terraforming
+- [Lifetech Consolidated](https://github.com/kaseido/NeoTokyo/wiki/Lifetech-Consolidated) · Biomedicine
+- [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) · Diversified conglomerate
+- [NongHyup Financial Group](https://github.com/kaseido/NeoTokyo/wiki/NongHyup-Financial-Group) · Finance
 
-Up and coming:
-* Forgrave Amalgamated Construction: has a big labor contract for internal work on the new space station. 
+## Former members and their assets
 
-Gone from the 2365 membership:
-
-* [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) - dismembered immediately after the dissolution of the Continuing Committee. Stay tuned for further developments. 
-* Lavigne Engineering Group - destroyed in the Breen bombardment of the Lavigne Arcology.
-Subsidiaries included Lavigne Aerospace, spaceplane makers, and Allers Nautical Engineering, submersible makers.  
-
-* Wu Media Global - consumed by Cheerful Rodent Empire in a leveraged buyout in 2367 
+- [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) broke up after the Committee dissolved. Nguyen Acquisitions bought [Avant Specialized Services](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#avant-specialized-services) from the breakup.
+- Lavigne Engineering Group was destroyed in the Breen bombardment of [Lavigne Arcology](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Arcology). Its subsidiaries included [Lavigne Aerospace](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Aerospace-Group), which made spaceplanes, and Allers Nautical Engineering, which made submersibles.
+- Wu Media Global was absorbed by [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) in a leveraged buyout in 2367.
