@@ -47,13 +47,13 @@ Squats, largely abandoned. Too close to Level 7 for a lot of people. Rampant rum
 
 ### Level 9
 
-Once the focus of gentrifiers and Reclaimers, now solidly middle- to upper-middle-class. The Nook, Inc. Islands are here, as is [Haywood Heights](https://github.com/kaseido/4thInternational/wiki/Haywood-Heights). The artists, indie coffee shops, and quality second-hand stores are all on Level 4 these days. 
+Once the focus of gentrifiers and Reclaimers, now solidly middle- to upper-middle-class. The Nook, Inc. Islands are here, as is [Haywood Heights](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights). The artists, indie coffee shops, and quality second-hand stores are all on Level 4 these days. 
 
 ### Level 10
 
 Level 10's fortunes have shifted over the years: originally NeoTokyo's prime real estate, with the construction of The Spire it went downmarket to become homes for The Help. After the destruction of The Spire and the refurbishment of the Dome, once again home to the very, very traditional elite. 
 
-Home to [The Pennington School](https://github.com/kaseido/4thInternational/wiki/Universities#the-pennington-school). 
+Home to [The Pennington School](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-pennington-school). 
 
 ## The Spire (until 2372)
 
@@ -75,7 +75,7 @@ They protect the infrastructure - at all costs. They also act as a neutral polic
 
 ## the Metro 
 
-Turbolift-style system in the arcology (10-seater capsules), and extending into The Spire and out through [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City) and [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) (past border checkpoints). It’s reasonably clean and safe, as it’s a network that connects the corps to each other, and respected neutral ground used by everybody who can’t routinely afford secure private transportation – e.g., the middle class and down. The main way to cross between Old Dome and The Spire: access requires a valid Spire ID, either resident or transient. 
+Turbolift-style system in the arcology (10-seater capsules), and extending into The Spire and out through [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City) and [Odaiba](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Island) (past border checkpoints). It’s reasonably clean and safe, as it’s a network that connects the corps to each other, and respected neutral ground used by everybody who can’t routinely afford secure private transportation – e.g., the middle class and down. The main way to cross between Old Dome and The Spire: access requires a valid Spire ID, either resident or transient. 
 
 Many of the stations in Old Dome are shut down and off-limits, monitored by Dome Ops. Metro capsules are windowless: as a passenger, you can't see the abandoned stations. 
 
