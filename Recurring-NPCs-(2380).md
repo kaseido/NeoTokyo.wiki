@@ -28,7 +28,6 @@ Find people by the group the crew knows them through. For background on those gr
 - **[Eloise Zemke](https://github.com/kaseido/NeoTokyo/wiki/Eloise-Zemke)** · Tiffany’s executive assistant and the crew’s point of contact at Nguyen Acquisitions. Helped bring the Sea Orchid affair to a resolution.
 - **[Da and Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/The-Tsuis)** · Co-CEOs of Avant Specialized Services and longtime information brokers. Represented Tiffany’s interests at the [wedding security meeting](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#wedding-security-in-finlandia).
 - **[Florian Bathory](https://github.com/kaseido/NeoTokyo/wiki/Florian-Bathory)** · TreeHouse security chief and a contact on the Sea Orchid case. Kaito matched him with [Yori](https://github.com/kaseido/NeoTokyo/wiki/Named-Cats).
-- **[Quentin Calder](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse#quentin-calder-analyst)** · TreeHouse security analyst. Helped the crew trace Zhukov's undersea operation.
 - **[Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov)** · Former BADI executive who built up his own operation after the Continuing Committee fell. **Deceased** by the end of [Clash of Titans](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6).
 
 ## Koto City contacts and rollerball
