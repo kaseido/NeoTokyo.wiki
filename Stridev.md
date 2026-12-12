@@ -2,7 +2,7 @@
 
 *Vulcan intelligence analyst and later director of [Netwatch](https://github.com/kaseido/NeoTokyo/wiki/Netwatch) on NeoTokyo.*
 
-![Stridev](https://github.com/kaseido/NeoTokyo/blob/main/grownup%20Stridev.jpg)
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-stridev.png" alt="Stridev with a cat" width="320">
 
 ## 2365 · University Heights
 
