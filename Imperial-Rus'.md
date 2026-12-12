@@ -2,7 +2,7 @@
 
 NeoTokyo's only "nation," dating back to shortly after Landfall, when anti-corporate Dark Enlightenment types ran as far from the coastal zaibatsu authority as they could possibly go. Since nobody else either missed them or wanted millions of hectares of un-terraformed snow and tundra, they were left for centuries to do their own thing - which was mostly hunt, fuck, drink, and cosplay. 
 
-Its head of state is the Tsar Of All The Russias, its government a fairly low-key feudal bureaucracy nominally reporting to him. Likewise, the economy, to the extent there is one, is feudal in structure and largely subsistence-based, with some light industry.
+[Tsarina Ekaterina VII](https://github.com/kaseido/NeoTokyo/wiki/Yekaterina-Volkova) is the reigning sovereign. Aleksandr IX named her heir before his death, and she accepted the throne in Port Romanov. The government is a fairly low-key feudal bureaucracy nominally reporting to the sovereign. The economy is largely subsistence-based, with some light industry. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar)
 
 ## For Tourists
 
@@ -12,7 +12,7 @@ The first thing a tourist from the Landfall Territories will notice is that Russ
 
 ### Rus'Net
 
-Global data feeds are heavily jammed. All you get is The Tsar's Own Truth, all two channels of it, Education and Enlightenment: propaganda with a bit of news, and ballet, classical concerts and telenovelas, respectively. 
+Global data feeds are heavily jammed. Under Aleksandr IX, all you got was The Tsar's Own Truth, all two channels of it, Education and Enlightenment: propaganda with a bit of news, and ballet, classical concerts and telenovelas, respectively. 
 
 If you try to hack Rus'Net, you'll discover that the Novy Kreml really is a world-class digital fortress - moments before the Okhrana shows up to politiely knock on your door - backed by troopers in Metalgear. 
 
@@ -26,7 +26,7 @@ Nowadays, there are weekly commercial flights to the Landfall cities, and some m
 
 Fifteen years ago then-Tsar Boris IV converted from the Galactic Orthodox faith that had been the state religion since Landing, to the [Church of the Outer Gods](https://github.com/kaseido/NeoTokyo/wiki/The-Church-of-the-Outer-Gods), after a sequence of strange events involving the Church and a onetime popstar, [Starscream](https://github.com/kaseido/NeoTokyo/wiki/Starscream), formerly Starlight Fairy of [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura). Boris died under circumstances which led to his canonization within the church, shortly after its establishment as the state religion. 
 
-Old Believers still remain, but inquiring about them is an offense punishable by death, even for foreigners. So make the Sign of the Kraken and don't ask questions. 
+Under the Church of the Outer Gods, inquiring about the Old Believers could carry a death sentence, even for foreigners. During the succession crisis, Filaret was installed as Grand Patriarch and blessed the new Tsarina in the name of the restored Galactic Orthodox Church. [The Crown and the Altar](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Crown-and-The-Altar) 
  
 ### They Are Always Watching
 
