@@ -12,7 +12,7 @@ Executive assistant to Tiffany Nguyen · [Eloise Zemke](https://github.com/kasei
 
 ### Avant Specialized Services
 
-Just acquired from the carcass of BADI. 
+Acquired from [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) after the Continuing Committee dissolved. 
 
 Officially a marketing and strategic planning subsidiary, but actually a front for a black-ops mercenary company. 
 
@@ -39,7 +39,7 @@ The new spaceplane company, 25% owned by the team.
 
 Đạt Sang Võ, CEO - formerly LCDR in the Starfleet Corps of Engineers. Duck to water in Neo Tokyo. 
 
-The rebuilt shuttle was christened Thuận Thiên (Heaven’s Will), after the Vietnamese Excalibur.
+The rebuilt shuttle was christened Thuận Thiên (Heaven’s Will), after the Vietnamese Excalibur. Its first test flight carried Forgrave Amalgamated Construction workers to Leverage Station, where Forgrave held an interior construction contract. [Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6)
 
 ### PsiComm Development Corporation
 
