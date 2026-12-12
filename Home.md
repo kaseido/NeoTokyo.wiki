@@ -19,7 +19,7 @@ CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek
 
 ## Earlier campaign · 2365
 
-- [Episode recaps](https://github.com/kaseido/NeoTokyo/wiki/Episode-Recaps) · [Cast](https://github.com/kaseido/NeoTokyo/wiki/People-(2365))
+- [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive) — episode recaps, the original cast, and NeoTokyo as it appeared in the earlier campaign.
 
 NeoTokyo also appeared in earlier Star Trek Adventures campaigns.
 
