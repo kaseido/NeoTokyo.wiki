@@ -23,6 +23,9 @@ CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek
 - [Save Us a Toast](https://bly-line-save-us-a-toast.loneswan5.chatgpt.site/) — Lane and Madison’s wedding website.
 - [The Bly Line](https://theblyline.pika.page/posts) — Lane Bly’s in-world publication.
 
+- [CyberTrek, The Musical](https://suno.com/playlist/edb60404-7274-4eed-a5da-1b1b0cd11de1) — Grace Aeon’s CyberTrek playlist on Suno.
+- [Adventure Pays](https://suno.com/song/792a0d76-cc8b-40aa-98e7-1cfd156c4ff9) — Kas’s theme for *Polly Roger & the Plunderbunny*.
+
 ## Earlier campaign · 2365
 
 - [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive) — episode recaps, the original cast, and NeoTokyo as it appeared in the earlier campaign.
