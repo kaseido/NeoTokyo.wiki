@@ -107,6 +107,8 @@
 [Session 1: Death and Taxes](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Death-and-Taxes)
 
 # Digit Alice and the Jade Dragonfly
+
+[Alice Digitalice](https://github.com/kaseido/NeoTokyo/wiki/Alice-Digitalice) · Character profile
 [Session 9: Smells Like Fish](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-Smells-Like-Fish)
 
 [Session 7: High Fashion Fishing](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-High-Fashion-Fishing)
