@@ -20,7 +20,7 @@ The first NeoTokyo campaign follows Carbide, Paragon, Starscream, and Virago in 
 
 ## Factions and organizations
 
-- [Archived Faction Directory](https://github.com/kaseido/NeoTokyo/wiki/Archived-Faction-Directory) · Earlier listings for institutions, corporations, gangs, universities, and faiths.
+- [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions) · An archived reference for local institutions and independent groups.
 
 ## From 2365 to 2380
 
