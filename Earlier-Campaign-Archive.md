@@ -18,6 +18,10 @@ The first NeoTokyo campaign follows Carbide, Paragon, Starscream, and Virago in 
 - [Shimizu University](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-University) and [the Smoking Gnu](https://github.com/kaseido/NeoTokyo/wiki/The-Smoking-Gnu) · Research and social life around Shimizu before the bombardment.
 - [The Fourth Interstellar](https://github.com/kaseido/NeoTokyo/wiki/The-Fourth-Interstellar) · The movement behind the original crew, including what happened to it after 2365.
 
+## Factions and organizations
+
+- [Archived Faction Directory](https://github.com/kaseido/NeoTokyo/wiki/Archived-Faction-Directory) · Earlier listings for institutions, corporations, gangs, universities, and faiths.
+
 ## From 2365 to 2380
 
 - [The Tsuis](https://github.com/kaseido/NeoTokyo/wiki/The-Tsuis) · The Rackham identities and the path from BADI to Avant.
