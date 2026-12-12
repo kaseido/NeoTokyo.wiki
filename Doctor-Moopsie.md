@@ -1,13 +1,19 @@
-![](https://github.com/kaseido/NeoTokyo/blob/main/flamingo%20grievous.jpg)
+Doctor Moopsie is a physician to the [Clowder](https://github.com/kaseido/NeoTokyo/wiki/Cats), [Rina’s](https://github.com/kaseido/NeoTokyo/wiki/Bombalurina) childhood doctor, and co-director of DeepLab R&D with [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie). She currently inhabits the synthetic body of her late wife, Flamingo Grievous.
 
-Yes, she's an actual MD, one of the last awarded by Shimizu U. before the kaboom. She was Rina's pediatrician. 
+![Flamingo Grievous’s synthetic body, now inhabited by Doctor Moopsie](https://github.com/kaseido/NeoTokyo/blob/main/flamingo%20grievous.jpg)
 
-## Currently Co-Director, DeepLab R&D
+## The Clowder’s doctor in the Wreck
 
-## Formerly Doctor to the Clowder, The Wreck 
+Moopsie earned one of the last medical degrees awarded by [Shimizu University](https://github.com/kaseido/NeoTokyo/wiki/Shimizu-University) before its destruction. She lived with the local Colony and kept a well-equipped operating theater tucked away in the Wreck. Her original body had extensive feline modifications, including razor claws and a catbrain emulator. When Lane asked if she trusted Moopsie, Rina said, “She’s my doctor! She did my ears!” The crew saw her at work after a run-in with a Nomad gang, when Moopsie patched up Rina and herself in her surgery. [PsPsPs](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-PsPsPs) · [MIRU MIRU on the Wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall)
 
-No fixed abode: lived with the local Colony, but had a superb operating theater tucked away in the Wreck, which was sold to The Shadow Barker in return for intel on Dekyan Zhukov's whereabouts. 
+## Flamingo Grievous and Alice Digitalice
 
-Once a human with heavy feline mods, including razor claws and, of course, an onboard catbrain emulator, she had Nymphie transplant her brain and spinal cord into the synthetic body of her deceased partner, Flamingo Grievous, who was killed by Netwatch. Nobody at the time thought this was a bad, or particularly insane, idea. 
+Flamingo, a sculptor who worked with scrapyard metal, made contact with the emergent AI Alice Digitalice and gave a kernel of Alice room in her synthetic body. Moopsie introduced her to [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev), who worked with Flamingo and Alice on the Dragonfly failsafe. After Netwatch killed Flamingo, Moopsie hoped some trace of her wife might still be there. At her request, Nymphie transferred Moopsie’s brain and spinal cord into Flamingo’s body. Moopsie ended up sharing the body with a kernel of Alice, who could speak through her with her permission. [MIRU MIRU on the Wall](https://github.com/kaseido/NeoTokyo/wiki/Session-4:-MIRU-MIRU-on-the-wall) · [Death and Taxes](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Death-and-Taxes) · [A Four-Hour Tour](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-A-Four%E2%80%90Hour-Tour)
 
-Currently waiting on the force-cloning of a feline/human hybrid body, to get back to herself and stop sharing a mind with the AI Alice. 
+## Zhukov, Kniffin, and DeepLab
+
+After the attack on the Haiphong Colony, Moopsie traded her clinic to the Shadow Barker for information on [Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov). Lane arranged care through the Horizon Group, and [Dr. Zuri Kniffin](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Zuri-Kniffin) became Moopsie’s psychiatrist. Kniffin accompanied her into the field and helped her through periods when sharing a body with Alice became especially difficult. [Running the Tap](https://github.com/kaseido/NeoTokyo/wiki/Session-Eight:-Running-The-Tap) · [Kraken Right Along](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along)
+
+Meeting Shiori, a feline-human hybrid, gave Moopsie a reason to ask for a lab again. She missed being a cat and wanted a body of her own. Lane pitched the research to Tiffany’s company. After Zhukov’s fall, his undersea site became a research and care facility for the merkraken, and Moopsie and Nymphie took on the co-directorship of DeepLab R&D at Fusion Solutions, a [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) subsidiary. The hybrid body she wants is still pending in the available recaps. [Sub Rosa](https://github.com/kaseido/NeoTokyo/wiki/Session-15:-Sub-Rosa) · [Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6) · [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1)
+
+Moopsie stayed at the Drift house with Kniffin for a time and arranged a security test before she left. On her last morning there, Rina curled up in her lap, and Moopsie scratched her ears. Lane gave Rina a painting of the two of them together. [Home Sweet Home](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Home-Sweet-Home) · [Home Field Advantage](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Home-Field-Advantage)
