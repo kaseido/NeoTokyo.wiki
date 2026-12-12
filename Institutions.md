@@ -1,7 +1,5 @@
 # Institutions
 
-## [Sovs](https://github.com/kaseido/4thInternational/wiki/Sovs)
-
 ## [Netwatch](https://github.com/kaseido/4thInternational/wiki/Netwatch)
 
 ## [Religions and Temples](https://github.com/kaseido/4thInternational/wiki/Religions-and-Temples)
