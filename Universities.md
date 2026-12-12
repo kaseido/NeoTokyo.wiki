@@ -7,8 +7,6 @@
 
 ## Ishikawa University
 
-Rivals of SU: open warfare is a popular student pastime. Tends to draw more offwolders than SU. 
-
 Located in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City). 
 
 Professor Matsuoka Tomiichi, fashion historian.
@@ -25,6 +23,6 @@ Highly respected programs in media and creative writing, with a substantial offw
 
 The original; the [Earth campus](https://memory-alpha.fandom.com/wiki/Pennington_School) is a lamestream branch. 
 
-## Shenzen University
+## Shenzhou University
 
-[Shenzen](https://github.com/kaseido/NeoTokyo/wiki/Shenzen) University has a galactic reputation in the marine sciences, from biology to weather modification to naval architecture, and its researchers consult far afield, particularly with chilly but un-frozen Andorian colony worlds.
+[Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou) University has a galactic reputation in the marine sciences, from biology to weather modification to naval architecture, and its researchers consult far afield, particularly with chilly but un-frozen Andorian colony worlds.
