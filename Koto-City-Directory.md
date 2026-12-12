@@ -56,13 +56,13 @@ Japanese/Mexican fusion, owned and operated by the [Crown In Exile](https://gith
 Goth club, a favorite of Cydonia's. 
 
 ### Dead But Dreaming
-Unofficial HQ of the [Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand). 
+Unofficial HQ of the [Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand). Lane’s team negotiated their move against the Rollers on Old Dome Level 9 here. [Fashion Crimes](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-four--fashion-crimes)
 
 ## Bars
 
 ### Dragonfly Alice
 
-Very quiet bar owned by the Wo Shing Wo. 
+A quiet Wo Shing Wo bar in Little Tangshan. Lane first met Kimi and Brax there when Cydonia Wren hired their team to protect the Romulan couture show. The bar later became the starting point for Tardis Oh’s search for the missing AI Digit Alice. [Dragonfly Alice](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-zero--dragonfly-alice) · [Above, Mountain; Below, Water](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Above,-Mountain;-Below,-Water)
 
 ### The Lamb & Vulcan
 
