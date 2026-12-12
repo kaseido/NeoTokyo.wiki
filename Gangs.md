@@ -1,5 +1,7 @@
 # Gangs
 
+*Archived reference from the [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive).*
+
 ## [Triads](https://github.com/kaseido/NeoTokyo/wiki/Triads)
 
 ## The Orion Syndicate
