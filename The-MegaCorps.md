@@ -16,4 +16,4 @@ The Temporary Committee came to power after the wars of the 2330s. It became the
 
 - [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) broke up after the Committee dissolved. Nguyen Acquisitions bought [Avant Specialized Services](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#avant-specialized-services) from the breakup.
 - Lavigne Engineering Group was destroyed in the Breen bombardment of [Lavigne Arcology](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Arcology). Its subsidiaries included [Lavigne Aerospace](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Aerospace-Group), which made spaceplanes, and Allers Nautical Engineering, which made submersibles.
-- Wu Media Global was absorbed by [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) in a leveraged buyout in 2367.
+- Wu Media Global was absorbed by [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire#wu-media-global) in a leveraged buyout in 2367.
