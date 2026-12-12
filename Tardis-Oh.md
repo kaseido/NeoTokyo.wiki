@@ -9,3 +9,5 @@ Tardis hired Lane’s new crew to find the missing AI now known as [Alice Digita
 ## The household’s inquiry
 
 Lane still carries his marker. When she asked about [Sekushīna Meido!](https://github.com/kaseido/NeoTokyo/wiki/Sekush%C4%ABna-Meido!), Tardis explained that the agency’s reach meant any move would require approval above his level. He suggested inviting the Dragon Head to the wedding reception and using the occasion to speak with her directly. [Lane and Tardis at the Dragonfly Alice](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#lane-and-tardis-at-the-dragonfly-alice)
+
+In [They forgot you](https://github.com/kaseido/NeoTokyo/wiki/They-forgot-you), Tardis visits [Jiefan Hsao](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380)#jiefan-hsao) at TreeHouse and offers her a way back into the Wo Shing Wo.
