@@ -15,15 +15,15 @@ The Street Queens (and Kings, and Monarchs) are a gang of non-gender-conforming 
 Carbide did a solid for a member (Glory) on the Metro, who offered up contact information and a favor. 
 
 ## Fashies
-* > [Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
-* > [Whitebreads](https://github.com/kaseido/4thInternational/wiki/Whitebreads)
+* > [Rollers](https://github.com/kaseido/NeoTokyo/wiki/Rollers)
+* > [Whitebreads](https://github.com/kaseido/NeoTokyo/wiki/Whitebreads)
 * > [Identity (Fashie Movement)](https://github.com/kaseido/NeoTokyo/wiki/Identity-(Fashie-Movement))
-* > [Purity/Leviticans](https://github.com/kaseido/4thInternational/wiki/Purity-Leviticans)
-* > [Republic of Gilead](https://github.com/kaseido/4thInternational/wiki/Republic-of-Gilead)
-* > [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
-* > [Accelerationists](https://github.com/kaseido/4thInternational/wiki/Accelerationists)
-* > [Crown-In-Exile](https://github.com/kaseido/4thInternational/wiki/Crown-In-Exile)
-* > [Traditional Workers Party](https://github.com/kaseido/4thInternational/wiki/Traditional-Workers-Party)
+* > [Purity/Leviticans](https://github.com/kaseido/NeoTokyo/wiki/Purity-Leviticans)
+* > [Republic of Gilead](https://github.com/kaseido/NeoTokyo/wiki/Republic-of-Gilead)
+* > [Modekommand](https://github.com/kaseido/NeoTokyo/wiki/Modekommand)
+* > [Accelerationists](https://github.com/kaseido/NeoTokyo/wiki/Accelerationists)
+* > [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile)
+* > [Traditional Workers Party](https://github.com/kaseido/NeoTokyo/wiki/Traditional-Workers-Party)
 
 ## Night Witches (Nochny Vedni) (2363)
 
@@ -39,7 +39,7 @@ Still largely unknown to the Team. Vir's sister is a Sailor Jupiter with them. A
 
 ## Princesses (2363)
 
-"Snow" is [Antoine le Tellier-St. Pierre](https://github.com/kaseido/4thInterstellar/wiki/Antoine-le-Tellier-St.-Pierre)'s agent, and in command of a squad, both combat and support. They've got "Mandalorian" combat kit - a lot heavier than the usual street gang knives and cheap SMGs. Interesting. 
+"Snow" is [Antoine le Tellier-St. Pierre](https://github.com/kaseido/NeoTokyo/wiki/Antoine-le-Tellier-St.-Pierre)'s agent, and in command of a squad, both combat and support. They've got "Mandalorian" combat kit - a lot heavier than the usual street gang knives and cheap SMGs. Interesting. 
 
 ## The Napalm Freaks (2363)
 
