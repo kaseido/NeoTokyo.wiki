@@ -22,6 +22,7 @@ The first NeoTokyo campaign follows Carbide, Paragon, Starscream, and Virago in 
 
 - [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions) · An archived reference for local institutions and independent groups.
 - [Gangs](https://github.com/kaseido/NeoTokyo/wiki/Gangs) · Street gangs and crews from the first campaign, including the Sailor Scouts and Street Queens.
+- [Religions and temples](https://github.com/kaseido/NeoTokyo/wiki/Religions-and-Temples) · The earlier campaign’s religious groups and places of worship.
 
 ## From 2365 to 2380
 
