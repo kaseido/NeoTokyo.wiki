@@ -1,4 +1,5 @@
-![](https://github.com/kaseido/NeoTokyo/blob/main/Tragic%20Aspect.jpeg)
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/Tragic%20Aspect.jpeg" alt="Portrait of Tragic Aspect" width="320">
+
 Age 32. 
 
 ## Currently
