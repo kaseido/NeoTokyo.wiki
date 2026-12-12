@@ -2,7 +2,7 @@
 
 **Tsarina of Imperial Rus’, reigning as Ekaterina VII.** Known to the crew as Kat.
 
-![Yekaterina Volkova](https://raw.githubusercontent.com/kaseido/NeoTokyo/refs/heads/main/hthjtyuyuyuyuyuyuy.jpg)
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-yekaterina-volkova.png" alt="Tsarina Yekaterina Volkova" width="320">
 
 ## Before the throne
 
