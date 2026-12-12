@@ -21,7 +21,7 @@ A name index for the [Cats](https://github.com/kaseido/NeoTokyo/wiki/Cats) of Ne
 | [Swizzle](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou) | Bengal cat introduced as a Clowder business representative in Shenzhou, as described in inter-session discussion. |
 | [Thunderpaw](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Death-and-Taxes) | One of Rina's adoptive parents, listed as CEO Thunderpaw on the preliminary wedding list. The family scene identifies the parents by role. |
 | [Trance](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Shopping-and-Shipping) | Scout kitten who stayed behind to watch the Lavigne warehouse. Survived and identified the unit behind the Haiphong attack. |
-| [Yori](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along) | **Florian Bathory's kitten.** Kaito recommends Yori at the Drift colony warehouse. Yori climbs straight onto Florian's shoulder, claws and all. |
+| [Yori](https://github.com/kaseido/NeoTokyo/wiki/Session-14:-Kraken-Right-Along) | **[Florian Bathory](https://github.com/kaseido/NeoTokyo/wiki/Florian-Bathory)’s kitten.** Kaito recommends Yori at the Drift colony warehouse. Yori climbs straight onto Florian's shoulder, claws and all. |
 | [Zubylev](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Death-and-Taxes) | Rina's other adoptive parent, named alongside Thunderpaw on the preliminary wedding list. |
 
 ## 2365
