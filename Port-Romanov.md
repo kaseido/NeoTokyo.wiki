@@ -4,7 +4,7 @@ Port Romanov is the capital and largest city of [Imperial Rus’](https://github
 
 The city is laid out in concentric rings in the manner of Moscow, with the river dividing it and the Novy Kreml at its center. See the [continental atlas](https://github.com/kaseido/NeoTokyo/wiki/General-Background#shenzhou-and-kutuzov-bay) for the two ports and their approaches.
 
-Home to the [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile), the royal family and state administration of Imperial Rus’. The Crown has long been a rallying point in the corporate territories for a broad range of fascists, Russian ethno-nationalists, Medieval/Renaissance larpers, Dark Enlightenment, and meme-making weirdos. Frequent sponsored shindigs blurring the line between Imperial Ball larp and recruitment into the Okhrana.  
+Home to the [Crown-In-Exile](https://github.com/kaseido/NeoTokyo/wiki/Crown%E2%80%90In%E2%80%90Exile), the royal family and state administration of Imperial Rus’.  
 
 ## Landing Park
 
