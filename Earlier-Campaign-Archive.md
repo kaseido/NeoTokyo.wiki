@@ -27,4 +27,5 @@ The first NeoTokyo campaign follows Carbide, Paragon, Starscream, and Virago in 
 - [The Tsuis](https://github.com/kaseido/NeoTokyo/wiki/The-Tsuis) · The Rackham identities and the path from BADI to Avant.
 - [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev) and [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie) · The Shimizu cat research and where their work took them next.
 - [Old Dome](https://github.com/kaseido/NeoTokyo/wiki/Old-Dome) · Compare the [2365](https://github.com/kaseido/NeoTokyo/wiki/Key-Places-In-Old-Dome-(2365)) and [2380](https://github.com/kaseido/NeoTokyo/wiki/Key-Places-In-Old-Dome-(2380)) directories.
+- [The Continuing Committee and its aftermath](https://github.com/kaseido/NeoTokyo/wiki/The-MegaCorps) · Corporate power, the dissolution of the Committee, and what happened to its former members.
 - [History and governance](https://github.com/kaseido/NeoTokyo/wiki/History) · The war and political changes between the campaigns.
