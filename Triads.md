@@ -6,7 +6,7 @@ Structure:
 
 ## The Yellow Sand Society
 
-The very black ops branch of the Triads: their cover is a standard Sov: insurance + security. 
+The very black ops branch of the Triads: their cover is an insurance and security outfit. 
 
 ## [Wo Shing Wo](https://en.wikipedia.org/wiki/Wo_Shing_Wo)
 
