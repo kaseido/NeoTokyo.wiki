@@ -2,8 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-polina-melnik.jpg" alt="Illustration of Polina Melnik in the Dome Demons workshop" width="320">
 
-*Portrait interpretation based on Polina’s Roll20 thumbnail.*
-
 ## Port Romanov
 
 While the doctors debated how to get out of their hotel, Polina proposed a fire alarm and a car. She got them away from their pursuers and then helped Butina prepare the device the team needed. She left with Butina and Markov after the escape to focus on the Demons’ season. [Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush)
