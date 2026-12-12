@@ -8,7 +8,7 @@ Can be induced to kit up and take on gangs who take themselves too seriously: fa
 
 They get along really well with the devotees of Coyote and Legba, and kind of shelter the handful of Discordians around, well aware of the irony of offering logistical help to chaos-worshippers. 
 
-They were their own [Sov](https://github.com/kaseido/4thInternational/wiki/Sovs) for a while, till people figured out that putting people who worship a chaos god in charge of paperwork was A Bad Idea. 
+They tried running their own administration for a while, till people figured out that putting people who worship a chaos god in charge of paperwork was A Bad Idea. 
 
 Jack 5parr0w, Old Dome "Breaker"
 
