@@ -1,3 +1,5 @@
+*2365 campaign reference. See the [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive) for the cast, episodes, and setting.*
+
 ## ACT THREE
 
 [Episode 35: The Festival of Firepower Job, Part 2](https://github.com/kaseido/4thInterstellar/wiki/Episode-35:-The-Festival-of-Firepower-Job,-Part-2)
