@@ -30,7 +30,7 @@ Located in an upper level of The Spire. Perhaps the best nouvelle-Japanese resta
 
 ## The Crimson Diner
 
-Classic 1950s diner in [Old Dome](https://github.com/kaseido/4thInternational/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. [Night](https://github.com/kaseido/4thInternational/wiki/Night) sometimes rents the back rooms for secure meetings. 
+Classic 1950s diner in [Old Dome](https://github.com/kaseido/NeoTokyo/wiki/Old-Dome). Real griddle and fry cooking, if replicated ingredients. [Night](https://github.com/kaseido/NeoTokyo/wiki/Night) sometimes rents the back rooms for secure meetings. 
 
 ## [Tatiana's](https://www.tatianasrestaurant.com/)
 
