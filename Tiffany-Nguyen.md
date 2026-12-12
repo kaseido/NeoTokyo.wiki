@@ -1,6 +1,6 @@
 Tiffany Nguyen is the CEO of [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions), a former member of the Continuing Committee, and a fixture of NeoTokyo’s celebrity press. She made her name young in [rollerball](https://github.com/kaseido/NeoTokyo/wiki/Rollerball) and built a portfolio that reaches from synthetic organs to fashion and orbital flight. Fast motorcycles are a personal enthusiasm. She knows them well enough to recognize one she shouldn’t ride.
 
-![Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/blob/main/Tiffany%20At%2040.png)
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-tiffany-nguyen.png" alt="Tiffany Nguyen" width="320">
 
 ## 2365 · Rollerball and Starscream
 
