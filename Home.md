@@ -31,4 +31,4 @@ CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek
 
 NeoTokyo also appeared in earlier Star Trek Adventures campaigns.
 
-![The Drift](https://github.com/kaseido/NeoTokyo/blob/main/Really%20The%20Drift.png?raw=true)
+[![NeoTokyo continental atlas showing Landfall Bay in the south, Imperial Rus’ in the north, and the Outback and Cupcake in the interior](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/NeoTokyo-Continental-Atlas.png)](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/NeoTokyo-Continental-Atlas.png)
