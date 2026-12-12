@@ -1,4 +1,4 @@
-![](https://github.com/kaseido/NeoTokyo/blob/main/Cydonia.jpg)
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/Cydonia.jpg" alt="Portrait of Cydonia Wren" width="320">
 
 Currently Visiting Professor of Fashion Design in the Romulan capital. 
 
