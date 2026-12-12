@@ -5,10 +5,22 @@
 
 ## Corporations and employers
 
-- [Major corporations](https://github.com/kaseido/NeoTokyo/wiki/The-MegaCorps) — the Continuing Committee, its former members, and the corporations that remain influential in 2380.
-- [TreeHouse](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse) — the Drift-based research and development company and its people.
-- [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) — entertainment, sports, and the businesses under the Mouse's umbrella.
-- [Cross & Signal Talent](https://github.com/kaseido/NeoTokyo/wiki/Cross-%26-Signal-Talent) — Miss Cross’s independent talent agency, representing Starscream and Jade Khansa.
+### The crew’s business ties
+
+- [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) — Tiffany Nguyen’s conglomerate. [TreeHouse](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse) is the crew’s research and security contact on the Drift. See also [Avant](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#avant-specialized-services), [DeepLab](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#fusion-solutions), and [Ong Troi Orbital](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#ong-troi-orbital).
+
+### Entertainment and talent
+
+- [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) — the Mouse’s entertainment empire, including Polly Roger’s.
+- [Cross & Signal Talent](https://github.com/kaseido/NeoTokyo/wiki/Cross-%26-Signal-Talent) — Miss Cross’s independent agency, representing Starscream and Jade Khansa.
+- [Sekushīna Meido!](https://github.com/kaseido/NeoTokyo/wiki/Sekush%C4%ABna-Meido!) — the agency that holds Miyu-7’s indenture and supplies household staff.
+
+### Companies in current stories
+
+- [NongHyup Financial Group](https://github.com/kaseido/NeoTokyo/wiki/NongHyup-Financial-Group) — Chairman Park’s bank and the family at the center of the Sea Orchid case.
+- [Novikov Integrated Solutions](https://github.com/kaseido/NeoTokyo/wiki/Koto-City#novikov-integrated-solutions) — the wedding security firm. Its client relations VP offered Rina an internship.
+- [Tower Global Communications](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#tower-calls-in-the-debt) — the telecom that pursued Rina after the Silverwake visit. See [Tamsyn’s findings](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#tamsyns-findings) for the judgment.
+- [Micronics Integrated Shipping Solutions](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#micronics-approaches-ryder) — the Shenzhou firm that approached Ryder in the Conti inquiry.
 
 ## Gangs and Triads
 
