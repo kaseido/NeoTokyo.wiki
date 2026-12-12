@@ -39,4 +39,4 @@
 
 - [The Clowder](https://github.com/kaseido/NeoTokyo/wiki/Cats#clowder) — cat colonies, FeliNet, and the cats' parliament, with a [named-cat roster](https://github.com/kaseido/NeoTokyo/wiki/Named-Cats).
 - [The Fourth Interstellar](https://github.com/kaseido/NeoTokyo/wiki/The-Fourth-Interstellar) — the organization behind the team in the earlier campaign.
-- [Religions and temples](https://github.com/kaseido/NeoTokyo/wiki/Religions-and-Temples) — faiths and religious organizations on NeoTokyo.
+- [The Church of the Outer Gods](https://github.com/kaseido/NeoTokyo/wiki/The-Church-of-the-Outer-Gods) — the Church’s corporate holdings, Old Dome operations, and loss of state power in Imperial Rus’.
