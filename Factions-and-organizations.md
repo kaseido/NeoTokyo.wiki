@@ -1,7 +1,7 @@
 ## Government and security
 
 - [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions) — public institutions, local organizations, and independent groups.
-- [Netwatch](https://github.com/kaseido/NeoTokyo/wiki/Netwatch) — the Federation network watchdog and its role on NeoTokyo.
+- [Netwatch](https://github.com/kaseido/NeoTokyo/wiki/Netwatch) — the Federation-backed watchdog expelled in 2380 and the facilities it left behind.
 - [History and governance](https://github.com/kaseido/NeoTokyo/wiki/History) — planetary government and the political changes that shaped it.
 
 ## Corporations and employers
