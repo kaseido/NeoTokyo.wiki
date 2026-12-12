@@ -5,7 +5,7 @@ Find people by the group the crew knows them through. For background on those gr
 - <a name="dr-madison"></a>**[Dr. Madison](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Madison)** · Lane's fiancée. A mermaid and TreeHouse oceanographer specializing in metallurgy and deep-sea construction.
 - **[Miyu-7](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#all-hands-at-the-drift-house)** · Household staff through Sekushīna Meido! Her extra shifts and plans for a synth body prompted Lane to look into the agency.
 - **[Randa Maxess](https://github.com/kaseido/NeoTokyo/wiki/Randa-Maxess)** · Rina’s friend from Midnight Mayhem and her partner in the Tower Global Communications job.
-- **[Tamsyn Bancroft](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake)** · The household accountant. She drew up the wedding financing proposal and flagged the unexpected deposit in the [Conti investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation).
+- **[Tamsyn Bancroft](https://github.com/kaseido/NeoTokyo/wiki/Tamsyn-Bancroft)** · The household accountant. She drew up the wedding financing proposal and flagged the unexpected deposit in the [Conti investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation).
 - **[YuYu](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#premiere-night-at-polly-rogers)** · Household staff through Sekushīna Meido! She learned to read from Polly Roger and got the whole house to go to the premiere.
 
 ## Drift neighborhood
@@ -21,7 +21,7 @@ Find people by the group the crew knows them through. For background on those gr
 ## Nguyen Acquisitions, TreeHouse, and former BADI
 
 - **[Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen)** · Corporate patron and Dome Demons owner. She hired Ryder and backed the crew's work against Zhukov.
-- **[Eloise](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall)** · Tiffany's close associate and a regular point of contact for the crew. Helped bring the Sea Orchid affair to a resolution.
+- **[Eloise Zemke](https://github.com/kaseido/NeoTokyo/wiki/Eloise-Zemke)** · Tiffany’s executive assistant and the crew’s point of contact at Nguyen Acquisitions. Helped bring the Sea Orchid affair to a resolution.
 - **[Da Tsui](https://github.com/kaseido/NeoTokyo/wiki/Da-Tsui) and [Hua Tsui](https://github.com/kaseido/NeoTokyo/wiki/Hua-Tsui)** · Business and information brokers with BADI history. Represented Tiffany's interests at the [wedding security meeting](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#wedding-security-in-finlandia).
 - **[Florian Bathory](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse#florian-bathory-chief-of-security)** · TreeHouse security chief and a contact on the Sea Orchid case. Kaito matched him with [Yori](https://github.com/kaseido/NeoTokyo/wiki/Named-Cats).
 - **[Quentin Calder](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse#quentin-calder-analyst)** · TreeHouse security analyst. Helped the crew trace Zhukov's undersea operation.
