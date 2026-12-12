@@ -4,8 +4,14 @@ Find people by the group the crew knows them through. For background on those gr
 
 - <a name="dr-madison"></a>**[Dr. Madison](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Madison)** · Lane's fiancée. A mermaid and TreeHouse oceanographer specializing in metallurgy and deep-sea construction.
 - **[Miyu-7](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#all-hands-at-the-drift-house)** · Household staff through Sekushīna Meido! Her extra shifts and plans for a synth body prompted Lane to look into the agency.
+- **[Randa Maxess](https://github.com/kaseido/NeoTokyo/wiki/Randa-Maxess)** · Rina’s friend from Midnight Mayhem and her partner in the Tower Global Communications job.
 - **[Tamsyn Bancroft](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake)** · The household accountant. She drew up the wedding financing proposal and flagged the unexpected deposit in the [Conti investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation).
 - **[YuYu](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#premiere-night-at-polly-rogers)** · Household staff through Sekushīna Meido! She learned to read from Polly Roger and got the whole house to go to the premiere.
+
+## Drift neighborhood
+
+- **[Mei “Miso” Alvarez and Viktor “Vik” Sato](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#the-crews-neighborhood)** · The crew’s baristas at the Dead Drop.
+- **[Kai “Squid” Moreno and Dr. Mstislav “Misty” Chen](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#the-crews-neighborhood)** · The household knows Kai through food deliveries and Chen through his care for Rina and Ryder.
 
 ## NeoTokyo government and Netwatch
 
@@ -21,12 +27,17 @@ Find people by the group the crew knows them through. For background on those gr
 - **[Quentin Calder](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse#quentin-calder-analyst)** · TreeHouse security analyst. Helped the crew trace Zhukov's undersea operation.
 - **[Dekyan Zhukov](https://github.com/kaseido/NeoTokyo/wiki/Dekyan-Zhukov)** · Former BADI executive who built up his own operation after the Continuing Committee fell. **Deceased** by the end of [Clash of Titans](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6).
 
+## Koto City contacts and rollerball
+
+- **[Novikov Integrated Solutions](https://github.com/kaseido/NeoTokyo/wiki/Koto-City#novikov-integrated-solutions)** · Ceridwen Melchor, Leonid Klymenko, and Liam Kehoe. The crew knows NIS through Silverwake and the wedding. Ceridwen offered Rina an internship.
+- **[Dome Demons](https://github.com/kaseido/NeoTokyo/wiki/Rollerball#dome-demons)** · Kolya Markov manages the team, Dr. Zina Butina is his psychiatrist, and Polina Melnik is the Demons’ star player.
+
 ## DeepLab and the Wreck
 
 - **[Nymphie (Kylie Bentzen)](https://github.com/kaseido/NeoTokyo/wiki/Nymphie)** · DeepLab R&D co-director, formerly a synth surgeon in the Wreck. Longtime cat uplifter who assessed Bystry.
 - **[Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie)** · DeepLab R&D co-director and former doctor to the Clowder in the Wreck. Rina's childhood physician.
 - **[Dr. Zuri Kniffin](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Zuri-Kniffin)** · Horizon Group psychiatrist assigned to Moopsie. A diver and motorcyclist who challenged Ryder to a midnight race.
-- <a name="liv"></a>**[Liv](https://github.com/kaseido/NeoTokyo/wiki/Nymphie#liv)** · Nymphie's trusted courier in the Sprawl. She gave up trying to make “the Deliverator” happen. If you need a kidney in fifteen minutes, she's still the person to call.
+- <a name="liv"></a>**[Liv](https://github.com/kaseido/NeoTokyo/wiki/Nymphie#2380--the-wreck-and-the-clowder)** · Nymphie's trusted courier in the Sprawl. She gave up trying to make “the Deliverator” happen. If you need a kidney in fifteen minutes, she's still the person to call.
 
 ## Imperial Rus’
 
@@ -49,7 +60,6 @@ Find people by the group the crew knows them through. For background on those gr
 
 ## Independent and professional contacts
 
-- **[Ceridwen Melchor](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#ceridwens-offer-and-the-port-romanov-colony)** · VP of Client Relations at Novikov Integrated Solutions. Met the household through the wedding and offered Rina an internship.
 - **[Deadman](https://github.com/kaseido/NeoTokyo/wiki/Deadman)** · Netrunner whose evidence helped expose the BADI–Amasov conspiracy. Reported killed outside Kimi's clinic.
 - <a name="nanheen-reel"></a>**[Nanheen Reel](https://github.com/kaseido/NeoTokyo/wiki/Koto-City-Directory#radiant-impressions)** · Nonbinary, unjoined Trill proprietor of Radiant Impressions, a boutique for offworld couture. They do **not** stock raincoats.
 - **[Tovrin](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Wedding-Infrastructure#tovrin)** · The wedding planner at Common Ground Events.
