@@ -12,7 +12,7 @@ Marine biologist
 ## R&D
 ### Dr. Madison
 
-Oceanographer specializing in metallurgy
+[Dr. Madison](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Madison) is an oceanographer specializing in metallurgy for deep-sea construction.
 
 ### Flipper
 Undersea engineering
