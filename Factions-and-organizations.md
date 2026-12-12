@@ -1,7 +1,6 @@
 ## Government and security
 
 - [Institutions](https://github.com/kaseido/NeoTokyo/wiki/Institutions) — public institutions, local organizations, and independent groups.
-- [Sovs](https://github.com/kaseido/NeoTokyo/wiki/Sovs) — NeoTokyo's local sovereign jurisdictions.
 - [Netwatch](https://github.com/kaseido/NeoTokyo/wiki/Netwatch) — the Federation network watchdog and its role on NeoTokyo.
 - [History and governance](https://github.com/kaseido/NeoTokyo/wiki/History) — planetary government and the political changes that shaped it.
 
@@ -10,6 +9,7 @@
 - [Major corporations](https://github.com/kaseido/NeoTokyo/wiki/The-MegaCorps) — the Continuing Committee, its former members, and the corporations that remain influential in 2380.
 - [TreeHouse](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse) — the Drift-based research and development company and its people.
 - [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) — entertainment, sports, and the businesses under the Mouse's umbrella.
+- [Cross & Signal Talent](https://github.com/kaseido/NeoTokyo/wiki/Cross-%26-Signal-Talent) — Miss Cross’s independent talent agency, representing Starscream and Jade Khansa.
 
 ## Gangs and Triads
 
