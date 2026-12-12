@@ -1,5 +1,7 @@
 *Engineer, hardware specialist, and co-driver.*
 
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-erissa-rook.jpg" alt="Erissa Rook outside the Drift house" width="420">
+
 [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
 
 ## Background
