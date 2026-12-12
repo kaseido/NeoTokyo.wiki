@@ -60,7 +60,7 @@ Find people by the group the crew knows them through. For background on those gr
 
 - **[Professor Evelyn Granger](https://github.com/kaseido/NeoTokyo/wiki/Professor-Evelyn-Granger)** · Fashion and bodily adornment design chair and Tragic Aspect's former mentor.
 - **[Cydonia Wren](https://github.com/kaseido/NeoTokyo/wiki/Cydonia-Wren)** · Fashion marketing and communications professor. Knows Bruce Yokohama from way back and has ties to the Wo Shing Wo.
-- **[Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)** · KIFD alum and adjunct instructor, jewelry designer, and Chance’s sister. She lost her jewelry store after her insurance scam fell apart and chose indenture to Chance over penal servitude.
+- **[Tragic Aspect](https://github.com/kaseido/NeoTokyo/wiki/Tragic-Aspect)** · KIFD alum, jewelry designer, and Chance’s sister. She lost her jewelry store after her insurance scam fell apart and chose indenture to Chance over penal servitude.
 
 ## Independent and professional contacts
 
