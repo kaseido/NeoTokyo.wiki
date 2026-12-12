@@ -16,8 +16,6 @@ A consortium of the largest corporations formed an executive board, "The Tempora
 
 As the Temporary Committee consolidated power, it abolished most of the public institutions previously run by the central government. 
 
-[The sov system](https://github.com/kaseido/NeoTokyo/wiki/Sovs) arose as a bottom-up equivalent to corp benefit packages, and the corps quickly took advantage of the new system, formalizing it and encouraging the spread of "features" like exit visas and termination agreements. 
-
 The Temporary Committee did continue to run and maintain The Metro in excellent condition, as it connected the centers of power around NeoTokyo Bay. The maglev train network leading into the interior was turned over to a nonprofit, which has mostly kept it running. 
 
 # The Dominion War/The Last Uprising (2374-76)
