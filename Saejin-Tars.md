@@ -1,6 +1,6 @@
 **Saejin Tars** is a senior investigator with the Federation’s Department of Temporal Investigations. [Stridev](https://github.com/kaseido/NeoTokyo/wiki/Stridev) called her in after finding a temporal data relay in the device recovered during the Sea Orchid investigation. They briefed the crew over drinks and fudge at the Dead Drop. Saejin wanted [Florian Bathory](https://github.com/kaseido/NeoTokyo/wiki/Florian-Bathory) read in so she could work with local security and arrange a cover story. [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers)
 
-<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-saejin-tars.jpg" alt="Saejin Tars in a cream suit on a city street" width="320">
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-saejin-tars-dti.jpg" alt="Saejin Tars seated at the Dead Drop Café with a boba tea" width="320">
 
 ## The Sea Orchid
 
