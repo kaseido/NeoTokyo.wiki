@@ -18,7 +18,7 @@ Zhua Tsi-Na is the leader of the Wo Shing Wo group of the Triad.
 
 ### The White Paper Fan (Administrator)
 
-Tardis Oh is the White Paper Fan - the Administrator - of the Wo Shing Wo.  He's - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren.
+[Tardis Oh](https://github.com/kaseido/NeoTokyo/wiki/Tardis-Oh) is the White Paper Fan - the Administrator - of the Wo Shing Wo.  He's - odd, but something like a family good luck charm, especially after that incident involving Cydonia Wren.
 
 See [Lane and Tardis at the Dragonfly Alice](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#lane-and-tardis-at-the-dragonfly-alice) for their conversation about the wedding reception and the [Sekushīna Meido! investigation](https://github.com/kaseido/NeoTokyo/wiki/Sekush%C4%ABna-Meido!).
 
