@@ -8,6 +8,8 @@ Indentured to her sister Chance after the collapse of her plot to defraud her in
 Will be enrolling in a PhD program in applied ethics as a condition of avoiding a labor camp. 
 
 
+See [Financial Aspects](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-seven--financial-aspects) for the confrontation at Chance’s apartment and the deal the sisters reached.
+
 ## Formerly
 
 Owner of Tragic, a high-end jewelry and body art boutique in [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City), featuring quite a bit of her own work. 
