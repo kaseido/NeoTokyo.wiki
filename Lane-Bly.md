@@ -1,5 +1,7 @@
 *Investigative reporter, fashion writer, and author of The Bly Line.*
 
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-lane-bly.png" alt="Lane Bly on a balcony overlooking NeoTokyo" width="320">
+
 [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
 
 ## Background
