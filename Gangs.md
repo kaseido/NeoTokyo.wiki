@@ -17,7 +17,7 @@ Carbide did a solid for a member (Glory) on the Metro, who offered up contact in
 ## Fashies
 * > [Rollers](https://github.com/kaseido/4thInternational/wiki/Rollers)
 * > [Whitebreads](https://github.com/kaseido/4thInternational/wiki/Whitebreads)
-* > [Identity](https://github.com/kaseido/4thInternational/wiki/Identity)
+* > [Identity (Fashie Movement)](https://github.com/kaseido/NeoTokyo/wiki/Identity-(Fashie-Movement))
 * > [Purity/Leviticans](https://github.com/kaseido/4thInternational/wiki/Purity-Leviticans)
 * > [Republic of Gilead](https://github.com/kaseido/4thInternational/wiki/Republic-of-Gilead)
 * > [Modekommand](https://github.com/kaseido/4thInternational/wiki/Modekommand)
