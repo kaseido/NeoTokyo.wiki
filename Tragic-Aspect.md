@@ -14,17 +14,17 @@ See [Financial Aspects](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Rapto
 
 Owner of Tragic, a high-end jewelry and body art boutique in [Koto City](https://github.com/kaseido/NeoTokyo/wiki/Koto-City), featuring quite a bit of her own work. 
 
-[KIFD](https://github.com/kaseido/NeoTokyo/wiki/Universities#the-kaneko-institute-of-fashion-and-design) alum and adjunct instructor in entrepreneurship, a protege of Professor Granger.
+[KIFD](https://github.com/kaseido/NeoTokyo/wiki/The-Kaneko-Institute-of-Fashion-and-Design) alum and adjunct instructor in entrepreneurship, a protege of Professor Granger.
 
 ## Connections
 
 ### Cryptic Aspect
 
-Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2374)
+Father. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Aerospace-Group#exanic-engineering). (Deceased 2374)
 
 ### MaryLou Aspect
 
-Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/4thInternational/wiki/Corps#exanic-engineering). (Deceased 2374)
+Mother. Aerospace engineer for [Exanic Engineering](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Aerospace-Group#exanic-engineering). (Deceased 2374)
 
 ### [Chance Aspect](https://github.com/kaseido/NeoTokyo/wiki/Chance-Aspect)
 
@@ -32,4 +32,4 @@ Older sister, heavy-hitting academic. They don't really travel in the same circl
 
 ### Severe Aspect
 
-a [Whitebread](https://github.com/kaseido/4thInternational/wiki/Whitebreads) aerospace engineer working for [Lavigne Aerospace Group](https://github.com/kaseido/4thInternational/wiki/Corps#lavigne-aerospace-group).
+a [Whitebread](https://github.com/kaseido/NeoTokyo/wiki/Whitebreads) aerospace engineer working for [Lavigne Aerospace Group](https://github.com/kaseido/NeoTokyo/wiki/Lavigne-Aerospace-Group).
