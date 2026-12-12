@@ -1,5 +1,7 @@
 *Netrunner, household security specialist, and a Cat of the Clowder.*
 
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-bombalurina.png" alt="Bombalurina" width="320">
+
 [Player Characters (2380)](https://github.com/kaseido/NeoTokyo/wiki/Player-Characters-(2380))
 
 ## Background
