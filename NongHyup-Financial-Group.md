@@ -1,5 +1,9 @@
 # NongHyup Financial Group
 
+## 2380 · Chairman Park and the Sea Orchid
+
+Chairman Park Hyeon-joo heads NongHyup Financial Group. His great-grandmother helped establish the bank’s position on NeoTokyo. The Sea Orchid had been in the Park family since her time, which brought him into the inquiry aboard the Sullen Squall. [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers) · [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall)
+
 ## Odaiba Securities
 
 A major financial firm, based in [Odaiba](https://github.com/kaseido/4thInternational/wiki/Odaiba) but with ~~tentacles~~ branches everywhere. Does a lot of galactic currency arbitrage and real estate speculation.
