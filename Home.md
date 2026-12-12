@@ -17,6 +17,11 @@ CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek
 - [Factions and organizations](https://github.com/kaseido/NeoTokyo/wiki/Factions-and-organizations) — corporations, governments, Triads, universities, and the Clowder.
 - [Setting guide](https://github.com/kaseido/NeoTokyo/wiki/General-Background) — the continental atlas, regions, travel connections, and who governs where.
 
+## Player fiction
+
+- [They forgot you](https://github.com/kaseido/NeoTokyo/wiki/They-forgot-you) — Tardis Oh visits Jiefan at TreeHouse.
+- [The Noon Appointment](https://github.com/kaseido/NeoTokyo/wiki/The-Noon-Appointment) — Kira and Kat in the aftermath of the Imperial Rus’ succession crisis.
+
 ## Multimedia
 
 - [Novikov Integrated Solutions](https://novikov-integrated-solutions.johncartermcknight.chatgpt.site/) — the in-world NIS corporate site.
