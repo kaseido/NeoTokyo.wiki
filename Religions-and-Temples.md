@@ -1,3 +1,5 @@
+*Archived reference. Browse the [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive) for other first-campaign material.*
+
 ## [The Church of the Outer Gods](https://github.com/kaseido/4thInterstellar/wiki/The-Church-of-the-Outer-Gods)
 
 ## The Church of Loki/Liesmiths
