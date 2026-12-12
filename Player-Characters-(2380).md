@@ -24,6 +24,8 @@ Until recently a driver/bodyguard for the Wo Shing Wo Triad group. The team boug
 
 Slipped and fell from the roof of a luxury hotel while helping Rook escape, has been pieced back together better than ever.
 
+In [They forgot you](https://github.com/kaseido/NeoTokyo/wiki/They-forgot-you), Tardis Oh visits Jiefan while she’s training at TreeHouse.
+
 ## Six "Fennec" Williams
 
 ## Bedwyr "the Vole" Volante
