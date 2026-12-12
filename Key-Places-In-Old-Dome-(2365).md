@@ -1,3 +1,5 @@
+*Old Dome as it appeared in the earlier campaign. Browse the [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive) or compare the [2380 directory](https://github.com/kaseido/NeoTokyo/wiki/Key-Places-In-Old-Dome-(2380)).*
+
 # Neighborhoods
 
 ## [Heywood Heights](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights)
