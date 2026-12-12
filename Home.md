@@ -17,6 +17,12 @@ CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek
 - [Factions and organizations](https://github.com/kaseido/NeoTokyo/wiki/Factions-and-organizations) — corporations, governments, Triads, universities, and the Clowder.
 - [Setting guide](https://github.com/kaseido/NeoTokyo/wiki/General-Background) — the calendar, planetary system, history, and culture.
 
+## Multimedia
+
+- [Novikov Integrated Solutions](https://novikov-integrated-solutions.johncartermcknight.chatgpt.site/) — the in-world NIS corporate site.
+- [Save Us a Toast](https://bly-line-save-us-a-toast.loneswan5.chatgpt.site/) — Lane and Madison’s wedding website.
+- [The Bly Line](https://theblyline.pika.page/posts) — Lane Bly’s in-world publication.
+
 ## Earlier campaign · 2365
 
 - [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive) — episode recaps, the original cast, and NeoTokyo as it appeared in the earlier campaign.
