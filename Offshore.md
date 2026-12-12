@@ -1,8 +1,12 @@
 # Offshore: Islands, Sea Platforms, and Undersea Locations
 
-### [Odaiba Island ](https://github.com/kaseido/4thInternational/wiki/Odaiba-Island)
+### [Odaiba Island](https://github.com/kaseido/NeoTokyo/wiki/Odaiba-Island)
 
-### [The Drift (formally the Myatna-Nyseth Drift Arcology}](https://github.com/kaseido/4thInternational/wiki/Myatna-Nyseth-Drift-Arcology)
+### [The Drift (Myatna-Nyseth Drift Arcology)](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology)
+
+### DeepLab
+
+Zhukov’s former undersea base became a research and care facility for the merkraken. [Nymphie](https://github.com/kaseido/NeoTokyo/wiki/Nymphie) and [Doctor Moopsie](https://github.com/kaseido/NeoTokyo/wiki/Doctor-Moopsie) co-direct DeepLab R&D for [Fusion Solutions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#fusion-solutions). [Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6) · [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#bystrys-appointment-at-the-drift-house)
 
 ### Sado Island
 
