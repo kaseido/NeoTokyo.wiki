@@ -1,32 +1,27 @@
-# Cheerful Rodent Empire
+The **Cheerful Rodent Empire**, usually called **the Mouse**, is a NeoTokyo entertainment conglomerate with interests in music, talent representation, professional sports, resorts, and licensed merchandise. It claims parts of its prewar Earth media library under salvage rights. Its corporate motto is “Smile! It’s a Cheerful Rodent day!”
 
-Everything to separate tweens from money under one corporate roof. Continuity of ownership with any pre-WW3 Earth corporations strictly denied. Ownership of certain pre-WW3 media libraries claimed under rights of salvage, not authorship. Penalties for infringement may include, but not be limited to, significant kinetic enforcement. Smile! It's a Cheerful Rodent day!
+## 2380 · Resorts, performers, and the Drift
 
-## Wu Media Global 
-Producers/owners of [Happy Aura](https://github.com/kaseido/4thInternational/wiki/Happy-Aura), among many, many other media and celebrity properties. Based in [Koto City](https://github.com/kaseido/4thInternational/wiki/Koto-City).
+CRE owns the **Emerald Blossom Resort** on the Drift. Its CEO backed [Tiffany Nguyen](https://github.com/kaseido/NeoTokyo/wiki/Tiffany-Nguyen) at the press conference after Zhukov’s attack on the resort. A Mouse representative also attended the household’s wedding security meeting at Finlandia and floated sponsoring an ad wrap on the Ferengi Marauder. [Running the Tap](https://github.com/kaseido/NeoTokyo/wiki/Session-Eight:-Running-The-Tap) · [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#wedding-security-in-finlandia)
 
-## Big Time Sports
-
-It's time for the Big Time!
-
-OF COURSE you and your pals can play a pickup game of Murderball! The license is conveniently packaged in your kibble subscription. Just remember, if you violate the license terms - say by making your own gear - your food will be cancelled. Permanently. So when we remind you to only buy Big Time gear, we're just helping you keep food on the table, like any big brother would! 
-
-## [Rollerball Family Entertainment](https://github.com/kaseido/NeoTokyo/wiki/Rollerball)
-
-Generally believed to have been popular on Old Earth in the Eugenics Wars - Third World War era. A pro-sports mainstay on NeoTokyo for generations. 
-
-Teams field 10 players at a time: five strikers, three (motorcycle) drivers, and two catchers, on an oval rollerskating track. The goal is for the catchers to recover a steel ball shot out onto the track, hand it off to a striker, who has to get it into a small basket guarded by the opposing team, with the drivers acting as tugs and blockers. A fairly significant level of violence is encouraged. 
+The Mouse owns most of NeoTokyo’s talent agencies. Miss Cross turned down two buyout offers and kept [Cross & Signal Talent](https://github.com/kaseido/NeoTokyo/wiki/Cross-%26-Signal-Talent) independent. The firms still do business when CRE wants artists from her roster, which includes [Starscream](https://github.com/kaseido/NeoTokyo/wiki/Starscream) and Jade Khansa. [Cross & Signal Talent](https://github.com/kaseido/NeoTokyo/wiki/Cross-%26-Signal-Talent)
 
 ## Polly Roger and the Plunderbunny
 
-The Cheerful Rodent Empire's pirate serial has a themed restaurant on the Drift. Polly Roger's has climbable rigging, animatronic shoulder parrots with volume switches under their hats, and treasure-chest cocktails. At the premiere, guests had a pillow fight and a Premier Plunder Feast before the first screening of **The Mermaid's Ransom**. [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#premiere-night-at-polly-rogers)
+CRE’s pirate serial has a themed restaurant on the Drift. Polly Roger’s has climbable rigging, animatronic shoulder parrots with volume switches under their hats, and treasure-chest cocktails. YuYu learned to read from Polly Roger and brought the household to the premiere. They had a pillow fight and a Premier Plunder Feast before the first screening of **The Mermaid’s Ransom**. [Premiere night at Polly Roger’s](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2#premiere-night-at-polly-rogers)
 
-## Goody!
+## Wu Media Global
 
-IP enforcement arm: mostly they bust up unlicensed music stalls and braindance parlors, but they've got some heavy capacity. You never know when you might need a suborbital strike against movie pirates. 
+In the earlier campaign, **Wu Media Global** was the larger conglomerate and **Cheerful Rodent Empire** was one of its entertainment operations in Koto City. The old Wu directory also listed Big Time Sports. Wu was the parent company in the backstory of [Happy Aura](https://github.com/kaseido/NeoTokyo/wiki/Happy-Aura), and Starscream told the crew that Wu owned the name her parents gave her. In **2367**, CRE absorbed its former parent in a **leveraged buyout**. The corporate history records the result and year. It leaves the financing and the people behind the transaction unspecified. [The Hardball Job, Part 3](https://github.com/kaseido/NeoTokyo/wiki/Episode-Twelve:-The-Hardball-Job,-Part-3) · [The Continuing Committee and its aftermath](https://github.com/kaseido/NeoTokyo/wiki/The-MegaCorps#former-members-and-their-assets)
 
-## [Sekushīna Meido!](https://github.com/kaseido/4thInterstellar/wiki/Sekush%C4%ABna-Meido!)
+CRE already had operations of its own before the buyout. One of its subsidiaries, **RS Contracting**, signed Cinnamon Twirl under her original name after the Happy Aura bombing. The contract was how Starscream confirmed that Allspice was Twirly. **Masane Tsukayama**, a former CRE CEO, was identified as chairman emeritus when Starscream encountered him during the Romulan art job. She and Tiffany discussed going after Retirement Services and Big Time Sports. [The Spicy Job](https://github.com/kaseido/NeoTokyo/wiki/Episode-Twenty:-The-Spicy-Job) · [The Hi-Score Job, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Episode-Twenty-One:-The-Hi-Score-Job,-Part-One) · [The Six Little Romulans Job, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Episode-23:-The-Pint-Size-Job--The-Six-Little-Romulans-Job,-Part-One)
 
-## Tsakai Design
+## Big Time Sports
 
-Want your fashion licensed for replicators? You go through them. Don't worry, you'll probably still see a few NB in royalties even if you're not a major player. You could probably even count on covering your kibble budget. 
+Big Time Sports owns the [Rollerball](https://github.com/kaseido/NeoTokyo/wiki/Rollerball) league. It also sells licenses and gear for pickup Murderball, with the license bundled into kibble subscriptions. The league includes the Mouse’s own **Roaring Mouses**, alongside teams owned by other concerns. [Rollerball](https://github.com/kaseido/NeoTokyo/wiki/Rollerball)
+
+## Other operations
+
+- **Goody!** · CRE’s intellectual property enforcement arm. Its usual targets are unlicensed music stalls and braindance parlors, and it has the resources to escalate well beyond raids on shops.
+- **Tsakai Design** · Licenses fashion for replicators and pays royalties to designers.
+- [Sekushīna Meido!](https://github.com/kaseido/NeoTokyo/wiki/Sekush%C4%ABna-Meido!) · Concierge and maid agency listed in the corporate directory. The Drift household knows it as the holder of Miyu-7’s indenture.
