@@ -1,3 +1,5 @@
+*2365 campaign reference. See the [Earlier Campaign Archive](https://github.com/kaseido/NeoTokyo/wiki/Earlier-Campaign-Archive) for the cast, episodes, and setting.*
+
 ## [Antione le Tellier-St. Pierre](https://github.com/kaseido/NeoTokyo/wiki/Antoine-le-Tellier-St.-Pierre)
 
 ## [Bai Wen-Yi](https://github.com/kaseido/NeoTokyo/wiki/Bai-Wen-Yi)
