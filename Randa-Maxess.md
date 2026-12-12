@@ -2,6 +2,10 @@
 
 <img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/portrait-2380-randa-maxess.jpg" alt="Randa Maxess" width="320">
 
+## The Tragic Aspect investigation
+
+During the threats against the Romulan couture show, Randa recovered two sets of books from Tragic Aspect’s gallery. The hidden books showed that Tragic had pawned much of her real stock and replaced it with fakes, corroborating the insurance scam described by her fixer. [Fashion Show-Down](https://github.com/kaseido/NeoTokyo/wiki/Under-The-Raptor%E2%80%99s-Crinolines#session-six--fashion-show-down)
+
 ## Rina’s friend on the Drift
 
 Randa’s mother reads the *Bly Line* and was happy to let her visit after school once she heard Rina lived with Lane. She took Randa shopping for proper clothes, so Randa changed into something she actually wanted to wear on the way over. At the house, Randa helped Rina pick clothes from Lane’s closet and talked through Rina’s crush on Florian Bathory. [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers) · [Silverwake](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake)
