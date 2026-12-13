@@ -29,6 +29,16 @@ The Dome Demons play out of Old Dome and are owned by [Nguyen Acquisitions](http
 - <a name="dr-zina-butina"></a>**Dr. Zina Butina** · Markov’s personal psychiatrist. She joined him when Tiffany sent help for Moopsie, and helped prepare him for the Imperial Ball. [Running the Tap](https://github.com/kaseido/NeoTokyo/wiki/Session-Eight:-Running-The-Tap) · [Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush)
 - **[Polina Melnik](https://github.com/kaseido/NeoTokyo/wiki/Polina-Melnik)** · The Demons’ star player. She helped the crew in Port Romanov and urged Rook to train harder with the auxiliary team, warning that she’d get smooshed at her weight. [Royal Flush](https://github.com/kaseido/NeoTokyo/wiki/Session-12:-Royal-Flush) · [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers)
 
+## Amateur Corporate League
+
+The employee league has its own team and roster. [League planning and source posts](https://discord.com/channels/1181999643815592046/1575687753910190111).
+
+### Hannibal Martinez (Dirk)
+
+<img src="https://raw.githubusercontent.com/kaseido/NeoTokyo/main/Hannibal-Martinez-Dirk.webp" alt="Portrait of Hannibal Martinez, known as Dirk" width="320">
+
+Dirk is the sports agent at [Cross & Signal Talent](https://github.com/kaseido/NeoTokyo/wiki/Cross-&-Signal-Talent). He promotes and manages Dome Demons stars, calls everyone “sugar,” and bothers the Amateur Corporate League for insider information on the pros. [Character profile and portrait by Resa](https://discord.com/channels/1181999643815592046/1575687753910190111/1576299193755238610).
+
 ## Year 303 Season Rankings
 
 * Dome Demons          8/8
