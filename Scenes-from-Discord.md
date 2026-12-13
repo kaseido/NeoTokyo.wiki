@@ -27,6 +27,10 @@ In-character writing from the CyberTrek Discord channels. Scene links open the w
 
 - [Lane and Madison’s wedding scenes](https://github.com/kaseido/NeoTokyo/wiki/Lane-and-Madison-Wedding-Scenes) — pearls and diamonds, an engagement party, programmable brows, and whether Hotel Umi is big enough.
 
+## Rollerball
+
+- [Amateur Corporate League and Dirk](https://github.com/kaseido/NeoTokyo/wiki/Rollerball#amateur-corporate-league) — employee rollerball and the sports agent looking for inside information.
+
 ## Stories on The Bly Line
 
 - [From the Fitting Room](https://theblyline.pika.page/posts/from-the-fitting-room)
