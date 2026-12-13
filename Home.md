@@ -22,6 +22,7 @@ CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek
 - [They forgot you](https://github.com/kaseido/NeoTokyo/wiki/They-forgot-you) — Tardis Oh visits Jiefan at TreeHouse.
 - [The Noon Appointment](https://github.com/kaseido/NeoTokyo/wiki/The-Noon-Appointment) — Kira and Kat in the aftermath of the Imperial Rus’ succession crisis.
 - [Meetup](https://github.com/kaseido/NeoTokyo/wiki/Meetup) — a young Erissa Rook gets an unexpected offer.
+- [Scenes from Discord](https://github.com/kaseido/NeoTokyo/wiki/Scenes-from-Discord) — in-character scenes, letters, and PADD exchanges from the campaign’s RP channel.
 
 ## Multimedia
 
