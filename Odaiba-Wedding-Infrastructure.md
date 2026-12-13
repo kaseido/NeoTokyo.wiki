@@ -13,6 +13,7 @@
 
 ## Wedding planning in play
 
+- [Lane and Madison’s wedding scenes](https://github.com/kaseido/NeoTokyo/wiki/Lane-and-Madison-Wedding-Scenes) — engagement party plans, wedding looks, and Lane’s call with Tovrin.
 - [Time For Some Answers](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Time-For-Some-Answers)
 - [Silverwake](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake)
 - [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1)
