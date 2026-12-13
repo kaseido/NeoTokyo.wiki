@@ -1,4 +1,4 @@
-In-character writing from the CyberTrek RP channel. Scene links open the wiki or the original exchange in Discord.
+In-character writing from the CyberTrek Discord channels. Scene links open the wiki or the original exchange in Discord.
 
 ## Scenes, letters, and PADD exchanges
 
@@ -23,8 +23,14 @@ In-character writing from the CyberTrek RP channel. Scene links open the wiki or
 - [Decaf at the Dead Drop](https://discord.com/channels/1181999643815592046/1182000105449083100/1579949032854392923) — Lane, Rook, and Ryder compare notes on Janelle and Dax’s Luck.
 - [Replies from Shenzhou](https://discord.com/channels/1181999643815592046/1182000105449083100/1581472860633833534) — Lane hears back from Detective Lieutenant Cheng and Tardis.
 
+## Lane and Madison’s wedding
+
+- [Lane and Madison’s wedding scenes](https://github.com/kaseido/NeoTokyo/wiki/Lane-and-Madison-Wedding-Scenes) — pearls and diamonds, an engagement party, programmable brows, and whether Hotel Umi is big enough.
+
 ## Stories on The Bly Line
 
+- [From the Fitting Room](https://theblyline.pika.page/posts/from-the-fitting-room)
+- [First Date, by Madison](https://theblyline.pika.page/posts/first-date-by-madison)
 - [The Seafood Problem](https://theblyline.pika.page/posts/the-seafood-problem-a-bly-line-review-of-mermaids-are-seafood) — Grace Aeon.
 - [The Night Off](https://theblyline.pika.page/posts/the-night-off-a-lane-bly-story) — Grace Aeon.
 - [Somebody Get Me a Glass of Milk, I’m Working](https://theblyline.pika.page/posts/somebody-get-me-a-glass-of-milk-im-working) — Grace Aeon.
