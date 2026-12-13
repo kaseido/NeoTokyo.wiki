@@ -4,13 +4,13 @@ In-character writing from the CyberTrek RP channel. Scene links open the wiki or
 
 - [The Garden on Rook’s Old Block](https://github.com/kaseido/NeoTokyo/wiki/The-Garden-on-Rooks-Old-Block) — Rook brings home vegetables from the garden her old neighborhood kept alive.
 - [The Ring Problem](https://discord.com/channels/1181999643815592046/1182000105449083100/1509364844997120138) — Lane weighs a ring and what it would mean to give it.
-- [Rook in the Shuttle](https://discord.com/channels/1181999643815592046/1182000105449083100/1535322560357597235) — Rook slips down to the garage before anyone else is up.
+- [Rook in the Shuttle](https://github.com/kaseido/NeoTokyo/wiki/Rook-in-the-Shuttle) — Rook slips down to the garage before anyone else is up.
 - [Rook and Ryder at Ruin Island](https://discord.com/channels/1181999643815592046/1182000105449083100/1546317933041557534) — The Happy Aura festival, pink boba, and a karaoke pact.
 - [It’s a Race](https://discord.com/channels/1181999643815592046/1182000105449083100/1550586546657431563) — Ryder brings racing gloves and a flyer. Rook is in the middle of a project.
 - [Under Ryder’s Car](https://discord.com/channels/1181999643815592046/1182000105449083100/1551766055091834894) — Ryder comes looking for help and finds Rook eyeing the turbo.
 - [The Hunt for Bystry and Dax](https://discord.com/channels/1181999643815592046/1182000105449083100/1555026090903339011) — Ryder asks Rina for help finding two escape artists.
 - [After the Race at Ruin Island](https://discord.com/channels/1181999643815592046/1182000105449083100/1556778888930009160) — Rook’s ride disappears and Polina offers to take her home.
-- [The Morning After the Race](https://discord.com/channels/1181999643815592046/1182000105449083100/1558141547130650719) — Rook and Rina take a job for the Vole and pass a warning along to Lane.
+- [The Morning After the Race](https://github.com/kaseido/NeoTokyo/wiki/The-Morning-After-the-Race) — Rook and Rina take a job for the Vole and pass a warning along to Lane.
 - [Dear Uncle Carbide](https://discord.com/channels/1181999643815592046/1182000105449083100/1562197095014867099) — Rook sends a long-overdue update home.
 - [Armpits Are Protected Territory](https://discord.com/channels/1181999643815592046/1182000105449083100/1565080851283451978) — Rook turns up in matching Dome Demons gear to get Ryder out of bed.
 - [A Wedding Tasting at Home](https://discord.com/channels/1181999643815592046/1182000105449083100/1565773907732992162) — Madison and the maids try out a spread of fish roe.
