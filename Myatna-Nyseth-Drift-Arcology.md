@@ -56,6 +56,26 @@ Corporate and high-end commercial real estate.
 
 Freight and delivery service operating throughout the Drift, including offshore destinations.
 
+## Recreation
+
+### Gyms and pools
+
+These nine athletic and health clubs on the Drift have swimming pools.
+
+- **The Drift Athletic Club** is a neighborhood institution.
+- **Bluewater Swim & Fitness** has a 50-meter pool, a masters swim program, and a smoothie counter.
+- **The Fifty** is a newer club built around its pool.
+- **Highwater Health Club** has an old-money name and offers family memberships.
+- **Soundside Athletic** is polished and sporty. The lap swimmers and the weight room regulars disagree about the thermostat.
+- **The Breakwater Club** is a long-established club that still uses its old entrance.
+- **Stillwater Athletic & Swim** has recovery facilities upstairs and loud coaches downstairs.
+- **The Turn Club** is a gym with a swimming focus.
+- **The Tidehouse** is a neighborhood favorite with a big pool, a sauna, and a café.
+
+### Silverwake Yacht Club
+
+[Silverwake Yacht Club](https://github.com/kaseido/NeoTokyo/wiki/Silverwake-Yacht-Club) is an exclusive marina on the Drift and the berth of the *Sullen Squall*.
+
 ## The crew’s neighborhood
 
 - **Mei “Miso” Alvarez and Viktor “Vik” Sato** · The crew’s favorite baristas at the Dead Drop, a café where the crew also meets contacts. Stridev named them as leverage during a mission briefing, and Lane later insisted he take them off his list. At the Sullen Squall, Chance asked Vik to brief the assembled guests. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here) · [Home Field Advantage](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Home-Field-Advantage) · [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall)
