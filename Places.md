@@ -1,6 +1,7 @@
 ## The Drift and Haiphong
 
-- [The Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology) — the offshore arcology where the crew lives. See the [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home), the [crew’s neighborhood](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#the-crews-neighborhood), and [shopping on the Drift](https://github.com/kaseido/NeoTokyo/wiki/Shopping-On-The-Drift).
+- [The Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology) — the offshore arcology where the crew lives. See the [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) and the [crew’s neighborhood](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#the-crews-neighborhood).
+  - [Shopping](https://github.com/kaseido/NeoTokyo/wiki/Shopping-On-The-Drift)
   - [Gyms and pools](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#gyms-and-pools) — nine athletic and health clubs.
   - [Silverwake Yacht Club](https://github.com/kaseido/NeoTokyo/wiki/Silverwake-Yacht-Club) — marina and berth of the *Sullen Squall*.
 - [Polly Roger’s](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire#polly-roger-and-the-plunderbunny) and the [Emerald Blossom Resort](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#emerald-blossom-resort) — two of the crew’s destinations on the Drift.
