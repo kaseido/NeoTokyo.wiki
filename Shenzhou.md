@@ -8,6 +8,8 @@ Shenzhou has a municipal government and its own Metropolitan Police. Much of the
 
 **Shui Cheng** heads the Metropolitan Police anti-corruption task force. After detaining the team on bad intelligence, she apologized, released them and bought them a seafood dinner out of her own pocket. Speaking for local business leaders, she asked for help against the Xiao Ma. Her task force is tiny, and she wants to avoid a full-scale war in the city. Lane was open to dealing with her. Rina wanted to consult Grandfather and bring in a more senior Clowder representative. [Session 15 — Sub Rosa](https://github.com/kaseido/NeoTokyo/wiki/Session-15:-Sub-Rosa)
 
+The [Shenzhou Federation of Industry and Commerce](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou-Federation-of-Industry-and-Commerce) represents local industrial and maritime businesses. It organizes the business establishment’s opposition to the Xiao Ma and backs the Swordfish’s return to major-league rollerball.
+
 ## Industry
 
 Shenzhou makes small runs of high-quality industrial and consumer goods for the Landfall markets. Maritime commerce and a reputation for outdoing the southern zaibatsu are central to local identity.
