@@ -21,6 +21,10 @@ Yes, that's the official team name, because BTS employees are contractually obli
  
 Owned by Vladimir ("Vlad The Impala") Thompson, three-time Great Hunt Grand Champion, unofficial "Mayor" of the Outback, and ultimate-grade troll. 
 
+## Shenzhou Swordfish
+
+The [Shenzhou Swordfish](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou#entertainment) play in the training league after being demoted from the majors. The [Shenzhou Federation of Industry and Commerce](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou-Federation-of-Industry-and-Commerce) is backing their bid for reinstatement.
+
 ## Dome Demons
 
 The Dome Demons play out of Old Dome and are owned by [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions).
