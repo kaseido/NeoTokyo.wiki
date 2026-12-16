@@ -2,14 +2,14 @@ Find people by the group the crew knows them through. For background on those gr
 
 ## Drift household and close associates
 
-- **[Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz)** · Terabase Express residential agent who paid for the household’s original domestic-service contract at move-in.
+- **[Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz)** · Terabase Express residential agent who handled the Drift House purchase and paid for the household’s original domestic-service contract.
 - <a name="dr-madison"></a>**[Dr. Madison](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Madison)** · Lane's fiancée. A mermaid and TreeHouse oceanographer specializing in metallurgy and deep-sea construction.
 - **[Miyu-7](https://github.com/kaseido/NeoTokyo/wiki/Miyu%E2%80%907-and-YuYu#miyu-7)** · Household staff through Sekushīna Meido! Her extra shifts and plans for a synth body prompted Lane to look into the agency.
 - **[Randa Maxess](https://github.com/kaseido/NeoTokyo/wiki/Randa-Maxess)** · Rina’s friend from Midnight Mayhem and her partner in the Tower Global Communications job.
 - **[Tamsyn Bancroft](https://github.com/kaseido/NeoTokyo/wiki/Tamsyn-Bancroft)** · The household accountant. She drew up the wedding financing proposal and flagged the unexpected deposit in the [Conti investigation](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation).
 - **[YuYu](https://github.com/kaseido/NeoTokyo/wiki/Miyu%E2%80%907-and-YuYu#xi%C7%8Eo-yu-yuyu)** · Household staff through Sekushīna Meido! She learned to read from Polly Roger and got the whole house to go to the premiere.
 
-- **[Trinity Sarratt](https://github.com/kaseido/NeoTokyo/wiki/Trinity-Sarratt)** · Terabase Express placement agent named in the original Drift House brochure.
+- **[Trinity Sarratt](https://github.com/kaseido/NeoTokyo/wiki/Trinity-Sarratt)** · Terabase Express commercial real estate agent.
 
 ## Drift neighborhood
 
