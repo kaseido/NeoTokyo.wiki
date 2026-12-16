@@ -11,6 +11,8 @@ Drift House is the crew’s home on [the Drift](https://github.com/kaseido/NeoTo
 - **Main floor.** Ryder’s former room becomes the front meeting office.
 - **Upper floor.** Ryder moves into Jiefan’s former room, near Rook. The main- and upper-floor changes are room reassignments.
 
+[Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) of [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation) was the crew’s real estate agent for the house.
+
 The basement renovation proposal was prepared for Lane Bly by [Wong, Wong, Todorova, and Offspring, LLC](https://github.com/kaseido/NeoTokyo/wiki/Wong,-Wong,-Todorova,-and-Offspring,-LLC).
 
 <details>
