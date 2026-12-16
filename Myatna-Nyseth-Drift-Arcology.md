@@ -50,7 +50,7 @@ A fashionable CityWave club popular with twenty-somethings cultivating a corpora
 
 ### Terabase Express Corporation
 
-Corporate and high-end commercial real estate.
+Commercial and high-end residential real estate. Residential agent [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) handled [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) for the crew.
 
 ### Arniger Global Logistics
 
