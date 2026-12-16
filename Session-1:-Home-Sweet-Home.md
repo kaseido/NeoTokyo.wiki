@@ -70,7 +70,7 @@ Kniffin waves a remote at her. “Now, or I’ll turn you into a coatrack until 
 “Of course not, I work for Horizon Group – and it’s Miss Nguyen who’s my client. You’re just my patient.” 
 Moopsie sighs robotically. “All riiiiiight. There. Happy now?”
 
-Kniffin checks the readout on her remote and waves you all in. Food is set up on the kitchen island, not the formal dining table. There’s also a huge real fruit basket from Avery Holz, your real estate agent. 
+Kniffin checks the readout on her remote and waves you all in. Food is set up on the kitchen island, not the formal dining table. There’s also a huge real fruit basket from [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz), your real estate agent. 
 
 Rina chides Moopsie for being overprotective.
 
@@ -114,7 +114,7 @@ Later, the doorbell rings. Lane answers, seeing two young women in traditional m
 
 Lane and Ryder answer the door. Lane: “Whoa, what’s this all about, girls?” 
 
-The taller – synth?  - informs her that they have a six month contract, paid for by Avery Holtz of Terabase Express Corporation – their realtor. Lane asks about details: the other, small, incredibly bubbly, explains that they can cook, clean, do repairs and maintenance – intimate services would be covered by a contract rider to be negotiated with corporate. They can come by as often as needed, but wouldn’t live onsite-  again, not without a contract.
+The taller – synth?  - informs her that they have a six month contract, paid for by Avery Holtz of [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation) – their realtor. Lane asks about details: the other, small, incredibly bubbly, explains that they can cook, clean, do repairs and maintenance – intimate services would be covered by a contract rider to be negotiated with corporate. They can come by as often as needed, but wouldn’t live onsite-  again, not without a contract.
 
 Lane seems skeptical. The bubbly one, who introduces herself as YuYu and her colleague as Miyu-7, explains that Sekushina Meido is the premier provider of domestic and catering services on NeoTokyo, bonded and insured, with extensive background checks on each employee. 
 
