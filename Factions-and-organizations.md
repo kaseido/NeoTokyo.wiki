@@ -13,6 +13,8 @@
 
 - [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) — Tiffany Nguyen’s conglomerate. [TreeHouse](https://github.com/kaseido/NeoTokyo/wiki/TreeHouse) is the crew’s research and security contact on the Drift. See also [Avant](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#avant-specialized-services), [DeepLab](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#fusion-solutions), and [Ong Troi Orbital](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#ong-troi-orbital).
 
+- [Wong, Wong, Todorova, and Offspring, LLC](https://github.com/kaseido/NeoTokyo/wiki/Wong,-Wong,-Todorova,-and-Offspring,-LLC), the general contractor for the [Drift House basement renovation](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home).
+
 ### Entertainment and talent
 
 - [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) — the Mouse’s entertainment empire, including Polly Roger’s.
