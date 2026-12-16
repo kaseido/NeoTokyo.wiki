@@ -50,7 +50,7 @@ A fashionable CityWave club popular with twenty-somethings cultivating a corpora
 
 ### Terabase Express Corporation
 
-Commercial and high-end residential real estate. Placement agent [Trinity Sarratt](https://github.com/kaseido/NeoTokyo/wiki/Trinity-Sarratt) is named in [Terabase’s original residential brochure (PDF)](https://github.com/kaseido/NeoTokyo/blob/main/Drift_Residence_Terabase_One_Stop_Brochure.pdf) for [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) in Residential Hex Cluster 7-B. [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) appears in the crew’s move-in recap.
+Commercial and high-end residential real estate. [Trinity Sarratt](https://github.com/kaseido/NeoTokyo/wiki/Trinity-Sarratt) works in commercial real estate. [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) handles elite residential real estate and was the crew’s contact for [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) in Residential Hex Cluster 7-B.
 
 ### Arniger Global Logistics
 
