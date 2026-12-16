@@ -15,6 +15,8 @@
 
 - [Wong, Wong, Todorova, and Offspring, LLC](https://github.com/kaseido/NeoTokyo/wiki/Wong,-Wong,-Todorova,-and-Offspring,-LLC), the general contractor for the [Drift House basement renovation](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home).
 
+- [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation), the Drift real estate firm. [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) handled the crew’s Drift House purchase.
+
 ### Entertainment and talent
 
 - [Cheerful Rodent Empire](https://github.com/kaseido/NeoTokyo/wiki/Cheerful-Rodent-Empire) — the Mouse’s entertainment empire, including Polly Roger’s.
