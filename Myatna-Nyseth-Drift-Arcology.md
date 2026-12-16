@@ -56,6 +56,10 @@ Corporate and high-end commercial real estate.
 
 Freight and delivery service operating throughout the Drift, including offshore destinations.
 
+### [Wong, Wong, Todorova, and Offspring, LLC](https://github.com/kaseido/NeoTokyo/wiki/Wong,-Wong,-Todorova,-and-Offspring,-LLC)
+
+General contractors for the [Drift House basement renovation](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home).
+
 ## Recreation
 
 ### Gyms and pools
@@ -77,6 +81,8 @@ These nine athletic and health clubs on the Drift have swimming pools.
 [Silverwake Yacht Club](https://github.com/kaseido/NeoTokyo/wiki/Silverwake-Yacht-Club) is an exclusive marina on the Drift and the berth of the *Sullen Squall*.
 
 ## The crew’s neighborhood
+
+[Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) is the crew’s home. Its page includes the revised floor plans and a video tour.
 
 - **Mei “Miso” Alvarez and Viktor “Vik” Sato** · The crew’s favorite baristas at the Dead Drop, a café where the crew also meets contacts. Stridev named them as leverage during a mission briefing, and Lane later insisted he take them off his list. At the Sullen Squall, Chance asked Vik to brief the assembled guests. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here) · [Home Field Advantage](https://github.com/kaseido/NeoTokyo/wiki/Session-5:-Home-Field-Advantage) · [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall)
 - **Kai “Squid” Moreno** · Delivers food from the Venerable Southern Colonel and is an unabashed Bombalurina fan. He brought extra rolls on one visit and a freshly caught catfish on another. [We’re All Mad Here](https://github.com/kaseido/NeoTokyo/wiki/Session-2:-We%E2%80%99re-All-Mad-Here)
