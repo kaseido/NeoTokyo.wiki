@@ -2,6 +2,7 @@ Find people by the group the crew knows them through. For background on those gr
 
 ## Drift household and close associates
 
+- **[Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz)** · Terabase Express residential agent who helped the crew find Drift House.
 - <a name="dr-madison"></a>**[Dr. Madison](https://github.com/kaseido/NeoTokyo/wiki/Dr.-Madison)** · Lane's fiancée. A mermaid and TreeHouse oceanographer specializing in metallurgy and deep-sea construction.
 - **[Miyu-7](https://github.com/kaseido/NeoTokyo/wiki/Miyu%E2%80%907-and-YuYu#miyu-7)** · Household staff through Sekushīna Meido! Her extra shifts and plans for a synth body prompted Lane to look into the agency.
 - **[Randa Maxess](https://github.com/kaseido/NeoTokyo/wiki/Randa-Maxess)** · Rina’s friend from Midnight Mayhem and her partner in the Tower Global Communications job.
