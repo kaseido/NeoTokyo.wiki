@@ -15,7 +15,7 @@
 
 - [Wong, Wong, Todorova, and Offspring, LLC](https://github.com/kaseido/NeoTokyo/wiki/Wong,-Wong,-Todorova,-and-Offspring,-LLC), the general contractor for the [Drift House basement renovation](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home).
 
-- [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation), the Drift real estate firm. [Trinity Sarratt](https://github.com/kaseido/NeoTokyo/wiki/Trinity-Sarratt) is the placement agent for [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home), and [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) appears as a Terabase contact at move-in.
+- [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation), the Drift real estate firm. [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) handled the crew’s residential search and purchase of [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home). [Trinity Sarratt](https://github.com/kaseido/NeoTokyo/wiki/Trinity-Sarratt) handles commercial real estate.
 
 ### Entertainment and talent
 
