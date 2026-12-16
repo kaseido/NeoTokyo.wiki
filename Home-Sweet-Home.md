@@ -13,7 +13,7 @@ Drift House is the crew’s home on [the Drift](https://github.com/kaseido/NeoTo
 - **Main floor.** Ryder’s former room becomes the front meeting office.
 - **Upper floor.** Ryder moves into Jiefan’s former room, near Rook. The main- and upper-floor changes are room reassignments.
 
-[Trinity Sarratt](https://github.com/kaseido/NeoTokyo/wiki/Trinity-Sarratt) of [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation) is the placement agent named in the original brochure for Residential Hex Cluster 7-B. [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) is the Terabase contact in the move-in recap who paid for the household’s initial six months of domestic service.
+[Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) of [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation) handled the crew’s residential search and the purchase of Drift House. [Si Vis Pacem…](https://github.com/kaseido/NeoTokyo/wiki/Session-1:-Si-Vis-Pacem%E2%80%A6) records Lane’s call to Avery and the purchase negotiations. At move-in, Avery paid for the household’s first six months of domestic service.
 
 The basement renovation proposal was prepared for Lane Bly by [Wong, Wong, Todorova, and Offspring, LLC](https://github.com/kaseido/NeoTokyo/wiki/Wong,-Wong,-Todorova,-and-Offspring,-LLC).
 
