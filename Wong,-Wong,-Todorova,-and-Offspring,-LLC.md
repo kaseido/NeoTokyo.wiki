@@ -1,0 +1,3 @@
+**Wong, Wong, Todorova, and Offspring, LLC** is the general contractor for the [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) basement renovation on [the Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology). The firm prepared the proposal for Lane Bly.
+
+The project divides the unfinished recreation room into separate bedrooms for Miyu-7 and YuYu and converts the former conference room into a private wet/dry lounge for Lane and Madison. The proposal carries a planning estimate of **NB 102,500**, including **NB 15,000** in the owner's contingency.
