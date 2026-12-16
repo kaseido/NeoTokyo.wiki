@@ -1,10 +1,28 @@
-# Floor Plans
+Drift House is the crew’s home on [the Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology).
+
+# Floor plans and video tour
+
+- [Revised floor plans (PDF)](https://github.com/kaseido/NeoTokyo/blob/main/Drift-House-Floor-Plans.pdf) — basement, main floor, and upper floor.
+- [Drift House moving tour (MP4)](https://github.com/kaseido/NeoTokyo/blob/main/Drift-House-Moving-Tour.mp4) — a 64-second tour from the front steps through all three floors, ending in Lane and Madison’s wet/dry lounge.
+
+## Revised layout
+
+- **Basement.** The former conference room becomes Lane and Madison’s private wet/dry lounge, with a heated basin and dry seating. The unfinished recreation room becomes two bedrooms for Miyu-7 and YuYu. Lane’s private office stays downstairs.
+- **Main floor.** Ryder’s former room becomes the front meeting office.
+- **Upper floor.** Ryder moves into Jiefan’s former room, near Rook. The main- and upper-floor changes are room reassignments.
+
+The basement renovation proposal was prepared for Lane Bly by [Wong, Wong, Todorova, and Offspring, LLC](https://github.com/kaseido/NeoTokyo/wiki/Wong,-Wong,-Todorova,-and-Offspring,-LLC).
+
+<details>
+<summary>Earlier floor plans</summary>
 
 [Main Floor](https://github.com/kaseido/NeoTokyo/blob/main/Main%20Floor%20Plan.jpg)
 
 [Upper Floor](https://github.com/kaseido/NeoTokyo/blob/main/Upper%20Floor%20Plan.jpg)
 
 [Basement](https://github.com/kaseido/NeoTokyo/blob/main/Basement%20Floor%20Plan.jpg)
+
+</details>
 
 # Upgrades
 
