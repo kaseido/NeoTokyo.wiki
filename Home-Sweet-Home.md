@@ -1,9 +1,11 @@
 Drift House is the crew’s home on [the Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology).
 
-# Floor plans and video tour
+# Floor plans, video tour, and original brochure
 
 - [Revised floor plans (PDF)](https://github.com/kaseido/NeoTokyo/blob/main/Drift-House-Floor-Plans.pdf) — basement, main floor, and upper floor.
 - [Drift House moving tour (MP4)](https://github.com/kaseido/NeoTokyo/blob/main/Drift-House-Moving-Tour.mp4) — a 64-second tour from the front steps through all three floors, ending in Lane and Madison’s wet/dry lounge.
+
+- [Terabase’s original residential brochure (PDF)](https://github.com/kaseido/NeoTokyo/blob/main/Drift_Residence_Terabase_One_Stop_Brochure.pdf) — the pre-move-in property and its original floor plans, amenities, and access.
 
 ## Revised layout
 
@@ -11,7 +13,7 @@ Drift House is the crew’s home on [the Drift](https://github.com/kaseido/NeoTo
 - **Main floor.** Ryder’s former room becomes the front meeting office.
 - **Upper floor.** Ryder moves into Jiefan’s former room, near Rook. The main- and upper-floor changes are room reassignments.
 
-[Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) of [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation) was the crew’s real estate agent for the house.
+[Trinity Sarratt](https://github.com/kaseido/NeoTokyo/wiki/Trinity-Sarratt) of [Terabase Express Corporation](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology#terabase-express-corporation) is the placement agent named in the original brochure for Residential Hex Cluster 7-B. [Avery Holtz](https://github.com/kaseido/NeoTokyo/wiki/Avery-Holtz) is the Terabase contact in the move-in recap who paid for the household’s initial six months of domestic service.
 
 The basement renovation proposal was prepared for Lane Bly by [Wong, Wong, Todorova, and Offspring, LLC](https://github.com/kaseido/NeoTokyo/wiki/Wong,-Wong,-Todorova,-and-Offspring,-LLC).
 
