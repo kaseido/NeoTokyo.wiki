@@ -1,4 +1,4 @@
-Tower Global Communications is a telecommunications company. Its public relations representative Brandy Vangelos led Rina and Randa on a corporate tour in [Session 6](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake). The two took company data and later altered Brandy’s performance review scores.
+Tower Global Communications is a telecommunications company located on [the Drift](https://github.com/kaseido/NeoTokyo/wiki/Myatna-Nyseth-Drift-Arcology). Its public relations representative Brandy Vangelos led Rina and Randa on a corporate tour in [Session 6](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake). The two took company data and later altered Brandy’s performance review scores. Rina gave Tower’s financial records to the Clowder.
 
 ## The corporate tour and the judgment
 
