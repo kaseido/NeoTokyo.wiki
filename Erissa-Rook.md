@@ -6,7 +6,7 @@
 
 ## Background
 
-Erissa Conti, known as Rook, grew up on the streets of Old Dome. Before she trained as a tech, she ran small cons and odd jobs with a street gang in [Haywood Heights](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights). [Carbide](https://github.com/kaseido/NeoTokyo/wiki/Carbide), whom Rook calls Uncle Carbide, recognized that she could make a living fixing things. She got her start in his pop-up training shops. She still has ties in Old Dome, including at Electric Sheeple, and remembers the neighborhood from before she was the person people called for technical help. [Twenty Minutes or Your Money Back](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-Twenty-Minutes-or-Your-Money-Back)
+Erissa Conti, known as Rook, grew up on the streets of Old Dome. Before she trained as a tech, she ran small cons and odd jobs with a street gang in [Haywood Heights](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights). [Carbide](https://github.com/kaseido/NeoTokyo/wiki/Carbide), whom Rook calls Uncle Carbide, recognized that she could make a living fixing things. She got her start in his pop-up training shops. She still has ties in Old Dome, including at [Electric Sheeple](https://github.com/kaseido/NeoTokyo/wiki/The-Synth-Sanctuary--Electric-Sheeple), and remembers the neighborhood from before she was the person people called for technical help. [Twenty Minutes or Your Money Back](https://github.com/kaseido/NeoTokyo/wiki/Session-3:-Twenty-Minutes-or-Your-Money-Back)
 
 ## Dossier
 
