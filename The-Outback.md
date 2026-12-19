@@ -36,6 +36,12 @@ There's excellent orbital photography of the roof.
 
 [The Cupcake and its shadow regions](https://github.com/kaseido/NeoTokyo/wiki/NeoTokyo-and-the-Wei-Xiu-System#from-the-plain-to-the-umbra) · [Continental atlas](https://github.com/kaseido/NeoTokyo/wiki/General-Background)
 
+### Sunrise
+
+Several hours’ drive inside the Umbra, [Sunrise](https://github.com/kaseido/NeoTokyo/wiki/Sunrise) grew from a prospectors’ camp into a town of some 7,800 people. The old families came for gem-quality [night amber](https://github.com/kaseido/NeoTokyo/wiki/Night-Amber). The big money arrived when somebody found a use for the stuff they’d been throwing away.
+
+Once a year, practically everyone who can get a ride heads out into the sunshine. The holiday is called [Going Outside](https://github.com/kaseido/NeoTokyo/wiki/Sunrise#going-outside).
+
 ## Rollerball
 
 The Outback's principal contribution to organized planetary culture is the **Outback Dropbears Because Fuck Alliteration and Fuck You Too™ (all rights reserved)**, one of NeoTokyo's better Rollerball teams.
