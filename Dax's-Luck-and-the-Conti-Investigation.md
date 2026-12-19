@@ -16,7 +16,7 @@ Rook received a warning from the Conti contact about Ryder and brought it to Lan
 
 ## Tamsyn's findings
 
-Tamsyn found no on-planet financial history for Ryder. Her report did identify a **NB25,000 Tower Global Communications judgment against Rina**, tied to the data taken in [Silverwake](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake) and the [settlement demand in Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#tower-calls-in-the-debt). The record said assets had been seized and the case closed. It didn't identify the assets or say what happened to Dax's Luck. Tamsyn was still looking into the Shenzhou connection.
+Tamsyn found no on-planet financial history for Ryder. Her report did identify a **NB25,000 [Tower Global Communications](https://github.com/kaseido/NeoTokyo/wiki/Tower-Global-Communications) judgment against Rina**, tied to the data taken in [Silverwake](https://github.com/kaseido/NeoTokyo/wiki/Session-6:-Silverwake) and the [settlement demand in Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#tower-calls-in-the-debt). The record said assets had been seized and the case closed. It didn't identify the assets or say what happened to Dax's Luck. Tamsyn was still looking into the Shenzhou connection.
 
 ## Open questions
 
