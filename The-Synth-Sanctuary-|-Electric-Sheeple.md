@@ -14,7 +14,7 @@ After [the Depraved Job](https://github.com/kaseido/NeoTokyo/wiki/Episode-Two:-T
 
 [Dr. Allyson Desai](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights#allyson-desai) spends her mornings at the Sanctuary seeing people individually and running group therapy sessions. Formerly with True Calling Counseling Associates, she now works full-time in Haywood Heights.
 
-After closing, Sandria Semochai of [the Five Year Flan](https://github.com/kaseido/NeoTokyo/wiki/The-Five-Year-Flan) often comes by with a pastry box for the synths who enjoy eating. She’d appreciate it if nobody mentioned this to her colleagues.
+Back when [the Five Year Flan](https://github.com/kaseido/NeoTokyo/wiki/The-Five-Year-Flan) was still in business, Sandria Semochai used to slip over after closing with a pastry box for the synths who enjoyed eating. She preferred to keep this quiet. These days one of the Sheeple runs the bakery.
 
 ## Regulars
 
@@ -24,7 +24,7 @@ One of the first synths to live in Haywood Heights, along with Starscream. Shift
 
 ### [Blurred](https://github.com/kaseido/NeoTokyo/blob/main/Blurred.png)
 
-Trained on the retail side of the mid-shift at [Panda Muerto](https://github.com/kaseido/NeoTokyo/wiki/Panda-Muerto). Seems to be an item with Vibrato.
+Joined [Panda Muerte](https://github.com/kaseido/NeoTokyo/wiki/Panda-Muerto) on the retail side of the mid-shift and trained as a baker. Seems to be an item with Vibrato.
 
 ### [Bunnybot](https://github.com/kaseido/NeoTokyo/blob/main/Bunny%20Bot%2C%20Jessica%20Paterson.jpeg)
 
@@ -32,11 +32,11 @@ Pretty much what it says on the tin. Sorry, no offense.
 
 ### [Channels](https://github.com/kaseido/NeoTokyo/blob/main/channels.png)
 
-Covers sports. Only sports. A dedicated stats nerd with what may be a particular interest in Cherry of the Spire Samurai.
+Covers sports. Only sports. A dedicated stats nerd.
 
 ### [Macmallah](https://github.com/kaseido/NeoTokyo/blob/main/tumblr_n0u3ygnk7N1qa1rhco1_640.jpeg)
 
-Fashion model, author of the fetish blog *Synths of the Flesh* and a regular at [the Crimson](https://github.com/kaseido/NeoTokyo/wiki/Culture-&-Entertainment#the-crimson), where she knows Friction. She and Scarlett often do fashion and fetish events together.
+Fashion model, author of the fetish blog *Synths of the Flesh* and a regular at [the Crimson](https://github.com/kaseido/NeoTokyo/wiki/Culture-&-Entertainment#the-crimson). She and Scarlett often do fashion and fetish events together.
 
 ### [Vibrato](https://github.com/kaseido/NeoTokyo/blob/main/Vibrato.jpeg)
 
@@ -44,10 +44,14 @@ Formerly a leading tenor with the Koto City Opera until an unfortunate accident.
 
 ### [xxxScarlettxxx](https://github.com/kaseido/NeoTokyo/blob/main/xxxScarlettxxx.jpeg)
 
-A celebrity porn star, reputedly very wealthy. At last count her audience figures were better than Starscream’s. Scarlett flirts shamelessly with Sandria whenever the pastry box comes out. Definitely eats the tarts. That is, engages in recreational organic consumption. No, wait, that’s not any better. Likes pastries. There we go.
+A celebrity porn star, reputedly very wealthy. Back in the days of the Five Year Flan, her audience figures topped Starscream’s. Scarlett used to flirt shamelessly with Sandria whenever the pastry box came out. Definitely eats the tarts. That is, engages in recreational organic consumption. No, wait, that’s not any better. Likes pastries. There we go.
 
-When [ConBrands](https://github.com/kaseido/NeoTokyo/wiki/ConBrands) attacked Haywood Heights, Scarlett rescued Ximena Sidorovna from the Five Year Flan and went on the run with her while Ximena got a synth body and recovered. After a stay with the Bread Underground, Ximena came home as **Naanobot**.
+Scarlett and [Naanobot](#naanobot) share a townhouse in Haywood Heights. Scarlett has long since finished the renovations. The charging stations and recreational surfaces worked just fine from day one.
 
-The two moved into a townhouse in Haywood Heights. It needs serious renovation. The charging stations and recreational surfaces work just fine.
+### Naanobot
+
+**Ximena Sidorovna** was the breadista who closed up the Five Year Flan at night. When [ConBrands](https://github.com/kaseido/NeoTokyo/wiki/ConBrands) destroyed the bakery in the attack on Haywood Heights, Scarlett pulled her out and went on the run with her. Ximena got a synth body, spent time with the Bread Underground and came home as Naanobot.
+
+She teamed up with Wuxian, an underground dim sum master, to open [Panda Muerte](https://github.com/kaseido/NeoTokyo/wiki/Panda-Muerto) in the Heights. They gave hiring priority to neighbors and fellow Sheeple. Blurred was in on it from the start.
 
 [Haywood Heights](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights) · [Factions and organizations](https://github.com/kaseido/NeoTokyo/wiki/Factions-and-organizations)
