@@ -12,15 +12,29 @@ Outback communities have a long and complicated relationship with the Dirty Hipp
 
 ## The Cupcake
 
-Deep in the least successfully terraformed part of the Outback is one of NeoTokyo's dominant geological features: **the Cupcake**, a colossal high mesa visible from orbit.
+Deep in the least successfully terraformed part of the Outback is one of NeoTokyo's dominant geological features: **the Cupcake**, a mesa several hundred kilometers across, rising four to six kilometers above the surrounding plain and visible from orbit.
 
 Its upper tableland extends far beyond much of the supporting massif, producing the unmistakable overhanging "muffin top" that gave it its ridiculous common name. The summit is high and large enough to possess its own climate and largely isolated native ecology, including lakes, high-altitude wetlands, and species found nowhere else on the planet.
 
-The Cupcake has been extensively surveyed from orbit and intermittently studied for centuries. Physically reaching much of the summit remains difficult, dangerous, expensive, and—outside scientific research—profoundly pointless. A handful of research facilities and the remains of various failed schemes are about the extent of permanent human occupation.
+The Cupcake has been extensively surveyed from orbit and intermittently studied for centuries. Physically reaching much of the summit remains difficult, dangerous, expensive, and—outside scientific research—profoundly pointless. A handful of research facilities and the remains of various failed schemes are about the extent of permanent human occupation on the summit.
 
-The Great Hunt takes place on the Muffintop.
+### The Great Hunt
 
-A celebrated Outback institution and major BTS sporting spectacle, operating in a small controlled portion of the Cupcake's enormous summit ecosystem. Vlad “The Impala” Thompson is a three-time Grand Champion.
+The Great Hunt takes place on the Muffintop. A celebrated Outback institution and major BTS sporting spectacle, it operates in a small controlled portion of the Cupcake's enormous summit ecosystem. Vlad “The Impala” Thompson is a three-time Grand Champion.
+
+### Under the Muffintop
+
+Ask somebody how far it is to the Cupcake and you may have to specify whether you mean the point where you get under it or the point where you run into it.
+
+**The Skirt** is the open country around the base. Late in the day, the shadow of the rim can travel tens of kilometers across the plain. If you're making camp on the Skirt, the sunset time your agent gives you is accurate for somebody.
+
+**The Undercroft** starts where the rock comes overhead. In some valleys the morning sun comes in almost horizontally, lights up the far wall and disappears for the day before breakfast. Water spills over the rim from the lakes and wetlands above. Some of it falls far enough to arrive as mist. The rest makes a considerable racket.
+
+**The Umbra** is what people call the pockets of permanent shadow deep in the Undercroft. Ridges and basin walls cut off the low sunlight that gets in under the lip. In places you can look out across kilometers of open ground at a strip of sunlit country. A little farther down the same valley you may need headlights at noon.
+
+There's excellent orbital photography of the roof.
+
+[The Cupcake and its shadow regions](https://github.com/kaseido/NeoTokyo/wiki/NeoTokyo-and-the-Wei-Xiu-System#from-the-plain-to-the-umbra) · [Continental atlas](https://github.com/kaseido/NeoTokyo/wiki/General-Background)
 
 ## Rollerball
 
