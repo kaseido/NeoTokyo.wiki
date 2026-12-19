@@ -1,5 +1,9 @@
 ## NeoTokyo at a glance
 
+NeoTokyo is the fourth planet of a bright yellow-white star and the only Class M world in the system. Gravity is a little higher than Earth’s. Two oceans cover just 24 percent of the surface, and permanent ice caps cover 13 percent. In the open country, filtering sunglasses are standard advice. Deep beneath the rim of the Cupcake, whole valleys never see direct sunlight.
+
+**[NeoTokyo and the Wei Xiu System](https://github.com/kaseido/NeoTokyo/wiki/NeoTokyo-and-the-Wei-Xiu-System)** · The star and its four planets, the settlers’ calendar, and the country beneath the Cupcake.
+
 The first settlers landed in **2077** and lived under domes. By **2380**, their settlements had grown into dense cities around Landfall Bay, ports along the Western Sea, and a northern realm of villages, farms, and estates. Much of the continental interior remains beyond the reach of terraforming.
 
 [![Continental atlas of NeoTokyo. Landfall Bay opens south. Haiphong and the Drift are on the western coast south of Shenzhou. Imperial Rus’ spans the north, the Cupcake stands in the Outback, and wetlands drain into the Eastern Ocean.](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/NeoTokyo-Continental-Atlas.png)](https://raw.githubusercontent.com/kaseido/NeoTokyo/main/NeoTokyo-Continental-Atlas.png)
@@ -38,7 +42,9 @@ Novy Sibir lies farther east in the northern lake country. South of Port Romanov
 
 [The Outback](https://github.com/kaseido/NeoTokyo/wiki/The-Outback) covers much of the interior. Terraforming took unevenly, leaving native ecosystems alongside cold steppe, badlands, and salt basins. A few research stations and isolated communities persist far from the main settlement corridors. Conditions and services can change sharply from one valley to the next.
 
-The **Cupcake** is the colossal overhanging mesa at the center of the map. Its summit has its own climate and native ecology, including high-altitude lakes and wetlands. Permanent human occupation there is largely limited to research facilities. Farther east, lakes, rivers, and extensive native wetlands drain into the Eastern Ocean.
+The **Cupcake** is the colossal overhanging mesa at the center of the map. Its summit has its own climate and native ecology, including high-altitude lakes and wetlands. Permanent human occupation there is largely limited to research facilities. Beneath the rim, [the Skirt, the Undercroft and the Umbra](https://github.com/kaseido/NeoTokyo/wiki/NeoTokyo-and-the-Wei-Xiu-System#from-the-plain-to-the-umbra) mark the passage from open plain to permanent shadow.
+
+Farther east, lakes, rivers, and extensive native wetlands drain into the Eastern Ocean.
 
 ## Getting around
 
@@ -58,4 +64,4 @@ NeoTokyo joined the **Ferengi Alliance** as a full planetary member in 2380. Cha
 
 ## Earlier setting notes
 
-The [previous edition of the guide](https://github.com/kaseido/NeoTokyo/wiki/General-Background/c76c3d547a5f8b983c560583b7a8976503b48401) collects the calendar, planetary system, economy, travel, technology, and food notes.
+The [previous edition of the guide](https://github.com/kaseido/NeoTokyo/wiki/General-Background/c76c3d547a5f8b983c560583b7a8976503b48401) collects the calendar, economy, travel, technology, and food notes.
