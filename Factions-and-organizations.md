@@ -26,7 +26,7 @@
 ### Companies in current stories
 
 - [NongHyup Financial Group](https://github.com/kaseido/NeoTokyo/wiki/NongHyup-Financial-Group) — Chairman Park’s bank and the family at the center of the Sea Orchid case.
-- [Tower Global Communications](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1#tower-calls-in-the-debt) — the telecom that pursued Rina after the Silverwake visit. See [Tamsyn’s findings](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#tamsyns-findings) for the judgment.
+- [Tower Global Communications](https://github.com/kaseido/NeoTokyo/wiki/Tower-Global-Communications) — the telecom that pursued Rina after the Silverwake visit. See [Tamsyn’s findings](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#tamsyns-findings) for the judgment.
 - [Micronics Integrated Shipping Solutions](https://github.com/kaseido/NeoTokyo/wiki/Dax's-Luck-and-the-Conti-Investigation#micronics-approaches-ryder) — the Shenzhou firm that approached Ryder in the Conti inquiry.
 
 ### Business associations
