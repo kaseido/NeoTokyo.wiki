@@ -21,4 +21,4 @@ Morning shift croissant specialist. Usually yawning.
 
 Breadista, store closer. 
 
-Most evenings, she brings a box of pastries over to [Electric Sheeple](https://github.com/kaseido/4thInterstellar/wiki/The-Synth-Sanctuary--Electric-Sheeple). Now on the run with [xxxScarlettxxx](https://github.com/kaseido/4thInterstellar/blob/main/xxxScarlettxxx.jpeg).
+Most evenings, she brought a box of pastries over to [Electric Sheeple](https://github.com/kaseido/NeoTokyo/wiki/The-Synth-Sanctuary-%7C-Electric-Sheeple). Scarlett rescued her during the attack. Ximena returned to the Heights as [Naanobot](https://github.com/kaseido/NeoTokyo/wiki/The-Synth-Sanctuary-%7C-Electric-Sheeple#naanobot) and opened [Panda Muerte](https://github.com/kaseido/NeoTokyo/wiki/Panda-Muerto) with Wuxian.
