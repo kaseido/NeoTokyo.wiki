@@ -53,6 +53,7 @@ See the [continental atlas](https://github.com/kaseido/NeoTokyo/wiki/General-Bac
 - [Shenzhou](https://github.com/kaseido/NeoTokyo/wiki/Shenzhou) — the northern port and the setting for the Xiao Ma inquiry.
 - [Imperial Rus’](https://github.com/kaseido/NeoTokyo/wiki/Imperial-Rus%27) — the realm of Tsarina Ekaterina VII. See [Port Romanov](https://github.com/kaseido/NeoTokyo/wiki/Port-Romanov), its capital, and the [Baikonur Industrial Zone](https://github.com/kaseido/NeoTokyo/wiki/Baikonur-Industrial-Zone).
 - [The Outback](https://github.com/kaseido/NeoTokyo/wiki/The-Outback) — the continental interior, including the Cupcake and the Great Hunt.
+- [Sunrise](https://github.com/kaseido/NeoTokyo/wiki/Sunrise) — a night amber mining town in the permanent shadow beneath the Cupcake.
 
 ## Earlier and destroyed places
 
