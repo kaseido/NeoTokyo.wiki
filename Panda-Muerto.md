@@ -1,7 +1,7 @@
-# Panda Muerto
+# Panda Muerte
 
-Planned new bakery in Haywood Heights, replacing the late, somewhat-lamented [Five Year Flan](https://github.com/kaseido/4thInterstellar/wiki/The-Five-Year-Flan). 
+Panda Muerte is the bakery in [Haywood Heights](https://github.com/kaseido/NeoTokyo/wiki/Haywood-Heights) that succeeded the late, somewhat-lamented [Five Year Flan](https://github.com/kaseido/NeoTokyo/wiki/The-Five-Year-Flan).
 
-Naanobot is partnering with Wuxian, underground dim-sum master. Electric Sheeple-nista Blurred will service staff and trainee baker, with hiring priority going to Heights residents and Sheeple. 
+[Naanobot](https://github.com/kaseido/NeoTokyo/wiki/The-Synth-Sanctuary-%7C-Electric-Sheeple#naanobot), formerly the Flan’s closing breadista Ximena Sidorovna, opened the bakery with Wuxian, underground dim sum master. They gave hiring priority to Heights residents and [Electric Sheeple](https://github.com/kaseido/NeoTokyo/wiki/The-Synth-Sanctuary-%7C-Electric-Sheeple). [Blurred](https://github.com/kaseido/NeoTokyo/wiki/The-Synth-Sanctuary-%7C-Electric-Sheeple#blurred) joined them in retail and as a trainee baker.
 
-Naanobot plans on donating leftovers plus an additional 10% of production to Star's branch of the Church of the Elder Gods: delivery won't be anything like Flan levels, but hey, they were doing something good, freaky nanobots notwithstanding. 
+Naanobot’s opening plans called for donating leftovers plus another ten percent of production to Star’s branch of the Church of the Elder Gods. That was never going to match the Flan’s deliveries, but the old place had been doing some good, freaky nanobots notwithstanding.
