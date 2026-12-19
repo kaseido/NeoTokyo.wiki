@@ -32,10 +32,6 @@ Corporate campuses and privately controlled facilities maintain their own securi
 
 A Nguyen Holdings subsidiary engaged in ocean terraforming, biotechnology, and scientific research. Its campus is one of the Drift's significant research centers.
 
-### Exanic Engineering
-
-An aerospace subsidiary of Lavigne Aerospace Group formerly based on the Drift. Exanic ceased operations following the collapse of its parent corporation after the Breen attack.
-
 ### Emerald Blossom Resort
 
 The Drift's premier luxury hotel and resort. Rooms begin at NB300/night.
