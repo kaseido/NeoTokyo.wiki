@@ -12,6 +12,10 @@ The Temporary Committee came to power after the wars of the 2330s. It became the
 - [Nguyen Acquisitions](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions) · Diversified conglomerate
 - [NongHyup Financial Group](https://github.com/kaseido/NeoTokyo/wiki/NongHyup-Financial-Group) · Finance
 
+## Shared investments
+
+At [Sunrise](https://github.com/kaseido/NeoTokyo/wiki/Sunrise), Izanami controls [Deep Time Resources](https://github.com/kaseido/NeoTokyo/wiki/Deep-Time-Resources), the mining company that supplies industrial [night amber](https://github.com/kaseido/NeoTokyo/wiki/Night-Amber) to Lifetech Consolidated. Lifetech owns 24 percent of the company and operates the downstream facilities at Highwater.
+
 ## Former members and their assets
 
 - [BADI](https://github.com/kaseido/NeoTokyo/wiki/BADI) broke up after the Committee dissolved. Nguyen Acquisitions bought [Avant Specialized Services](https://github.com/kaseido/NeoTokyo/wiki/Nguyen-Acquisitions#avant-specialized-services) from the breakup.
