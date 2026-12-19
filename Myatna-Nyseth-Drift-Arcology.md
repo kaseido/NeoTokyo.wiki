@@ -36,13 +36,9 @@ A Nguyen Holdings subsidiary engaged in ocean terraforming, biotechnology, and s
 
 The Drift's premier luxury hotel and resort. Rooms begin at NB300/night.
 
-### Nightshade
+### [Tower Global Communications](https://github.com/kaseido/NeoTokyo/wiki/Tower-Global-Communications)
 
-An intimate concert venue and one of the Drift's established nightlife institutions.
-
-### Beat Flickers
-
-A fashionable CityWave club popular with twenty-somethings cultivating a corporate-cool image.
+A telecommunications company whose Drift facility Rina and Randa toured.
 
 ### Terabase Express Corporation
 
@@ -75,6 +71,16 @@ These nine athletic and health clubs on the Drift have swimming pools.
 ### Silverwake Yacht Club
 
 [Silverwake Yacht Club](https://github.com/kaseido/NeoTokyo/wiki/Silverwake-Yacht-Club) is an exclusive marina on the Drift and the berth of the *Sullen Squall*.
+
+## Entertainment
+
+### Nightshade
+
+An intimate concert venue and one of the Drift's established nightlife institutions.
+
+### Beat Flickers
+
+A fashionable CityWave club popular with twenty-somethings cultivating a corporate-cool image.
 
 ## The crew’s neighborhood
 
