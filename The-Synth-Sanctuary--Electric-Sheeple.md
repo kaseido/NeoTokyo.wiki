@@ -46,7 +46,7 @@ Formerly a leading tenor with the Koto City Opera until an unfortunate accident.
 
 A celebrity porn star, reputedly very wealthy. At last count her audience figures were better than Starscream’s. Scarlett flirts shamelessly with Sandria whenever the pastry box comes out. Definitely eats the tarts. That is, engages in recreational organic consumption. No, wait, that’s not any better. Likes pastries. There we go.
 
-When [ConBrands](https://github.com/kaseido/NeoTokyo/wiki/ConBrands) attacked Haywood Heights, Scarlett rescued Ximena from the Five Year Flan and went on the run with her while Ximena got a synth body and recovered. After a stay with the Bread Underground, Ximena came home as **Naanobot**.
+When [ConBrands](https://github.com/kaseido/NeoTokyo/wiki/ConBrands) attacked Haywood Heights, Scarlett rescued Ximena Sidorovna from the Five Year Flan and went on the run with her while Ximena got a synth body and recovered. After a stay with the Bread Underground, Ximena came home as **Naanobot**.
 
 The two moved into a townhouse in Haywood Heights. It needs serious renovation. The charging stations and recreational surfaces work just fine.
 
