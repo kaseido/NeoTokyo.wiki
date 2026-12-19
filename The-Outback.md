@@ -20,7 +20,7 @@ The Cupcake has been extensively surveyed from orbit and intermittently studied 
 
 ### The Great Hunt
 
-The Great Hunt takes place on the Muffintop. A celebrated Outback institution and major BTS sporting spectacle, it operates in a small controlled portion of the Cupcake's enormous summit ecosystem. Vlad “The Impala” Thompson is a three-time Grand Champion.
+The Great Hunt takes place on the Muffintop. A celebrated Outback institution and major BTS sporting spectacle, it operates in a small controlled portion of the Cupcake's enormous summit ecosystem. [Vlad “The Impala” Thompson](https://github.com/kaseido/NeoTokyo/wiki/Vladimir-Thompson) is a three-time Grand Champion.
 
 ### Under the Muffintop
 
@@ -44,7 +44,7 @@ That is the team's full legal name.
 
 BTS employees are contractually required to use full team names in broadcasts, promotional materials, standings, and other official references. The joke stopped being funny to BTS management almost immediately. Nobody has yet been willing to renegotiate all the affected contracts.
 
-The Dropbears are owned by **Vladimir "Vlad the Impala" Thompson**, three-time Great Hunt Grand Champion, entrepreneur, professional provocateur, and unofficial "Mayor" of the Outback.
+The Dropbears are owned by **[Vladimir "Vlad the Impala" Thompson](https://github.com/kaseido/NeoTokyo/wiki/Vladimir-Thompson)**, three-time Great Hunt Grand Champion, entrepreneur, professional provocateur, and unofficial "Mayor" of the Outback.
 
 There is no Mayor of the Outback.
 
