@@ -119,7 +119,7 @@ The campaign opens in the last month of 303. A single date gives the recorded se
 | 9 | 304 Genghis 2 Fire–Sun | [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2) |
 | 10 | 304 Genghis 3 Fire | Maid to Order · opening date |
 
-The *Pollycrisis!* interlude falls between Sessions 7 and 8.
+Sessions 8 and 9 cover the full week after *The Sullen Squall*, from Genghis 2 Fire through 2 Sun.
 
 ### Records
 
