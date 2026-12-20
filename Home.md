@@ -2,6 +2,7 @@ CyberTrek is a Cyberpunk RED campaign set on NeoTokyo, a planet in the Star Trek
 
 ## Playing now · 2380
 
+- [Calendar and Campaign Chronology](https://github.com/kaseido/NeoTokyo/wiki/Calendar-and-Campaign-Chronology) — how to read a local date and when each session takes place.
 - [Session recaps · 2380](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps) — what happened, in session order by arc.
 - [Active story threads](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps#current-threads) — the wedding, the Conti investigation, and the Clowder's current plans.
 - [Drift House](https://github.com/kaseido/NeoTokyo/wiki/Home-Sweet-Home) — the team's home, floor plans, and upgrades.
