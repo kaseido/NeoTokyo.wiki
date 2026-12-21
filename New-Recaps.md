@@ -1,6 +1,6 @@
 # The Invisible Hand
 
-**Latest recap** · [Session 9: The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2) · [Current threads](#current-threads)
+**Latest recap** · [Session 10: Maid to Order](https://github.com/kaseido/NeoTokyo/wiki/Session-10:-Maid-to-Order) · [Current threads](#current-threads)
 
 ## Current threads
 
@@ -29,6 +29,8 @@
 [Session 8: The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1)
 
 [Session 9: The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2)
+
+[Session 10: Maid to Order](https://github.com/kaseido/NeoTokyo/wiki/Session-10:-Maid-to-Order)
 
 # An Ounce of Prevention
 
