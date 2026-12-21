@@ -1,4 +1,4 @@
-**Latest session opening · 304 Genghis 3 Fire** — *Maid to Order*, the morning after 2 Sun. [Jump to The Invisible Hand](#the-invisible-hand) · [Full session recaps](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps)
+**Latest session opening · 304 Genghis 3 Fire** — [Maid to Order](https://github.com/kaseido/NeoTokyo/wiki/Session-10:-Maid-to-Order), the morning after 2 Sun. [Jump to The Invisible Hand](#the-invisible-hand) · [Full session recaps](https://github.com/kaseido/NeoTokyo/wiki/New-Recaps)
 
 ## Reading a date
 
@@ -117,7 +117,7 @@ The campaign opens in the last month of 303. A single date gives the recorded se
 | 7 | 304 Genghis 1 Sun | [The Sullen Squall](https://github.com/kaseido/NeoTokyo/wiki/Session-7:-The-Sullen-Squall) |
 | 8 | 304 Genghis 2 Fire–Sun | [The Pollycrisis, Part 1](https://github.com/kaseido/NeoTokyo/wiki/Session-8:-The-Pollycrisis,-Part-1) |
 | 9 | 304 Genghis 2 Fire–Sun | [The Pollycrisis, Part 2](https://github.com/kaseido/NeoTokyo/wiki/Session-9:-The-Pollycrisis,-Part-2) |
-| 10 | 304 Genghis 3 Fire | Maid to Order · opening date |
+| 10 | 304 Genghis 3 Fire | [Maid to Order](https://github.com/kaseido/NeoTokyo/wiki/Session-10:-Maid-to-Order) |
 
 Sessions 8 and 9 cover the full week after *The Sullen Squall*, from Genghis 2 Fire through 2 Sun.
 
