@@ -232,11 +232,11 @@ If Lane started hearing satanic prayers, Nymphie could always take the implant o
 
 Downstairs in Lane’s office, Lane wanted to hear Rina’s side of the story and why she’d had to find out about the judgment this way.
 
-Rina held up a hand.
+Rina looked bewildered. She held up a hand.
 
-“You. Are. Not. My. Mom.”
+“You are not my mom.”
 
-She counted down on her fingers until the only one left standing was the middle one.
+She folded down one finger with each word until all five were tucked into her palm.
 
 Lane agreed. Rina had put the whole household at risk. Tamsyn figured the cash settlement and their time came to about NB15,000. Lane told Rina she owed the household the money and could start paying it back out of her internship. Florian had been delighted to tell Lane it was a paid position.
 
